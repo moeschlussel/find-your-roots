@@ -1,0 +1,4 @@
+interface:
+  display_name: "Find people beyond the class portrait"
+  short_description: "Family history · Find people beyond the class portrait"
+  default_prompt: "Use $genealogy-yearbooks to find overlooked photographs and activity records in school publications and verify who appears in them."

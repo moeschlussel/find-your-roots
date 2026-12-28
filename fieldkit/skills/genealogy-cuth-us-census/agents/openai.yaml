@@ -1,0 +1,4 @@
+interface:
+  display_name: "Bridge US censuses to vital records"
+  short_description: "Family history · Bridge US censuses to vital records"
+  default_prompt: "Use $genealogy-cuth-us-census for this case. Identify the most useful next check and explain what the evidence supports."

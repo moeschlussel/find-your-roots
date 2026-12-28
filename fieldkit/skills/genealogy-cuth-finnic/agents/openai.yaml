@@ -1,0 +1,4 @@
+interface:
+  display_name: "Finnish, Sámi and Arctic communities"
+  short_description: "Family history · Finnish, Sámi and Arctic communities"
+  default_prompt: "Use $genealogy-cuth-finnic for this case. Identify the most useful next check and explain what the evidence supports."

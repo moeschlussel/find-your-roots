@@ -1,0 +1,4 @@
+interface:
+  display_name: "Brazilian, Mexican and Andean parish networks"
+  short_description: "Family history · Brazilian, Mexican and Andean parish networks"
+  default_prompt: "Use $genealogy-cuth-mestizo for this case. Identify the most useful next check and explain what the evidence supports."

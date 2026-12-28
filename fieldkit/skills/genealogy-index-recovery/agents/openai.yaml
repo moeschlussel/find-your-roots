@@ -1,0 +1,4 @@
+interface:
+  display_name: "Recover names missing from an index"
+  short_description: "Family history · Recover names missing from an index"
+  default_prompt: "Use $genealogy-index-recovery for this case. Identify the most useful next check and explain what the evidence supports."

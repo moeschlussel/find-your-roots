@@ -1,0 +1,4 @@
+interface:
+  display_name: "Military service and pension dependents"
+  short_description: "Family history · Military service and pension dependents"
+  default_prompt: "Use $genealogy-cuth-pensions for this case. Identify the most useful next check and explain what the evidence supports."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Choose a regional search route"
+  short_description: "Family history · Choose a regional search route"
+  default_prompt: "Use $genealogy-world to select archive paths for a family outside a familiar jurisdiction, including places with different scripts or disrupted records."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Report branch progress from evidence"
+  short_description: "Family history · Report branch progress from evidence"
+  default_prompt: "Use $genealogy-tracery-status for this case. Identify the most useful next check and explain what the evidence supports."

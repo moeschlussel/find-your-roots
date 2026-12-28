@@ -1,0 +1,4 @@
+interface:
+  display_name: "Thai family name transitions"
+  short_description: "Family history · Thai family name transitions"
+  default_prompt: "Use $genealogy-cuth-thailand for this case. Identify the most useful next check and explain what the evidence supports."

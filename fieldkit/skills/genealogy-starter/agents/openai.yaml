@@ -1,0 +1,4 @@
+interface:
+  display_name: "Set up a small family notebook"
+  short_description: "Family history · Set up a small family notebook"
+  default_prompt: "Use $genealogy-starter for this case. Identify the most useful next check and explain what the evidence supports."

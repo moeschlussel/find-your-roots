@@ -1,0 +1,4 @@
+interface:
+  display_name: "Fill gaps in one life"
+  short_description: "Family history · Fill gaps in one life"
+  default_prompt: "Use $genealogy-tracery-enrich for this case. Identify the most useful next check and explain what the evidence supports."

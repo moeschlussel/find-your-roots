@@ -1,0 +1,4 @@
+interface:
+  display_name: "Write a reproducible evidence argument"
+  short_description: "Family history · Write a reproducible evidence argument"
+  default_prompt: "Use $genealogy-cuth-citation for this case. Identify the most useful next check and explain what the evidence supports."

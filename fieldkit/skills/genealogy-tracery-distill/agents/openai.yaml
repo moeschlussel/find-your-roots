@@ -1,0 +1,4 @@
+interface:
+  display_name: "Turn checked evidence into a profile"
+  short_description: "Family history · Turn checked evidence into a profile"
+  default_prompt: "Use $genealogy-tracery-distill for this case. Identify the most useful next check and explain what the evidence supports."

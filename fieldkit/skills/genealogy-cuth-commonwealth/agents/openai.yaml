@@ -1,0 +1,4 @@
+interface:
+  display_name: "Canadian, Australian and New Zealand arrivals"
+  short_description: "Family history · Canadian, Australian and New Zealand arrivals"
+  default_prompt: "Use $genealogy-cuth-commonwealth for this case. Identify the most useful next check and explain what the evidence supports."

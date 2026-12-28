@@ -1,0 +1,4 @@
+interface:
+  display_name: "Latin American and Hispanic households"
+  short_description: "Family history · Latin American and Hispanic households"
+  default_prompt: "Use $genealogy-cuth-latin-america for this case. Identify the most useful next check and explain what the evidence supports."

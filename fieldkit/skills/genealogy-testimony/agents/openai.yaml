@@ -1,0 +1,4 @@
+interface:
+  display_name: "Reconstruct a family from testimony"
+  short_description: "Family history · Reconstruct a family from testimony"
+  default_prompt: "Use $genealogy-testimony to trace a deceased witness across testimony forms and separate family statements from derivative index entries."

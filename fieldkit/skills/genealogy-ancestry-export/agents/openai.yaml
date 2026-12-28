@@ -1,0 +1,4 @@
+interface:
+  display_name: "Check an Ancestry export offline"
+  short_description: "Family history · Check an Ancestry export offline"
+  default_prompt: "Use $genealogy-ancestry-export for this case. Identify the most useful next check and explain what the evidence supports."

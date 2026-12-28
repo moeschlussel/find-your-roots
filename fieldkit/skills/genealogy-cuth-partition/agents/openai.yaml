@@ -1,0 +1,4 @@
+interface:
+  display_name: "South Asian communities and migration"
+  short_description: "Family history · South Asian communities and migration"
+  default_prompt: "Use $genealogy-cuth-partition for this case. Identify the most useful next check and explain what the evidence supports."

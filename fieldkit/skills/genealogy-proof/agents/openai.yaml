@@ -1,0 +1,4 @@
+interface:
+  display_name: "Challenge a proposed connection"
+  short_description: "Family history · Challenge a proposed connection"
+  default_prompt: "Use $genealogy-proof to review a relationship claim, resolve contradictions and write a reproducible genealogical evidence argument."

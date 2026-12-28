@@ -1,0 +1,4 @@
+interface:
+  display_name: "Extend one generation"
+  short_description: "Family history · Extend one generation"
+  default_prompt: "Use $genealogy-tracery-extend for this case. Identify the most useful next check and explain what the evidence supports."

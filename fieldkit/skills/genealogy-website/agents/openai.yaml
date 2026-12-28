@@ -1,0 +1,4 @@
+interface:
+  display_name: "Build a family history website"
+  short_description: "Family history · Build a family history website"
+  default_prompt: "Use $genealogy-website to create a mobile-friendly family archive from approved evidence, with person previews, source-linked profiles, corrections and safe release checks."

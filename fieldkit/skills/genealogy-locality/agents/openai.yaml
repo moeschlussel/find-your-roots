@@ -1,0 +1,4 @@
+interface:
+  display_name: "Find the right archive"
+  short_description: "Family history · Find the right archive"
+  default_prompt: "Use $genealogy-locality to map a historic town, changing borders, record creator, archive and surviving years before a genealogy search."

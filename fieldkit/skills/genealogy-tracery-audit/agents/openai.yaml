@@ -1,0 +1,4 @@
+interface:
+  display_name: "Audit one profile against original records"
+  short_description: "Family history · Audit one profile against original records"
+  default_prompt: "Use $genealogy-tracery-audit for this case. Identify the most useful next check and explain what the evidence supports."

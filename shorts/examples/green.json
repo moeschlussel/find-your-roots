@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "style": "green",
+  "fictional": true,
+  "score": true,
+  "voiceCredit": "",
+  "scenes": [
+    {
+      "art": "forest",
+      "title": "The missing orchard",
+      "label": "The orchard notebook",
+      "seconds": 4.5,
+      "caption": "A footpath once ran between two rows of apple trees.",
+      "detail": "",
+      "stamp": "",
+      "credit": "Invented place study, orchard notebook, leaf 12. The landscape is illustrative.",
+      "x": 0.5,
+      "y": 0.5,
+      "zoom": 1.65
+    },
+    {
+      "art": "growth",
+      "title": "A carved date",
+      "label": "The orchard notebook",
+      "seconds": 4.5,
+      "caption": "Kit remembered two initials and a date carved into a trunk.",
+      "detail": "1912",
+      "stamp": "",
+      "credit": "Invented place study, orchard notebook, leaf 12. The landscape is illustrative.",
+      "x": 0.5,
+      "y": 0.5,
+      "zoom": 1.65
+    },
+    {
+      "art": "book",
+      "title": "An old notebook",
+      "label": "The orchard notebook",
+      "seconds": 4.5,
+      "caption": "The same year appears in a planting list.",
+      "detail": "Orchard",
+      "stamp": "",
+      "credit": "Invented place study, orchard notebook, leaf 12. The landscape is illustrative.",
+      "x": 0.5,
+      "y": 0.5,
+      "zoom": 1.65
+    },
+    {
+      "art": "road",
+      "title": "Which field?",
+      "label": "The orchard notebook",
+      "seconds": 4.5,
+      "caption": "The notebook gives no address. An old map might show the way.",
+      "detail": "",
+      "stamp": "",
+      "credit": "Invented place study, orchard notebook, leaf 12. The landscape is illustrative.",
+      "x": 0.5,
+      "y": 0.5,
+      "zoom": 1.65
+    }
+  ]
+}

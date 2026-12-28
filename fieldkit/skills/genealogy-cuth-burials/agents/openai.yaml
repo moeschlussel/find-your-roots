@@ -1,0 +1,4 @@
+interface:
+  display_name: "Burial registers and inscriptions"
+  short_description: "Family history · Burial registers and inscriptions"
+  default_prompt: "Use $genealogy-cuth-burials for this case. Identify the most useful next check and explain what the evidence supports."

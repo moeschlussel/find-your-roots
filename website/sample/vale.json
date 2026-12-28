@@ -1,0 +1,562 @@
+{
+  "title": "The Vale Family",
+  "edition": "Milltown · Fictional archive",
+  "fictional": true,
+  "root": "elin",
+  "people": [
+    {
+      "id": "elin",
+      "name": "Elin Vale",
+      "birth": 1872,
+      "death": 1941,
+      "birthplace": "Mill Lane",
+      "summary": "Kept the North Mill books through two changes of ownership.",
+      "place": "harbor"
+    },
+    {
+      "id": "nora",
+      "name": "Nora Vale",
+      "birth": 1901,
+      "death": 1976,
+      "birthplace": "East Quay",
+      "summary": "Carried a receipt book and a brass key to Northhaven.",
+      "place": "harbor"
+    },
+    {
+      "id": "sam",
+      "name": "Samuel Vale",
+      "birth": 1905,
+      "death": 1982,
+      "birthplace": "Mill Lane",
+      "summary": "Stayed near the river and repaired the mill’s machinery.",
+      "place": "mill"
+    },
+    {
+      "id": "ada",
+      "name": "Ada Vale",
+      "birth": 1845,
+      "death": 1916,
+      "birthplace": "Mill Lane",
+      "summary": "Ran the mill with her daughter Elin and negotiated the grain deliveries.",
+      "place": "mill"
+    },
+    {
+      "id": "ida",
+      "name": "Ida Pine",
+      "birth": 1850,
+      "death": 1922,
+      "birthplace": "Old Weir",
+      "summary": "Moved upriver after the sluice was rebuilt.",
+      "place": "weir"
+    },
+    {
+      "id": "mira",
+      "name": "Mira Pine",
+      "birth": 1819,
+      "death": 1891,
+      "birthplace": "Old Weir",
+      "summary": "Named in a later account as Ada’s mother. Her own profile and that proposed link need separate evidence.",
+      "place": "weir"
+    },
+    {
+      "id": "theo",
+      "name": "Theo Pine",
+      "birth": 1880,
+      "death": 1951,
+      "birthplace": "Old Weir",
+      "summary": "Worked the south bank ferry and kept a list of regular passengers.",
+      "place": "weir"
+    },
+    {
+      "id": "bea",
+      "name": "Bea Pine",
+      "birth": 1903,
+      "death": 1971,
+      "birthplace": "East Quay",
+      "summary": "Worked beside the quay as a sailmaker.",
+      "place": "harbor"
+    },
+    {
+      "id": "robin",
+      "name": "Robin Pine",
+      "birth": 1928,
+      "death": 1999,
+      "birthplace": "East Quay",
+      "summary": "Preserved the ferry notebook.",
+      "place": "harbor"
+    },
+    {
+      "id": "finn",
+      "name": "Finn Vale",
+      "birth": 1926,
+      "death": 1998,
+      "birthplace": "Northhaven",
+      "summary": "Labeled the receipt book so its dates could be checked.",
+      "place": "north"
+    },
+    {
+      "id": "ivo",
+      "name": "Ivo Pine",
+      "birth": 1790,
+      "death": 1857,
+      "birthplace": "Old Weir",
+      "summary": "Appears on the weir tenancy roll.",
+      "place": "weir"
+    },
+    {
+      "id": "kit",
+      "name": "Kit Vale",
+      "birth": 1894,
+      "death": 1962,
+      "birthplace": "Mill Lane",
+      "summary": "Worked at the North Mill storehouse.",
+      "place": "mill"
+    },
+    {
+      "id": "una",
+      "name": "Una Vale",
+      "birth": 1876,
+      "death": 1949,
+      "birthplace": "Mill Lane",
+      "summary": "Stayed close to the river throughout her life.",
+      "place": "mill"
+    },
+    {
+      "id": "jasper",
+      "name": "Jasper Vale",
+      "birth": 1843,
+      "death": 1904,
+      "birthplace": "Mill Lane",
+      "summary": "Listed in the household book as Elin’s father.",
+      "place": "mill"
+    },
+    {
+      "id": "percy",
+      "name": "Percy Vale",
+      "birth": 1900,
+      "death": 1973,
+      "birthplace": "Mill Lane",
+      "summary": "Kept a ledger at East Quay.",
+      "place": "harbor"
+    },
+    {
+      "id": "tess",
+      "name": "Tess Vale",
+      "birth": 1926,
+      "death": 2001,
+      "birthplace": "East Quay",
+      "summary": "Saved a drawing of the quay.",
+      "place": "harbor"
+    }
+  ],
+  "relations": [
+    {
+      "parent": "ada",
+      "child": "elin",
+      "source": "household",
+      "certainty": "documented",
+      "note": "The named role is explicit in the fictional evidence summary."
+    },
+    {
+      "parent": "elin",
+      "child": "nora",
+      "source": "family-roll",
+      "certainty": "documented",
+      "note": "The named role is explicit in the fictional evidence summary."
+    },
+    {
+      "parent": "elin",
+      "child": "sam",
+      "source": "family-roll",
+      "certainty": "documented",
+      "note": "The named role is explicit in the fictional evidence summary."
+    },
+    {
+      "parent": "elin",
+      "child": "kit",
+      "source": "family-roll",
+      "certainty": "documented",
+      "note": "The named role is explicit in the fictional evidence summary."
+    },
+    {
+      "parent": "ada",
+      "child": "ida",
+      "source": "estate",
+      "certainty": "proposed",
+      "note": "A later index may refer to a different Ida. The original wording still needs checking."
+    },
+    {
+      "parent": "mira",
+      "child": "ada",
+      "source": "booklet",
+      "certainty": "proposed",
+      "note": "An anniversary booklet gives no original record for the claim."
+    },
+    {
+      "parent": "ida",
+      "child": "theo",
+      "source": "family-roll",
+      "certainty": "documented",
+      "note": "The named role is explicit in the fictional evidence summary."
+    },
+    {
+      "parent": "theo",
+      "child": "bea",
+      "source": "family-roll",
+      "certainty": "documented",
+      "note": "The named role is explicit in the fictional evidence summary."
+    },
+    {
+      "parent": "bea",
+      "child": "robin",
+      "source": "family-roll",
+      "certainty": "documented",
+      "note": "The named role is explicit in the fictional evidence summary."
+    },
+    {
+      "parent": "nora",
+      "child": "finn",
+      "source": "family-roll",
+      "certainty": "documented",
+      "note": "The named role is explicit in the fictional evidence summary."
+    },
+    {
+      "parent": "ivo",
+      "child": "mira",
+      "source": "estate",
+      "certainty": "documented",
+      "note": "The named role is explicit in the fictional evidence summary."
+    },
+    {
+      "parent": "ivo",
+      "child": "ida",
+      "source": "estate",
+      "certainty": "documented",
+      "note": "The named role is explicit in the fictional evidence summary."
+    },
+    {
+      "parent": "ada",
+      "child": "una",
+      "source": "family-roll",
+      "certainty": "documented",
+      "note": "The named role is explicit in the fictional evidence summary."
+    },
+    {
+      "parent": "una",
+      "child": "bea",
+      "source": "family-roll",
+      "certainty": "proposed",
+      "note": "No civil entry reviewed for this proposed identification."
+    },
+    {
+      "parent": "jasper",
+      "child": "elin",
+      "source": "household",
+      "certainty": "documented",
+      "note": "The fictional extract explicitly identifies the parent."
+    },
+    {
+      "parent": "una",
+      "child": "percy",
+      "source": "family-roll",
+      "certainty": "documented",
+      "note": "The fictional extract explicitly identifies the parent."
+    },
+    {
+      "parent": "percy",
+      "child": "tess",
+      "source": "family-roll",
+      "certainty": "documented",
+      "note": "The fictional extract explicitly identifies the parent."
+    }
+  ],
+  "sources": [
+    {
+      "id": "household",
+      "kind": "Document",
+      "title": "Mill Lane household book",
+      "date": "1880",
+      "credit": "Fictional Milltown Register Office · invented transcription",
+      "locator": "Book H, page 7, household 12",
+      "excerpt": "Ada Vale, miller. Elin Vale, daughter, age eight. Jasper Vale, father of Elin.",
+      "people": [
+        "ada",
+        "elin",
+        "jasper"
+      ]
+    },
+    {
+      "id": "ledger",
+      "kind": "Document",
+      "title": "North Mill ledger",
+      "date": "1898–1899",
+      "credit": "Fictional North Mill Archive · invented ledger",
+      "locator": "Ledger A, folios 14 and 19",
+      "excerpt": "Received rye. Signed E. Vale. Two millstones accepted the following spring.",
+      "people": [
+        "elin",
+        "ada"
+      ]
+    },
+    {
+      "id": "photo",
+      "kind": "Photo",
+      "title": "Boat landing, East Quay",
+      "date": "c. 1920",
+      "credit": "Fictional archive · original illustration",
+      "locator": "Illustration of a fictional family photograph",
+      "excerpt": "An original illustrative reconstruction of a quay, steep rooftops and a small ferry. The source photograph is fictional.",
+      "people": [
+        "nora",
+        "bea"
+      ],
+      "art": "quay"
+    },
+    {
+      "id": "stone",
+      "kind": "Gravestone",
+      "title": "Elin’s burial marker",
+      "date": "1941",
+      "credit": "Fictional Milltown burial ground · illustrated transcription",
+      "locator": "Section B, marker 4",
+      "excerpt": "Elin Vale · 1872–1941",
+      "people": [
+        "elin"
+      ]
+    },
+    {
+      "id": "booklet",
+      "kind": "Document",
+      "title": "North Mill anniversary booklet",
+      "date": "1909",
+      "credit": "Fictional Milltown Print Room · invented publication",
+      "locator": "Page 11",
+      "excerpt": "Ada was remembered as a daughter of Mira Pine. No source is given.",
+      "people": [
+        "ada",
+        "mira"
+      ]
+    },
+    {
+      "id": "estate",
+      "kind": "Document",
+      "title": "Weir tenancy and estate file",
+      "date": "1857",
+      "credit": "Fictional Weir Court · invented abstract",
+      "locator": "Estate packet E14, leaf 3",
+      "excerpt": "Names Mira and Ida as children of Ivo. A later index also pairs Ida with Ada without naming a role.",
+      "people": [
+        "ivo",
+        "mira",
+        "ida",
+        "ada"
+      ]
+    },
+    {
+      "id": "ship",
+      "kind": "Document",
+      "title": "Northhaven ferry arrivals",
+      "date": "1921",
+      "credit": "Fictional Harbormaster · invented transcription",
+      "locator": "Arrival book 2, leaf 6",
+      "excerpt": "Nora Vale, from East Quay, destination Northhaven.",
+      "people": [
+        "nora"
+      ]
+    },
+    {
+      "id": "family-roll",
+      "kind": "Document",
+      "title": "Civil register extracts",
+      "date": "1880–1928",
+      "credit": "Fictional Civil Registry · invented teaching bundle",
+      "locator": "Extracts R1–R10",
+      "excerpt": "R1 Elin is Nora’s mother. R2 Elin is Samuel’s mother. R3 Ida is Theo’s mother. R4 Theo is Bea’s father. R5 Bea is Robin’s mother. R6 Nora is Finn’s mother. R7 Elin is Kit’s mother. R8 Ada is Una’s mother. R9 Una is Percy’s mother. R10 Percy is Tess’s father.",
+      "people": [
+        "elin",
+        "nora",
+        "sam",
+        "ida",
+        "theo",
+        "bea",
+        "robin",
+        "finn",
+        "kit",
+        "una",
+        "percy",
+        "tess"
+      ]
+    }
+  ],
+  "stories": [
+    {
+      "id": "mill-ledger",
+      "title": "The year Elin signed the ledger",
+      "year": 1898,
+      "text": "In the autumn, Elin signed the book after a delivery of rye. Her initials appear again beside two millstones. The entries tell us she accepted the deliveries. Her job title is still open.",
+      "people": [
+        "elin",
+        "ada"
+      ],
+      "sources": [
+        "ledger",
+        "household"
+      ]
+    },
+    {
+      "id": "quay-crossing",
+      "title": "One ferry north",
+      "year": 1921,
+      "text": "The arrival book follows Nora from a river town to Northhaven. A later family account remembers a brass key. The record confirms the route and leaves the key as a recollection.",
+      "people": [
+        "nora",
+        "finn"
+      ],
+      "sources": [
+        "ship",
+        "photo"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "title": "Ada and Elin are listed in one household",
+      "year": 1880,
+      "people": [
+        "ada",
+        "elin"
+      ],
+      "place": "mill",
+      "source": "household"
+    },
+    {
+      "title": "Elin signs for rye",
+      "year": 1898,
+      "people": [
+        "elin"
+      ],
+      "place": "mill",
+      "source": "ledger"
+    },
+    {
+      "title": "Nora arrives in Northhaven",
+      "year": 1921,
+      "people": [
+        "nora"
+      ],
+      "place": "north",
+      "source": "ship"
+    },
+    {
+      "title": "Elin’s burial marker",
+      "year": 1941,
+      "people": [
+        "elin"
+      ],
+      "place": "mill",
+      "source": "stone"
+    }
+  ],
+  "places": [
+    {
+      "id": "mill",
+      "name": "Milltown",
+      "x": 24,
+      "y": 68,
+      "text": "The mill, household book and burial ground.",
+      "latitude": 50.6,
+      "longitude": -5.2
+    },
+    {
+      "id": "weir",
+      "name": "Old Weir",
+      "x": 15,
+      "y": 34,
+      "text": "The tenancy roll names the occupants of the weir.",
+      "latitude": 51.7,
+      "longitude": -8.2
+    },
+    {
+      "id": "harbor",
+      "name": "East Quay",
+      "x": 53,
+      "y": 74,
+      "text": "The river crossing and ferry landing.",
+      "latitude": 39.2,
+      "longitude": -10.0
+    },
+    {
+      "id": "north",
+      "name": "Northhaven",
+      "x": 79,
+      "y": 24,
+      "text": "The destination in Nora’s arrival record.",
+      "latitude": 47.3,
+      "longitude": -61.5
+    }
+  ],
+  "routes": [
+    {
+      "id": "crossing",
+      "title": "East Quay to Northhaven",
+      "year": 1921,
+      "fromId": "harbor",
+      "toId": "north",
+      "people": [
+        "nora"
+      ],
+      "source": "ship",
+      "certainty": "documented"
+    },
+    {
+      "id": "upstream",
+      "title": "Old Weir to Milltown",
+      "year": 1840,
+      "fromId": "weir",
+      "toId": "mill",
+      "people": [
+        "mira",
+        "ada"
+      ],
+      "source": "booklet",
+      "certainty": "proposed"
+    }
+  ],
+  "questions": [
+    {
+      "id": "parent",
+      "title": "Was Mira Pine Ada’s mother?",
+      "text": "The anniversary booklet suggests it. A baptism entry or a second, independent estate record could say how they were related.",
+      "people": [
+        "ada",
+        "mira"
+      ],
+      "sources": [
+        "booklet",
+        "estate"
+      ]
+    },
+    {
+      "id": "work",
+      "title": "Did Elin manage the mill?",
+      "text": "The ledger records her signature. Look for a contract, directory listing or payroll register that gives a role.",
+      "people": [
+        "elin"
+      ],
+      "sources": [
+        "ledger"
+      ]
+    },
+    {
+      "id": "quay",
+      "title": "Who kept the original quay photograph?",
+      "text": "Ask the relative who kept the receipt book whether the back of the photo gives a date.",
+      "people": [
+        "nora"
+      ],
+      "sources": [
+        "photo"
+      ]
+    }
+  ]
+}

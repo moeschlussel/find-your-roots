@@ -1,0 +1,4 @@
+interface:
+  display_name: "Could a DNA project help this family?"
+  short_description: "Check inheritance paths and project privacy first"
+  default_prompt: "Use $genealogy-dna-projects to check two anonymous branches, explain what a comparison could settle and suggest one documentary alternative."

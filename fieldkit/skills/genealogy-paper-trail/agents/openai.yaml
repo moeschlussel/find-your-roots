@@ -1,0 +1,4 @@
+interface:
+  display_name: "Start a paper trail from a memory"
+  short_description: "Family history · Start a paper trail from a memory"
+  default_prompt: "Use $genealogy-paper-trail for this case. Identify the most useful next check and explain what the evidence supports."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Follow a witness into their own records"
+  short_description: "Family history · Follow a witness into their own records"
+  default_prompt: "Use $genealogy-witness-chain for this case. Identify the most useful next check and explain what the evidence supports."

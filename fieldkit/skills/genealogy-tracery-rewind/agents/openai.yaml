@@ -1,0 +1,4 @@
+interface:
+  display_name: "Reopen a branch without erasing work"
+  short_description: "Family history · Reopen a branch without erasing work"
+  default_prompt: "Use $genealogy-tracery-rewind for this case. Identify the most useful next check and explain what the evidence supports."

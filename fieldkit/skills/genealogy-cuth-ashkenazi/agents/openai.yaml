@@ -1,0 +1,4 @@
+interface:
+  display_name: "Ashkenazi, Pale, Galicia and Litvak families"
+  short_description: "Family history · Ashkenazi, Pale, Galicia and Litvak families"
+  default_prompt: "Use $genealogy-cuth-ashkenazi for this case. Identify the most useful next check and explain what the evidence supports."

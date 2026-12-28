@@ -1,0 +1,4 @@
+interface:
+  display_name: "Find a story through local newspapers"
+  short_description: "Family history · Find a story through local newspapers"
+  default_prompt: "Use $genealogy-press-history to find the right local newspaper and verify a story against the page."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Trace wartime and displaced families"
+  short_description: "Family history · Trace wartime and displaced families"
+  default_prompt: "Use $genealogy-displacement to reconstruct persecution, wartime service, displacement, Holocaust and postwar records without inferring fate from a missing entry."

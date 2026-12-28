@@ -1,0 +1,4 @@
+interface:
+  display_name: "Follow a burial society"
+  short_description: "Family history · Follow a burial society"
+  default_prompt: "Use $genealogy-societies to trace a burial from a grave to plot rights, association records and a possible benefits file."

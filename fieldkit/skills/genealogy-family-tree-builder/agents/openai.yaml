@@ -1,0 +1,4 @@
+interface:
+  display_name: "Build from a verified starting family"
+  short_description: "Family history · Build from a verified starting family"
+  default_prompt: "Use $genealogy-family-tree-builder for this case. Identify the most useful next check and explain what the evidence supports."

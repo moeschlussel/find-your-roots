@@ -1,0 +1,4 @@
+interface:
+  display_name: "Reconstruct branches at an estate date"
+  short_description: "Family history · Reconstruct branches at an estate date"
+  default_prompt: "Use $genealogy-estate-branches for this case. Reconstruct branches at an estate date. Cite the sources and label the uncertainties."

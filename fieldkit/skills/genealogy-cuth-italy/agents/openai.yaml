@@ -1,0 +1,4 @@
+interface:
+  display_name: "Italian civil and marriage files"
+  short_description: "Family history · Italian civil and marriage files"
+  default_prompt: "Use $genealogy-cuth-italy for this case. Identify the most useful next check and explain what the evidence supports."

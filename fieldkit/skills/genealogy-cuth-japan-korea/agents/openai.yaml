@@ -1,0 +1,4 @@
+interface:
+  display_name: "Japanese, Okinawan and Korean records"
+  short_description: "Family history · Japanese, Okinawan and Korean records"
+  default_prompt: "Use $genealogy-cuth-japan-korea for this case. Identify the most useful next check and explain what the evidence supports."

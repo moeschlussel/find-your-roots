@@ -1,0 +1,4 @@
+interface:
+  display_name: "Trace a local biography back to records"
+  short_description: "Family history · Trace a local biography back to records"
+  default_prompt: "Use $genealogy-local-books to mine town and county histories for precise leads and check each claim against independent records."

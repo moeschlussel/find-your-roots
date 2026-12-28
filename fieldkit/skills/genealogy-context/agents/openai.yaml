@@ -1,0 +1,4 @@
+interface:
+  display_name: "Find the life behind a name"
+  short_description: "Family history · Find the life behind a name"
+  default_prompt: "Use $genealogy-context to research occupations, buildings, community institutions, yearbooks, photographs and historical context for a documented family."

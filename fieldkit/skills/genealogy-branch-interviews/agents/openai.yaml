@@ -1,0 +1,4 @@
+interface:
+  display_name: "Compare memories across branches"
+  short_description: "Family history · Compare memories across branches"
+  default_prompt: "Use $genealogy-branch-interviews to prepare neutral questions and compare independent memories."

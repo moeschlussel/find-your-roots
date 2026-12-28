@@ -1,0 +1,1955 @@
+{
+  "projects": {
+    "found": {
+      "name": "Found · 0xBreadguy/found",
+      "version": "4c40606fce8237fc8cc8b4e854fb387a65ef9b33",
+      "url": "https://github.com/0xBreadguy/found/tree/4c40606fce8237fc8cc8b4e854fb387a65ef9b33"
+    },
+    "starter": {
+      "name": "Family History Starter · IsaacGemal/family-history-starter",
+      "version": "1aa66d1d95c9da2ef86553b2af6daa10b6cda450",
+      "url": "https://github.com/IsaacGemal/family-history-starter/tree/1aa66d1d95c9da2ef86553b2af6daa10b6cda450"
+    },
+    "cuth": {
+      "name": "Genealogy Agent Skills · ItIsCuthNotCup/genealogy-agent-skills",
+      "version": "6f82faed3a8ec7f943d31afb57d4fc01ab83a5c1",
+      "url": "https://github.com/ItIsCuthNotCup/genealogy-agent-skills/tree/6f82faed3a8ec7f943d31afb57d4fc01ab83a5c1"
+    },
+    "tracery": {
+      "name": "Tracery · Tracery-Genealogy/genealogy-toolkit",
+      "version": "2bbf5be88181cdd7612b69c797059e662f0bed36",
+      "url": "https://github.com/Tracery-Genealogy/genealogy-toolkit/tree/2bbf5be88181cdd7612b69c797059e662f0bed36"
+    },
+    "jokbo": {
+      "name": "Jokbo · allenwlee/jokbo",
+      "version": "ac7971ca0e37adae2be1b5cca0ac0be0873e52ca",
+      "url": "https://github.com/allenwlee/jokbo/tree/ac7971ca0e37adae2be1b5cca0ac0be0873e52ca"
+    },
+    "brody": {
+      "name": "Heshie Brody · anihakutin/genealogy-research-skill",
+      "version": "c6b1178dca741af234a9ac9e97ba25edb2519c56",
+      "url": "https://github.com/anihakutin/genealogy-research-skill/tree/c6b1178dca741af234a9ac9e97ba25edb2519c56"
+    },
+    "builder": {
+      "name": "Family Tree Builder · davila7/claude-code-templates",
+      "version": "50d0f4d4e49cb0fafac41a5246d27612c6403138",
+      "url": "https://github.com/davila7/claude-code-templates/tree/50d0f4d4e49cb0fafac41a5246d27612c6403138"
+    },
+    "polish": {
+      "name": "Otwarte metryki · freezer3/otwarte-metryki",
+      "version": "6655256cff29d69326dc1e21405fb91ebaabd871",
+      "url": "https://github.com/freezer3/otwarte-metryki/tree/6655256cff29d69326dc1e21405fb91ebaabd871"
+    },
+    "harness": {
+      "name": "Genealogy Harness · grod220/genealogy-harness",
+      "version": "e9dc32416e1c6b0ca211dba0196ab08a0fcba026",
+      "url": "https://github.com/grod220/genealogy-harness/tree/e9dc32416e1c6b0ca211dba0196ab08a0fcba026"
+    },
+    "ancestry": {
+      "name": "Ancestry AI Toolkit · jsullivanfi-sv/ancestry-ai-toolkit",
+      "version": "dc762ddff7c782acd2ce98b61703ba65c1b78bbf",
+      "url": "https://github.com/jsullivanfi-sv/ancestry-ai-toolkit/tree/dc762ddff7c782acd2ce98b61703ba65c1b78bbf"
+    },
+    "agentic": {
+      "name": "Agentic Genealogy · kravtsovd/agentic-genealogy",
+      "version": "646ec6fe2d8a2bd7c1df013db89f93291a2e5332",
+      "url": "https://github.com/kravtsovd/agentic-genealogy/tree/646ec6fe2d8a2bd7c1df013db89f93291a2e5332"
+    },
+    "india": {
+      "name": "India Family Tree · krishnanunnir/india-family-tree",
+      "version": "7577e6d9a3a80b6088c2edb05e53f65b6d0ec761",
+      "url": "https://github.com/krishnanunnir/india-family-tree/tree/7577e6d9a3a80b6088c2edb05e53f65b6d0ec761"
+    },
+    "autoresearch": {
+      "name": "Autoresearch Genealogy · mattprusak/autoresearch-genealogy",
+      "version": "7c061e9653ec85a68ac71b0d918e90ccfafd393c",
+      "url": "https://github.com/mattprusak/autoresearch-genealogy/tree/7c061e9653ec85a68ac71b0d918e90ccfafd393c"
+    },
+    "paper-trail": {
+      "name": "Paper Trail · nachoiacovino/skills",
+      "version": "9a9be07684e10a620a16ce75a9b9b12787850ffe",
+      "url": "https://github.com/nachoiacovino/skills/tree/9a9be07684e10a620a16ce75a9b9b12787850ffe"
+    },
+    "sliday": {
+      "name": "Sliday · sliday/genealogy-research",
+      "version": "502bb7e5fa88294091285b2124031dbe3cf4f6d6",
+      "url": "https://github.com/sliday/genealogy-research/tree/502bb7e5fa88294091285b2124031dbe3cf4f6d6"
+    },
+    "kin": {
+      "name": "Kin · thaske/kin",
+      "version": "1ba8d0fcf50652e723496362e6ed6e09c9ea98e0",
+      "url": "https://github.com/thaske/kin/tree/1ba8d0fcf50652e723496362e6ed6e09c9ea98e0"
+    },
+    "ruiz": {
+      "name": "Steve Ruiz",
+      "version": "748db7297a86a7b02e2a8053bdac12928f7dfa5c",
+      "url": "https://gist.github.com/steveruizok/9741dbc3726334adbc037f7316aa1914/748db7297a86a7b02e2a8053bdac12928f7dfa5c"
+    },
+    "munz": {
+      "name": "Dan Munz",
+      "version": "2584bf3d55c0911d838e4f96f2c7d1d441537538",
+      "url": "https://gist.github.com/danmunz/85b7725536aed8730d5b7f25018d78c2/2584bf3d55c0911d838e4f96f2c7d1d441537538"
+    },
+    "kit": {
+      "name": "Field Kit",
+      "url": "README.md",
+      "version": "local"
+    },
+    "genesearch": {
+      "name": "GeneSearch · datamoc/genesearch",
+      "version": "e31b16feeb0933e47b590e0114f46b72310fe7d5",
+      "url": "https://github.com/datamoc/genesearch/tree/e31b16feeb0933e47b590e0114f46b72310fe7d5"
+    }
+  },
+  "skills": {
+    "genealogy-run": {
+      "title": "Lead a research session",
+      "description": "Coordinate a family history investigation from a starting question through bounded work rounds, review and a resumable handoff.",
+      "project": "kit",
+      "source": "README.md#genealogy-run"
+    },
+    "genealogy-interview": {
+      "title": "Collect family knowledge",
+      "description": "Interview relatives or turn authorized notes, corrections, photographs and oral history into attributed genealogy leads.",
+      "project": "kit",
+      "source": "README.md#genealogy-interview"
+    },
+    "genealogy-audit": {
+      "title": "Find the weakest link",
+      "description": "Review a GEDCOM export, pedigree, research vault or family tree for weak relationships, disconnected people, duplicate identities and timeline conflicts.",
+      "project": "kit",
+      "source": "README.md#genealogy-audit"
+    },
+    "genealogy-identities": {
+      "title": "Separate people with similar names",
+      "description": "Resolve competing identity hypotheses using name variants, household networks, occupations, addresses and contrary evidence.",
+      "project": "kit",
+      "source": "README.md#genealogy-identities"
+    },
+    "genealogy-locality": {
+      "title": "Find the right archive",
+      "description": "Map a historic town, changing borders, record creator, archive and surviving years before a genealogy search.",
+      "project": "kit",
+      "source": "README.md#genealogy-locality"
+    },
+    "genealogy-search": {
+      "title": "Search and record coverage",
+      "description": "Search genealogy catalogs, handwritten books, full text and archive indexes while distinguishing usable misses from access failures.",
+      "project": "kit",
+      "source": "README.md#genealogy-search"
+    },
+    "genealogy-read-record": {
+      "title": "Read the whole document",
+      "description": "Transcribe, translate and verify handwritten registers, certificates, clippings and photographs with reproducible image locators.",
+      "project": "kit",
+      "source": "README.md#genealogy-read-record"
+    },
+    "genealogy-households": {
+      "title": "Rebuild a household",
+      "description": "Connect census, address, marriage, civil, parish and court evidence across time without conflating residents or record types.",
+      "project": "kit",
+      "source": "README.md#genealogy-households"
+    },
+    "genealogy-migration": {
+      "title": "Reconstruct a crossing",
+      "description": "Reconcile passenger manifests, ports, border cards, citizenship papers and competing immigration dates.",
+      "project": "kit",
+      "source": "README.md#genealogy-migration"
+    },
+    "genealogy-jewish": {
+      "title": "Read Jewish family evidence",
+      "description": "Research Jewish families across languages through inscriptions, community records, books, burial societies and original vital records.",
+      "project": "kit",
+      "source": "README.md#genealogy-jewish"
+    },
+    "genealogy-galicia": {
+      "title": "Work across Polish and Galician borders",
+      "description": "Locate Polish, Galician, Ukrainian and neighboring records in regional catalogs, duplicate volumes, house registers and estate files.",
+      "project": "kit",
+      "source": "README.md#genealogy-galicia"
+    },
+    "genealogy-displacement": {
+      "title": "Trace wartime and displaced families",
+      "description": "Reconstruct persecution, wartime service, displacement, Holocaust and postwar records without inferring fate from a missing entry.",
+      "project": "kit",
+      "source": "README.md#genealogy-displacement"
+    },
+    "genealogy-world": {
+      "title": "Choose a regional search route",
+      "description": "Select archive paths for a family outside a familiar jurisdiction, including places with different scripts or disrupted records.",
+      "project": "kit",
+      "source": "README.md#genealogy-world"
+    },
+    "genealogy-context": {
+      "title": "Find the life behind a name",
+      "description": "Research occupations, buildings, community institutions, yearbooks, photographs and historical context for a documented family.",
+      "project": "kit",
+      "source": "README.md#genealogy-context"
+    },
+    "genealogy-proof": {
+      "title": "Challenge a proposed connection",
+      "description": "Review a relationship claim, resolve contradictions and write a reproducible genealogical evidence argument.",
+      "project": "kit",
+      "source": "README.md#genealogy-proof"
+    },
+    "genealogy-archive-request": {
+      "title": "Prepare a precise archive request",
+      "description": "Turn an offline genealogy lead into a scoped retrieval plan, fee decision or unsent request for the record custodian.",
+      "project": "kit",
+      "source": "README.md#genealogy-archive-request"
+    },
+    "genealogy-family-archive": {
+      "title": "Make a private family archive",
+      "description": "Turn reviewed genealogy evidence into person profiles, a private tree, readable stories and a correction workflow.",
+      "project": "kit",
+      "source": "README.md#genealogy-family-archive"
+    },
+    "genealogy-handoff": {
+      "title": "Continue without repeating searches",
+      "description": "Manage long family research projects with an evidence log, work queue, checkpoints, review decisions and recoverable backups.",
+      "project": "kit",
+      "source": "README.md#genealogy-handoff"
+    },
+    "genealogy-access": {
+      "title": "Get past a blocked research step",
+      "description": "Plan free account setup, handle restricted genealogy viewers and prepare precise human lookups when an agent lacks access.",
+      "project": "kit",
+      "source": "README.md#genealogy-access"
+    },
+    "genealogy-website": {
+      "title": "Build a family history website",
+      "description": "Create a mobile-friendly family archive from approved evidence, with person previews, source-linked profiles, corrections and safe release checks.",
+      "project": "kit",
+      "source": "README.md#genealogy-website"
+    },
+    "genealogy-notices": {
+      "title": "Find relatives in local notices",
+      "description": "Find overlooked family notices, social visits and association announcements when a newspaper surname search fails.",
+      "project": "kit",
+      "source": "README.md#genealogy-notices"
+    },
+    "genealogy-societies": {
+      "title": "Follow a burial society",
+      "description": "Trace a burial from a grave to plot rights, association records and a possible benefits file.",
+      "project": "kit",
+      "source": "README.md#genealogy-societies"
+    },
+    "genealogy-succession": {
+      "title": "Trace an estate through court files",
+      "description": "Follow an estate, guardianship or partition reference to a named heir when vital records are missing.",
+      "project": "kit",
+      "source": "README.md#genealogy-succession"
+    },
+    "genealogy-name-orders": {
+      "title": "Locate a documented name change",
+      "description": "Distinguish an informal spelling shift from a court order, naturalization change or administrative file.",
+      "project": "kit",
+      "source": "README.md#genealogy-name-orders"
+    },
+    "genealogy-siblings": {
+      "title": "Find parents through a sibling",
+      "description": "Use a deceased sibling’s own records to test a missing parent or migration link.",
+      "project": "kit",
+      "source": "README.md#genealogy-siblings"
+    },
+    "genealogy-service": {
+      "title": "Trace a service or pension file",
+      "description": "Look for a parent, spouse or sibling in conscription records, service papers and dependent claims.",
+      "project": "kit",
+      "source": "README.md#genealogy-service"
+    },
+    "genealogy-age-windows": {
+      "title": "Compare conflicting ages",
+      "description": "Turn reported ages into possible birth dates and identify the record that best tests a mismatch.",
+      "project": "kit",
+      "source": "README.md#genealogy-age-windows"
+    },
+    "genealogy-annotations": {
+      "title": "Follow corrections across siblings",
+      "description": "Trace delayed registrations and repeated marginal notes back to a shared marriage or recognition record.",
+      "project": "kit",
+      "source": "README.md#genealogy-annotations"
+    },
+    "genealogy-one-place": {
+      "title": "Reconstruct one small locality",
+      "description": "Test competing families with a bounded reconstruction of a building, block, village or register section.",
+      "project": "kit",
+      "source": "README.md#genealogy-one-place"
+    },
+    "genealogy-photo-dating": {
+      "title": "Date a photograph by its studio",
+      "description": "Narrow a family photograph’s date using a studio imprint, address history and independent dated evidence.",
+      "project": "kit",
+      "source": "README.md#genealogy-photo-dating"
+    },
+    "genealogy-inventories": {
+      "title": "Search inside archive inventories",
+      "description": "Find a person or town inside a collection inventory and trace the entry to its archival file.",
+      "project": "kit",
+      "source": "README.md#genealogy-inventories"
+    },
+    "genealogy-property-claims": {
+      "title": "Trace a property compensation case",
+      "description": "Connect a historical compensation index to the decision, property and supporting family documents.",
+      "project": "kit",
+      "source": "README.md#genealogy-property-claims"
+    },
+    "genealogy-address-history": {
+      "title": "Match old house and parcel numbers",
+      "description": "Test whether two historical addresses refer to the same plot, building or household.",
+      "project": "kit",
+      "source": "README.md#genealogy-address-history"
+    },
+    "genealogy-labor": {
+      "title": "Find a worker in trade and union records",
+      "description": "Use a historical occupation to find an employer, trade association, union local or benefit record.",
+      "project": "kit",
+      "source": "README.md#genealogy-labor"
+    },
+    "genealogy-marriage-papers": {
+      "title": "Recover papers filed for a marriage",
+      "description": "Follow a marriage register into the underlying application, supporting exhibits, banns and permissions.",
+      "project": "kit",
+      "source": "README.md#genealogy-marriage-papers"
+    },
+    "genealogy-testimony": {
+      "title": "Reconstruct a family from testimony",
+      "description": "Trace a deceased witness across testimony forms and separate family statements from derivative index entries.",
+      "project": "kit",
+      "source": "README.md#genealogy-testimony"
+    },
+    "genealogy-patronymics": {
+      "title": "Trace families before fixed surnames",
+      "description": "Link generations across patronymics and later hereditary surnames without inventing an earlier surname.",
+      "project": "kit",
+      "source": "README.md#genealogy-patronymics"
+    },
+    "genealogy-yearbooks": {
+      "title": "Find people beyond the class portrait",
+      "description": "Find overlooked photographs and activity records in school publications and verify who appears in them.",
+      "project": "kit",
+      "source": "README.md#genealogy-yearbooks"
+    },
+    "genealogy-local-books": {
+      "title": "Trace a local biography back to records",
+      "description": "Mine town and county histories for precise leads and check each claim against independent records.",
+      "project": "kit",
+      "source": "README.md#genealogy-local-books"
+    },
+    "genealogy-story-film": {
+      "title": "Plan an illustrated family timeline",
+      "description": "Prepare a sourced family film storyboard with illustrated scenes and a transition into a private archive.",
+      "project": "kit",
+      "source": "README.md#genealogy-story-film"
+    },
+    "genealogy-inbox": {
+      "title": "Find leads in unfiled evidence",
+      "description": "Search a private genealogy inbox for unassigned documents using addresses, witnesses and aliases. Map each passage to possible people or events.",
+      "project": "kit",
+      "source": "README.md#genealogy-inbox"
+    },
+    "genealogy-link-evidence": {
+      "title": "Cite the exact relationship",
+      "description": "Attach evidence to a specific relationship between two people. Handle direct siblings, unknown parents, adoption, stepfamilies and changing partnerships.",
+      "project": "kit",
+      "source": "README.md#genealogy-link-evidence"
+    },
+    "genealogy-proposals": {
+      "title": "Review recurring research suggestions",
+      "description": "Compare repeat genealogy suggestions with prior decisions and new citations. Keep an owner review history separate from research grades and tree edits.",
+      "project": "kit",
+      "source": "README.md#genealogy-proposals"
+    },
+    "genealogy-roundtrip": {
+      "title": "Test a family tree transfer",
+      "description": "Check a GEDCOM export and reimport for lost evidence, changed family roles, private material and duplicate people before a tree migration.",
+      "project": "kit",
+      "source": "README.md#genealogy-roundtrip"
+    },
+    "genealogy-branch-interviews": {
+      "title": "Compare memories across branches",
+      "description": "Plan separate conversations with relatives from different branches or compare existing oral histories for shared sources, prompted details and new leads.",
+      "project": "kit",
+      "source": "README.md#genealogy-branch-interviews"
+    },
+    "genealogy-chart-origins": {
+      "title": "Trace where a family tree came from",
+      "description": "Compare inherited charts, fan charts, printouts and online family trees to trace copying, missing relatives and later additions before accepting a relationship.",
+      "project": "kit",
+      "source": "README.md#genealogy-chart-origins"
+    },
+    "genealogy-france": {
+      "title": "Follow a family through French records",
+      "description": "Follow deceased people in French civil registers, Paris census images, official notices and specialized archives. Compare migrant households across borders.",
+      "project": "kit",
+      "source": "README.md#genealogy-france"
+    },
+    "genealogy-press-history": {
+      "title": "Find a story through local newspapers",
+      "description": "Identify surviving local newspaper titles and editions by town and period, verify an anecdote in context and trace reprints or corrections.",
+      "project": "kit",
+      "source": "README.md#genealogy-press-history"
+    },
+    "genealogy-kinship": {
+      "title": "Show how two people connect",
+      "description": "Trace a proposed connection between two people generation by generation with sources, uncertain links, shared ancestors and possible namesakes.",
+      "project": "kit",
+      "source": "README.md#genealogy-kinship"
+    },
+    "genealogy-cuth-unknown-parents": {
+      "title": "Unknown parentage and placements",
+      "description": "Unknown parentage and placements. Start with a documented placement, guardian or institution.",
+      "project": "cuth",
+      "source": "https://github.com/ItIsCuthNotCup/genealogy-agent-skills/blob/6f82faed3a8ec7f943d31afb57d4fc01ab83a5c1/adoptee-foundling-orphan-train-and-unknown-parentage-genealogy/SKILL.md",
+      "alternate": "genealogy-succession",
+      "path": "adoptee-foundling-orphan-train-and-unknown-parentage-genealogy/SKILL.md",
+      "sha256": "18dc28792aa89a8cf4abf10107c249f04a081e25449831c4d8b7aa11689df5a1",
+      "reference": "references/cuth/adoptee-foundling-orphan-train-and-unknown-parentage-genealogy.txt"
+    },
+    "genealogy-cuth-african-diaspora": {
+      "title": "African American and diaspora families",
+      "description": "African American and diaspora families. Build the first freely documented household and its neighbors.",
+      "project": "cuth",
+      "source": "https://github.com/ItIsCuthNotCup/genealogy-agent-skills/blob/6f82faed3a8ec7f943d31afb57d4fc01ab83a5c1/african-american-and-african-diaspora-genealogy/SKILL.md",
+      "alternate": "genealogy-households",
+      "path": "african-american-and-african-diaspora-genealogy/SKILL.md",
+      "sha256": "e3a61359ac333ef07e18143169a1a34542657d160176bd848a7e972717d2630b",
+      "reference": "references/cuth/african-american-and-african-diaspora-genealogy.txt"
+    },
+    "genealogy-cuth-minority-congregations": {
+      "title": "Dissenting and minority congregations",
+      "description": "Dissenting and minority congregations. Identify the meeting or congregation that served this place and language.",
+      "project": "cuth",
+      "source": "https://github.com/ItIsCuthNotCup/genealogy-agent-skills/blob/6f82faed3a8ec7f943d31afb57d4fc01ab83a5c1/amish-mennonite-quaker-huguenot-and-religious-minorities-genealogy/SKILL.md",
+      "alternate": "genealogy-societies",
+      "path": "amish-mennonite-quaker-huguenot-and-religious-minorities-genealogy/SKILL.md",
+      "sha256": "f1740e10c24fbc8b1c337308d8008ca921c74513f08f0716daa3a79e671b057e",
+      "reference": "references/cuth/amish-mennonite-quaker-huguenot-and-religious-minorities-genealogy.txt"
+    },
+    "genealogy-cuth-appalachia": {
+      "title": "Appalachian and southern US households",
+      "description": "Appalachian and southern US households. Map a family’s creek, adjoining parcels and tax district before searching another county.",
+      "project": "cuth",
+      "source": "https://github.com/ItIsCuthNotCup/genealogy-agent-skills/blob/6f82faed3a8ec7f943d31afb57d4fc01ab83a5c1/appalachian-melungeon-scots-borderer-and-southern-us-genealogy/SKILL.md",
+      "alternate": "genealogy-address-history",
+      "path": "appalachian-melungeon-scots-borderer-and-southern-us-genealogy/SKILL.md",
+      "sha256": "9d242395277731d5e93d36cda568b6d7fda12b9cdb36b5ce3bc45a4794fca417",
+      "reference": "references/cuth/appalachian-melungeon-scots-borderer-and-southern-us-genealogy.txt"
+    },
+    "genealogy-cuth-arab": {
+      "title": "Arab families across North Africa and West Asia",
+      "description": "Arab families across North Africa and West Asia. Copy the original name in Arabic, preserving the sequence and separating uncertain patronymics, place terms and honorifics.",
+      "project": "cuth",
+      "source": "https://github.com/ItIsCuthNotCup/genealogy-agent-skills/blob/6f82faed3a8ec7f943d31afb57d4fc01ab83a5c1/arab-levantine-egyptian-gulf-and-maghreb-genealogy/SKILL.md",
+      "alternate": "genealogy-patronymics",
+      "path": "arab-levantine-egyptian-gulf-and-maghreb-genealogy/SKILL.md",
+      "sha256": "5db22a2152b8d9dc7e8dd8e5d1c87ec85a1c1fc63d30085945459a9eb4d809f9",
+      "reference": "references/cuth/arab-levantine-egyptian-gulf-and-maghreb-genealogy.txt"
+    },
+    "genealogy-cuth-caucasus": {
+      "title": "Armenian, Assyrian and Caucasus families",
+      "description": "Armenian, Assyrian and Caucasus families. Pair the village name in the family’s script with the historic district and the church that served it.",
+      "project": "cuth",
+      "source": "https://github.com/ItIsCuthNotCup/genealogy-agent-skills/blob/6f82faed3a8ec7f943d31afb57d4fc01ab83a5c1/armenian-assyrian-and-caucasus-peoples-genealogy/SKILL.md",
+      "alternate": "genealogy-locality",
+      "path": "armenian-assyrian-and-caucasus-peoples-genealogy/SKILL.md",
+      "sha256": "9765cf955a078f0c2c105f55523ac27570cc8e0a69362baec588fc58a0deafba",
+      "reference": "references/cuth/armenian-assyrian-and-caucasus-peoples-genealogy.txt"
+    },
+    "genealogy-cuth-ashkenazi": {
+      "title": "Ashkenazi, Pale, Galicia and Litvak families",
+      "description": "Ashkenazi, Pale, Galicia and Litvak families. Rebuild one family from a child’s entry.",
+      "project": "cuth",
+      "source": "https://github.com/ItIsCuthNotCup/genealogy-agent-skills/blob/6f82faed3a8ec7f943d31afb57d4fc01ab83a5c1/ashkenazi-pale-galicia-litvak-jewish-genealogy/SKILL.md",
+      "alternate": "genealogy-annotations",
+      "path": "ashkenazi-pale-galicia-litvak-jewish-genealogy/SKILL.md",
+      "sha256": "2a6c0321c9d2bd41d02289ee9b1aff85f16bd80a84c05cad115827fb57f1a592",
+      "reference": "references/cuth/ashkenazi-pale-galicia-litvak-jewish-genealogy.txt"
+    },
+    "genealogy-cuth-mestizo": {
+      "title": "Brazilian, Mexican and Andean parish networks",
+      "description": "Brazilian, Mexican and Andean parish networks. Locate the parish and any dependent chapel for one settlement.",
+      "project": "cuth",
+      "source": "https://github.com/ItIsCuthNotCup/genealogy-agent-skills/blob/6f82faed3a8ec7f943d31afb57d4fc01ab83a5c1/brazilian-mexican-and-andean-indigenous-mestizo-genealogy/SKILL.md",
+      "alternate": "genealogy-marriage-papers",
+      "path": "brazilian-mexican-and-andean-indigenous-mestizo-genealogy/SKILL.md",
+      "sha256": "117ab56b49c5c97c4b7300d2fd4537bad982442609a3a56f724ac28f27eb8708",
+      "reference": "references/cuth/brazilian-mexican-and-andean-indigenous-mestizo-genealogy.txt"
+    },
+    "genealogy-cuth-commonwealth": {
+      "title": "Canadian, Australian and New Zealand arrivals",
+      "description": "Canadian, Australian and New Zealand arrivals. Identify the province, colony or state at the event date.",
+      "project": "cuth",
+      "source": "https://github.com/ItIsCuthNotCup/genealogy-agent-skills/blob/6f82faed3a8ec7f943d31afb57d4fc01ab83a5c1/canadian-australian-nz-commonwealth-genealogy/SKILL.md",
+      "alternate": "genealogy-migration",
+      "path": "canadian-australian-nz-commonwealth-genealogy/SKILL.md",
+      "sha256": "28709242cea95aa19fe5d2c55bdd1709c3af1b38b6808789f62dbefebbe0e066",
+      "reference": "references/cuth/canadian-australian-nz-commonwealth-genealogy.txt"
+    },
+    "genealogy-cuth-caribbean": {
+      "title": "Caribbean island and Creole records",
+      "description": "Caribbean island and Creole records. Date each island’s administration and language before choosing a register.",
+      "project": "cuth",
+      "source": "https://github.com/ItIsCuthNotCup/genealogy-agent-skills/blob/6f82faed3a8ec7f943d31afb57d4fc01ab83a5c1/caribbean-west-indian-and-creole-genealogy/SKILL.md",
+      "alternate": "genealogy-locality",
+      "path": "caribbean-west-indian-and-creole-genealogy/SKILL.md",
+      "sha256": "f24f4b1920582ea31497f513a04e84c5dd909d5d474c8f072d946f0f5b2c220d",
+      "reference": "references/cuth/caribbean-west-indian-and-creole-genealogy.txt"
+    },
+    "genealogy-cuth-burials": {
+      "title": "Burial registers and inscriptions",
+      "description": "Burial registers and inscriptions. Read the inscription line by line, retaining damaged letters, symbols and line breaks.",
+      "project": "cuth",
+      "source": "https://github.com/ItIsCuthNotCup/genealogy-agent-skills/blob/6f82faed3a8ec7f943d31afb57d4fc01ab83a5c1/cemetery-headstone-and-burial-forensics/SKILL.md",
+      "alternate": "genealogy-societies",
+      "path": "cemetery-headstone-and-burial-forensics/SKILL.md",
+      "sha256": "4b40b7f35127e36a611217d2f197d0d6d3bf9a1732d84b68cae4caa0e232d9f4",
+      "reference": "references/cuth/cemetery-headstone-and-burial-forensics.txt"
+    },
+    "genealogy-cuth-chinese": {
+      "title": "Chinese and overseas family origins",
+      "description": "Chinese and overseas family origins. Keep characters, dialect spellings and migration names together.",
+      "project": "cuth",
+      "source": "https://github.com/ItIsCuthNotCup/genealogy-agent-skills/blob/6f82faed3a8ec7f943d31afb57d4fc01ab83a5c1/chinese-taiwanese-and-overseas-huaqiao-genealogy/SKILL.md",
+      "alternate": "genealogy-local-books",
+      "path": "chinese-taiwanese-and-overseas-huaqiao-genealogy/SKILL.md",
+      "sha256": "397397c1ad2d5dd37764d7608d8f7548e588bd42c9096c06e8a4440b531c48d6",
+      "reference": "references/cuth/chinese-taiwanese-and-overseas-huaqiao-genealogy.txt"
+    },
+    "genealogy-cuth-colonial-us": {
+      "title": "Colonial and early US records",
+      "description": "Colonial and early US records. Determine which court handled the locality before county formation.",
+      "project": "cuth",
+      "source": "https://github.com/ItIsCuthNotCup/genealogy-agent-skills/blob/6f82faed3a8ec7f943d31afb57d4fc01ab83a5c1/colonial-american-and-us-state-records/SKILL.md",
+      "alternate": "genealogy-succession",
+      "path": "colonial-american-and-us-state-records/SKILL.md",
+      "sha256": "05bfdb581d80735a2cc13ad5290e85a353932163d2d45cc0830a1e8aa6a99386",
+      "reference": "references/cuth/colonial-american-and-us-state-records.txt"
+    },
+    "genealogy-cuth-dna": {
+      "title": "Review genetic genealogy evidence privately",
+      "description": "Review genetic genealogy evidence privately. Use only an owner-authorized, de-identified summary in a human review.",
+      "project": "cuth",
+      "source": "https://github.com/ItIsCuthNotCup/genealogy-agent-skills/blob/6f82faed3a8ec7f943d31afb57d4fc01ab83a5c1/dna-genetic-genealogy-methodology/SKILL.md",
+      "alternate": "genealogy-kinship",
+      "path": "dna-genetic-genealogy-methodology/SKILL.md",
+      "sha256": "d5138e214f9adf80876c11b6d631729e934992bb53f5f3aea79f91635264edb9",
+      "reference": "references/cuth/dna-genetic-genealogy-methodology.txt"
+    },
+    "genealogy-cuth-benelux": {
+      "title": "Dutch, Flemish and Benelux households",
+      "description": "Dutch, Flemish and Benelux households. Read the population register for an entry and departure date.",
+      "project": "cuth",
+      "source": "https://github.com/ItIsCuthNotCup/genealogy-agent-skills/blob/6f82faed3a8ec7f943d31afb57d4fc01ab83a5c1/dutch-flemish-benelux-genealogy/SKILL.md",
+      "alternate": "genealogy-marriage-papers",
+      "path": "dutch-flemish-benelux-genealogy/SKILL.md",
+      "sha256": "c85f6a19b01c12ee8573c7ff150a5695dd5b763ab05172d95404b4aeeaa3d98e",
+      "reference": "references/cuth/dutch-flemish-benelux-genealogy.txt"
+    },
+    "genealogy-cuth-east-asia": {
+      "title": "East and Southeast Asian diaspora routes",
+      "description": "East and Southeast Asian diaspora routes. Begin with an overseas community record carrying a place in its original script.",
+      "project": "cuth",
+      "source": "https://github.com/ItIsCuthNotCup/genealogy-agent-skills/blob/6f82faed3a8ec7f943d31afb57d4fc01ab83a5c1/east-and-southeast-asian-genealogy/SKILL.md",
+      "alternate": "genealogy-migration",
+      "path": "east-and-southeast-asian-genealogy/SKILL.md",
+      "sha256": "822b12f95c6e574f9b543ef8ebb2d4c48fde0cedc54bf3e291d3ecea4fe51a08",
+      "reference": "references/cuth/east-and-southeast-asian-genealogy.txt"
+    },
+    "genealogy-cuth-citation": {
+      "title": "Write a reproducible evidence argument",
+      "description": "Write a reproducible evidence argument. Choose one claim and make a layered citation from the record creator to volume, page, entry and host image.",
+      "project": "cuth",
+      "source": "https://github.com/ItIsCuthNotCup/genealogy-agent-skills/blob/6f82faed3a8ec7f943d31afb57d4fc01ab83a5c1/evidence-citation-and-gps-proof-writer/SKILL.md",
+      "alternate": "genealogy-proof",
+      "path": "evidence-citation-and-gps-proof-writer/SKILL.md",
+      "sha256": "62ee340bb01fd4884223ed0eec148e3eed6b5ab46026862c835c2d03de3533a1",
+      "reference": "references/cuth/evidence-citation-and-gps-proof-writer.txt"
+    },
+    "genealogy-cuth-reunification": {
+      "title": "Historical family separation and tracing",
+      "description": "Historical family separation and tracing. Create two timelines from the last documented contact, one for each deceased person.",
+      "project": "cuth",
+      "source": "https://github.com/ItIsCuthNotCup/genealogy-agent-skills/blob/6f82faed3a8ec7f943d31afb57d4fc01ab83a5c1/family-reunification-and-tracing-bridge/SKILL.md",
+      "alternate": "genealogy-displacement",
+      "path": "family-reunification-and-tracing-bridge/SKILL.md",
+      "sha256": "7f64cbfefe2af318704400678019521b6d0eea80d73357e1566d392267f86484",
+      "reference": "references/cuth/family-reunification-and-tracing-bridge.txt"
+    },
+    "genealogy-cuth-finnic": {
+      "title": "Finnish, Sámi and Arctic communities",
+      "description": "Finnish, Sámi and Arctic communities. Follow household page references through successive communion or moving registers.",
+      "project": "cuth",
+      "source": "https://github.com/ItIsCuthNotCup/genealogy-agent-skills/blob/6f82faed3a8ec7f943d31afb57d4fc01ab83a5c1/finnish-sami-baltic-finnic-and-arctic-indigenous-genealogy/SKILL.md",
+      "alternate": "genealogy-households",
+      "path": "finnish-sami-baltic-finnic-and-arctic-indigenous-genealogy/SKILL.md",
+      "sha256": "cee69bc8bc48664d60247aaa23f3774ccaec657a46259ce32dd4e6364063b16d",
+      "reference": "references/cuth/finnish-sami-baltic-finnic-and-arctic-indigenous-genealogy.txt"
+    },
+    "genealogy-cuth-francophone": {
+      "title": "Francophone civil records across borders",
+      "description": "Francophone civil records across borders. Start with the exact commune on a civil act and record historical administration and date system.",
+      "project": "cuth",
+      "source": "https://github.com/ItIsCuthNotCup/genealogy-agent-skills/blob/6f82faed3a8ec7f943d31afb57d4fc01ab83a5c1/french-belgian-francophone-genealogy/SKILL.md",
+      "alternate": "genealogy-france",
+      "path": "french-belgian-francophone-genealogy/SKILL.md",
+      "sha256": "0297fe48e7aceeb0032436a1dcd6077899e24ca56a152be3077f8470a0f2e807",
+      "reference": "references/cuth/french-belgian-francophone-genealogy.txt"
+    },
+    "genealogy-cuth-gps": {
+      "title": "Plan a proof-standard investigation",
+      "description": "Plan a proof-standard investigation. Write one testable relationship and its strongest rival.",
+      "project": "cuth",
+      "source": "https://github.com/ItIsCuthNotCup/genealogy-agent-skills/blob/6f82faed3a8ec7f943d31afb57d4fc01ab83a5c1/genealogy-gps-research/SKILL.md",
+      "alternate": "genealogy-proof",
+      "path": "genealogy-gps-research/SKILL.md",
+      "sha256": "e9307ffeb01d232490bb727bfa9d16019437de3cf46c6ddc20179f8cab870fa4",
+      "reference": "references/cuth/genealogy-gps-research.txt"
+    },
+    "genealogy-cuth-dach": {
+      "title": "German, Austrian and Swiss origins",
+      "description": "German, Austrian and Swiss origins. Determine the historical municipality, confession where documented and relevant register office.",
+      "project": "cuth",
+      "source": "https://github.com/ItIsCuthNotCup/genealogy-agent-skills/blob/6f82faed3a8ec7f943d31afb57d4fc01ab83a5c1/german-austrian-swiss-dach-genealogy/SKILL.md",
+      "alternate": "genealogy-locality",
+      "path": "german-austrian-swiss-dach-genealogy/SKILL.md",
+      "sha256": "9d7ad2f7b091827a36eb5041688256037ad8a77ccad144a2f7f8ad5c24228a76",
+      "reference": "references/cuth/german-austrian-swiss-dach-genealogy.txt"
+    },
+    "genealogy-cuth-balkans": {
+      "title": "Greek, Balkan and Mediterranean families",
+      "description": "Greek, Balkan and Mediterranean families. Keep the historical village, district, jurisdiction and original alphabet on one locality card.",
+      "project": "cuth",
+      "source": "https://github.com/ItIsCuthNotCup/genealogy-agent-skills/blob/6f82faed3a8ec7f943d31afb57d4fc01ab83a5c1/greek-balkan-and-mediterranean-genealogy/SKILL.md",
+      "alternate": "genealogy-siblings",
+      "path": "greek-balkan-and-mediterranean-genealogy/SKILL.md",
+      "sha256": "0d0dfd86db58b1452a313ddd0bcc2b8c8725a0c6502891e27292b1743b954348",
+      "reference": "references/cuth/greek-balkan-and-mediterranean-genealogy.txt"
+    },
+    "genealogy-cuth-ocr": {
+      "title": "Find a notice missed by text recognition",
+      "description": "Find a notice missed by text recognition. Choose a known printed control on the same issue.",
+      "project": "cuth",
+      "source": "https://github.com/ItIsCuthNotCup/genealogy-agent-skills/blob/6f82faed3a8ec7f943d31afb57d4fc01ab83a5c1/historic-newspaper-ocr-and-obituary-mining/SKILL.md",
+      "alternate": "genealogy-press-history",
+      "path": "historic-newspaper-ocr-and-obituary-mining/SKILL.md",
+      "sha256": "351bcf93a6fef144f5ae2723a2d619978a26db30e390f012988f8c8640d7cc59",
+      "reference": "references/cuth/historic-newspaper-ocr-and-obituary-mining.txt"
+    },
+    "genealogy-cuth-borders": {
+      "title": "Resolve a place that changed jurisdiction",
+      "description": "Resolve a place that changed jurisdiction. Plot the event on a dated map.",
+      "project": "cuth",
+      "source": "https://github.com/ItIsCuthNotCup/genealogy-agent-skills/blob/6f82faed3a8ec7f943d31afb57d4fc01ab83a5c1/historical-geopolitics-and-place-name-resolver/SKILL.md",
+      "alternate": "genealogy-locality",
+      "path": "historical-geopolitics-and-place-name-resolver/SKILL.md",
+      "sha256": "22d2b74a82d4822e0f7557ddf502af03c992d36516bb07a1e03bf245d3005386",
+      "reference": "references/cuth/historical-geopolitics-and-place-name-resolver.txt"
+    },
+    "genealogy-cuth-carpathians": {
+      "title": "Hungarian, Romanian and Carpathian records",
+      "description": "Hungarian, Romanian and Carpathian records. List the village in each administrative language with county, parish and nearby market town.",
+      "project": "cuth",
+      "source": "https://github.com/ItIsCuthNotCup/genealogy-agent-skills/blob/6f82faed3a8ec7f943d31afb57d4fc01ab83a5c1/hungarian-romanian-moldovan-and-carpathian-genealogy/SKILL.md",
+      "alternate": "genealogy-address-history",
+      "path": "hungarian-romanian-moldovan-and-carpathian-genealogy/SKILL.md",
+      "sha256": "2c87ca41373bcba8897cd7b31d1989977c1eb4b3a3e7d26903b1fd8685a7e29d",
+      "reference": "references/cuth/hungarian-romanian-moldovan-and-carpathian-genealogy.txt"
+    },
+    "genealogy-cuth-iberia": {
+      "title": "Spanish and Portuguese family names",
+      "description": "Spanish and Portuguese family names. Copy both parents’ names as written and note surname order for each child.",
+      "project": "cuth",
+      "source": "https://github.com/ItIsCuthNotCup/genealogy-agent-skills/blob/6f82faed3a8ec7f943d31afb57d4fc01ab83a5c1/iberian-spanish-portuguese-genealogy/SKILL.md",
+      "alternate": "genealogy-siblings",
+      "path": "iberian-spanish-portuguese-genealogy/SKILL.md",
+      "sha256": "e106854b65577d956768e2c59f8935fb78c658a47a1c857dbb1efb7aeccf1e57",
+      "reference": "references/cuth/iberian-spanish-portuguese-genealogy.txt"
+    },
+    "genealogy-cuth-name-change": {
+      "title": "Reconstruct an immigrant’s name sequence",
+      "description": "Reconstruct an immigrant’s name sequence. Build a dated list of signatures, clerk spellings, aliases and names supplied by relatives.",
+      "project": "cuth",
+      "source": "https://github.com/ItIsCuthNotCup/genealogy-agent-skills/blob/6f82faed3a8ec7f943d31afb57d4fc01ab83a5c1/immigrant-name-change-forensics/SKILL.md",
+      "alternate": "genealogy-name-orders",
+      "path": "immigrant-name-change-forensics/SKILL.md",
+      "sha256": "98e473e99aadbd0e3764bb8d48df70a2bd0966534250a0d95ce18771c7ead41f",
+      "reference": "references/cuth/immigrant-name-change-forensics.txt"
+    },
+    "genealogy-cuth-south-asia": {
+      "title": "South Asian ancestral localities",
+      "description": "South Asian ancestral localities. Separate the home village, ancestral village, district headquarters and registration office.",
+      "project": "cuth",
+      "source": "https://github.com/ItIsCuthNotCup/genealogy-agent-skills/blob/6f82faed3a8ec7f943d31afb57d4fc01ab83a5c1/indian-south-asian-genealogy/SKILL.md",
+      "alternate": "genealogy-locality",
+      "path": "indian-south-asian-genealogy/SKILL.md",
+      "sha256": "5e9d9ed95956639abf4a8ad0945315e69e0ca1d267e6c4f97f64afbd17fe3f98",
+      "reference": "references/cuth/indian-south-asian-genealogy.txt"
+    },
+    "genealogy-cuth-indigenous": {
+      "title": "Indigenous and First Nations records",
+      "description": "Indigenous and First Nations records. Start with community-authored research guidance and permission limits.",
+      "project": "cuth",
+      "source": "https://github.com/ItIsCuthNotCup/genealogy-agent-skills/blob/6f82faed3a8ec7f943d31afb57d4fc01ab83a5c1/indigenous-native-american-and-first-nations-genealogy/SKILL.md",
+      "alternate": "genealogy-access",
+      "path": "indigenous-native-american-and-first-nations-genealogy/SKILL.md",
+      "sha256": "4c7d3863bc5b532521b4749c4aaa76a4829a94bef61cbaa576854382c09c1a81",
+      "reference": "references/cuth/indigenous-native-american-and-first-nations-genealogy.txt"
+    },
+    "genealogy-cuth-tree": {
+      "title": "Design a tree that exposes uncertainty",
+      "description": "Design a tree that exposes uncertainty. Choose a reviewed anchor and trace two generations by stable IDs.",
+      "project": "cuth",
+      "source": "https://github.com/ItIsCuthNotCup/genealogy-agent-skills/blob/6f82faed3a8ec7f943d31afb57d4fc01ab83a5c1/interactive-family-tree-builder/SKILL.md",
+      "alternate": "genealogy-website",
+      "path": "interactive-family-tree-builder/SKILL.md",
+      "sha256": "7bb7fbbcaa062c67cd939963d2693c330404aba52d181c36759c33a3cc4f316b",
+      "reference": "references/cuth/interactive-family-tree-builder.txt"
+    },
+    "genealogy-cuth-ireland": {
+      "title": "Irish townlands and parishes",
+      "description": "Irish townlands and parishes. Locate the townland and distinguish civil parish, religious parish and registration district.",
+      "project": "cuth",
+      "source": "https://github.com/ItIsCuthNotCup/genealogy-agent-skills/blob/6f82faed3a8ec7f943d31afb57d4fc01ab83a5c1/irish-catholic-and-all-ireland-32-county-genealogy/SKILL.md",
+      "alternate": "genealogy-one-place",
+      "path": "irish-catholic-and-all-ireland-32-county-genealogy/SKILL.md",
+      "sha256": "2e7c1860e94293aaeba398d38cbaeeb66e07cb5a6b63f185f3599f4cf0b5d341",
+      "reference": "references/cuth/irish-catholic-and-all-ireland-32-county-genealogy.txt"
+    },
+    "genealogy-cuth-italy": {
+      "title": "Italian civil and marriage files",
+      "description": "Italian civil and marriage files. Identify the comune and any frazione.",
+      "project": "cuth",
+      "source": "https://github.com/ItIsCuthNotCup/genealogy-agent-skills/blob/6f82faed3a8ec7f943d31afb57d4fc01ab83a5c1/italian-state-archives-genealogy/SKILL.md",
+      "alternate": "genealogy-marriage-papers",
+      "path": "italian-state-archives-genealogy/SKILL.md",
+      "sha256": "44b6c3511a8e098e9afa31734e8925c63b8434de50d1c4891b68cc1f84393c9a",
+      "reference": "references/cuth/italian-state-archives-genealogy.txt"
+    },
+    "genealogy-cuth-japan-korea": {
+      "title": "Japanese, Okinawan and Korean records",
+      "description": "Japanese, Okinawan and Korean records. Preserve the original characters and distinguish registered domicile from residence.",
+      "project": "cuth",
+      "source": "https://github.com/ItIsCuthNotCup/genealogy-agent-skills/blob/6f82faed3a8ec7f943d31afb57d4fc01ab83a5c1/japanese-okinawan-and-korean-genealogy/SKILL.md",
+      "alternate": "genealogy-chart-origins",
+      "path": "japanese-okinawan-and-korean-genealogy/SKILL.md",
+      "sha256": "6717d6a897438f43452ecca1d7a38a6c95c684bc5f4f03a2168e0c935cc8a5cc",
+      "reference": "references/cuth/japanese-okinawan-and-korean-genealogy.txt"
+    },
+    "genealogy-cuth-holocaust": {
+      "title": "Holocaust and diaspora evidence",
+      "description": "Holocaust and diaspora evidence. Build a timeline from the last verified home.",
+      "project": "cuth",
+      "source": "https://github.com/ItIsCuthNotCup/genealogy-agent-skills/blob/6f82faed3a8ec7f943d31afb57d4fc01ab83a5c1/jewish-holocaust-and-diaspora-genealogy/SKILL.md",
+      "alternate": "genealogy-testimony",
+      "path": "jewish-holocaust-and-diaspora-genealogy/SKILL.md",
+      "sha256": "a943337f3a800684c9d68a9e0efd770eb8cb9fd1d5c2423928635d36724b2ec0",
+      "reference": "references/cuth/jewish-holocaust-and-diaspora-genealogy.txt"
+    },
+    "genealogy-cuth-land": {
+      "title": "Trace a parcel through associates",
+      "description": "Trace a parcel through associates. Transcribe adjoining owners and witnesses from one dated deed.",
+      "project": "cuth",
+      "source": "https://github.com/ItIsCuthNotCup/genealogy-agent-skills/blob/6f82faed3a8ec7f943d31afb57d4fc01ab83a5c1/land-probate-and-fan-club-archaeology/SKILL.md",
+      "alternate": "genealogy-property-claims",
+      "path": "land-probate-and-fan-club-archaeology/SKILL.md",
+      "sha256": "67466a73aa56462dae4b248c9624fea81d4ff86c2e79606637238ab0fcc66565",
+      "reference": "references/cuth/land-probate-and-fan-club-archaeology.txt"
+    },
+    "genealogy-cuth-latin-america": {
+      "title": "Latin American and Hispanic households",
+      "description": "Latin American and Hispanic households. Compare parish and civil entries for one event.",
+      "project": "cuth",
+      "source": "https://github.com/ItIsCuthNotCup/genealogy-agent-skills/blob/6f82faed3a8ec7f943d31afb57d4fc01ab83a5c1/latin-american-caribbean-and-hispanic-genealogy/SKILL.md",
+      "alternate": "genealogy-patronymics",
+      "path": "latin-american-caribbean-and-hispanic-genealogy/SKILL.md",
+      "sha256": "d767771f5d53483c4f2fc84f234fe87be5c01f4b46189b7519438f89e39da06a",
+      "reference": "references/cuth/latin-american-caribbean-and-hispanic-genealogy.txt"
+    },
+    "genealogy-cuth-borderlands": {
+      "title": "Families displaced across empires",
+      "description": "Families displaced across empires. Choose a dated border crossing or displacement.",
+      "project": "cuth",
+      "source": "https://github.com/ItIsCuthNotCup/genealogy-agent-skills/blob/6f82faed3a8ec7f943d31afb57d4fc01ab83a5c1/middle-eastern-armenian-romani-and-post-soviet-genealogy/SKILL.md",
+      "alternate": "genealogy-displacement",
+      "path": "middle-eastern-armenian-romani-and-post-soviet-genealogy/SKILL.md",
+      "sha256": "b01be2331f1f342df985e18eee679c67a57cf3edf1443fc27a61734cbf51f0e0",
+      "reference": "references/cuth/middle-eastern-armenian-romani-and-post-soviet-genealogy.txt"
+    },
+    "genealogy-cuth-manifests": {
+      "title": "Reconcile passenger lists and borders",
+      "description": "Reconcile passenger lists and borders. Read the headings for the exact voyage.",
+      "project": "cuth",
+      "source": "https://github.com/ItIsCuthNotCup/genealogy-agent-skills/blob/6f82faed3a8ec7f943d31afb57d4fc01ab83a5c1/migration-ship-manifests-and-border-crossings/SKILL.md",
+      "alternate": "genealogy-migration",
+      "path": "migration-ship-manifests-and-border-crossings/SKILL.md",
+      "sha256": "8192513c08a79b6af7fdf221f159074bf4271e9d9d50a5333853551d63ac3e2c",
+      "reference": "references/cuth/migration-ship-manifests-and-border-crossings.txt"
+    },
+    "genealogy-cuth-pensions": {
+      "title": "Military service and pension dependents",
+      "description": "Military service and pension dependents. Match unit, rank, service number and enrollment place before combining records.",
+      "project": "cuth",
+      "source": "https://github.com/ItIsCuthNotCup/genealogy-agent-skills/blob/6f82faed3a8ec7f943d31afb57d4fc01ab83a5c1/military-service-and-pension-forensics/SKILL.md",
+      "alternate": "genealogy-service",
+      "path": "military-service-and-pension-forensics/SKILL.md",
+      "sha256": "043f1dede7d47223524f0e62499bdd14297cb900f59e08e2f161f4c0f57f301f",
+      "reference": "references/cuth/military-service-and-pension-forensics.txt"
+    },
+    "genealogy-cuth-nordic": {
+      "title": "Nordic household moves",
+      "description": "Nordic household moves. Follow the household through parish examination books or equivalent local registers.",
+      "project": "cuth",
+      "source": "https://github.com/ItIsCuthNotCup/genealogy-agent-skills/blob/6f82faed3a8ec7f943d31afb57d4fc01ab83a5c1/nordic-scandinavian-genealogy/SKILL.md",
+      "alternate": "genealogy-households",
+      "path": "nordic-scandinavian-genealogy/SKILL.md",
+      "sha256": "aa1b423f4d1d29954e4ef4e53e8e096f5378d301e194cce524a9da94069b79fd",
+      "reference": "references/cuth/nordic-scandinavian-genealogy.txt"
+    },
+    "genealogy-cuth-books": {
+      "title": "Find a person in digitized books",
+      "description": "Find a person in digitized books. Identify a likely institution or locality and search catalogs by subject in multiple languages.",
+      "project": "cuth",
+      "source": "https://github.com/ItIsCuthNotCup/genealogy-agent-skills/blob/6f82faed3a8ec7f943d31afb57d4fc01ab83a5c1/open-archives-and-books/SKILL.md",
+      "alternate": "genealogy-local-books",
+      "path": "open-archives-and-books/SKILL.md",
+      "sha256": "0c0d59712e7ddc30d43c94f51ec9fb33fb044933385492f1e5d0570db397c640",
+      "reference": "references/cuth/open-archives-and-books.txt"
+    },
+    "genealogy-cuth-heirloom": {
+      "title": "Use an heirloom to test a story",
+      "description": "Use an heirloom to test a story. Separate maker, owner, giver, recipient and person pictured.",
+      "project": "cuth",
+      "source": "https://github.com/ItIsCuthNotCup/genealogy-agent-skills/blob/6f82faed3a8ec7f943d31afb57d4fc01ab83a5c1/oral-history-heirloom-and-photo-dating/SKILL.md",
+      "alternate": "genealogy-photo-dating",
+      "path": "oral-history-heirloom-and-photo-dating/SKILL.md",
+      "sha256": "d270ad888406a6629bd65d10b954dd74039d3e2aabdd5655a92f0c082addb4ed",
+      "reference": "references/cuth/oral-history-heirloom-and-photo-dating.txt"
+    },
+    "genealogy-cuth-pacific": {
+      "title": "Pacific island families",
+      "description": "Pacific island families. Record island, village, language and any names or titles in the source’s own order.",
+      "project": "cuth",
+      "source": "https://github.com/ItIsCuthNotCup/genealogy-agent-skills/blob/6f82faed3a8ec7f943d31afb57d4fc01ab83a5c1/pacific-islander-polynesian-micronesian-melanesian-genealogy/SKILL.md",
+      "alternate": "genealogy-branch-interviews",
+      "path": "pacific-islander-polynesian-micronesian-melanesian-genealogy/SKILL.md",
+      "sha256": "07650380953dd1d3e7703be1b33c1d8f471aafd9911d2e5cb8a07c1a72662899",
+      "reference": "references/cuth/pacific-islander-polynesian-micronesian-melanesian-genealogy.txt"
+    },
+    "genealogy-cuth-dating": {
+      "title": "Handwriting, calendars and historical sums",
+      "description": "Handwriting, calendars and historical sums. Copy the phrase literally and compare uncertain symbols with the same clerk’s nearby examples.",
+      "project": "cuth",
+      "source": "https://github.com/ItIsCuthNotCup/genealogy-agent-skills/blob/6f82faed3a8ec7f943d31afb57d4fc01ab83a5c1/paleography-calendar-and-historical-currency/SKILL.md",
+      "alternate": "genealogy-read-record",
+      "path": "paleography-calendar-and-historical-currency/SKILL.md",
+      "sha256": "f45fb9fe3281a953f2d9b4443d66cfcf295ad7d2b7088478a350efb8c8c866e7",
+      "reference": "references/cuth/paleography-calendar-and-historical-currency.txt"
+    },
+    "genealogy-cuth-persian-jewish": {
+      "title": "Persian and Caucasus Jewish records",
+      "description": "Persian and Caucasus Jewish records. Compare civil and religious names in their source scripts, retaining patronymics and community names.",
+      "project": "cuth",
+      "source": "https://github.com/ItIsCuthNotCup/genealogy-agent-skills/blob/6f82faed3a8ec7f943d31afb57d4fc01ab83a5c1/persian-azerbaijani-caucasus-jewish-genealogy/SKILL.md",
+      "alternate": "genealogy-jewish",
+      "path": "persian-azerbaijani-caucasus-jewish-genealogy/SKILL.md",
+      "sha256": "94f0915998f5d0fbd89fd5b3a96da3e9689dce719860dd051d157ff7e3258c90",
+      "reference": "references/cuth/persian-azerbaijani-caucasus-jewish-genealogy.txt"
+    },
+    "genealogy-cuth-central-europe": {
+      "title": "Polish, Ukrainian and Czech registers",
+      "description": "Polish, Ukrainian and Czech registers. Choose the historical town and religious or civil register serving it in the event year.",
+      "project": "cuth",
+      "source": "https://github.com/ItIsCuthNotCup/genealogy-agent-skills/blob/6f82faed3a8ec7f943d31afb57d4fc01ab83a5c1/polish-ukrainian-czech-central-european-genealogy/SKILL.md",
+      "alternate": "genealogy-galicia",
+      "path": "polish-ukrainian-czech-central-european-genealogy/SKILL.md",
+      "sha256": "3aef8b172b2942f2f8adeff4ac121c9471a1714c83b114fafeb311bbc5598c78",
+      "reference": "references/cuth/polish-ukrainian-czech-central-european-genealogy.txt"
+    },
+    "genealogy-cuth-acadia": {
+      "title": "Québec, Acadian, Cajun and Métis sources",
+      "description": "Québec, Acadian, Cajun and Métis sources. Follow a couple through marriage, children’s baptisms and later settlement.",
+      "project": "cuth",
+      "source": "https://github.com/ItIsCuthNotCup/genealogy-agent-skills/blob/6f82faed3a8ec7f943d31afb57d4fc01ab83a5c1/quebecois-acadian-cajun-and-metis-francophone-americas-genealogy/SKILL.md",
+      "alternate": "genealogy-migration",
+      "path": "quebecois-acadian-cajun-and-metis-francophone-americas-genealogy/SKILL.md",
+      "sha256": "9368fcbd80e5911e1776718120e359a9f5ac9491ab23af502b666faccee4dd3c",
+      "reference": "references/cuth/quebecois-acadian-cajun-and-metis-francophone-americas-genealogy.txt"
+    },
+    "genealogy-cuth-travellers": {
+      "title": "Romani, Sinti and Traveller family routes",
+      "description": "Romani, Sinti and Traveller family routes. Map dated fairs, workplaces, parish events and witnesses across several jurisdictions.",
+      "project": "cuth",
+      "source": "https://github.com/ItIsCuthNotCup/genealogy-agent-skills/blob/6f82faed3a8ec7f943d31afb57d4fc01ab83a5c1/romani-sinti-and-irish-traveller-genealogy/SKILL.md",
+      "alternate": "genealogy-one-place",
+      "path": "romani-sinti-and-irish-traveller-genealogy/SKILL.md",
+      "sha256": "31d6350522a938a1327431027759490b4955ca8f5602ebe1e516edde785637e0",
+      "reference": "references/cuth/romani-sinti-and-irish-traveller-genealogy.txt"
+    },
+    "genealogy-cuth-eastern-europe": {
+      "title": "Russian, Ukrainian, Belarusian and Baltic households",
+      "description": "Russian, Ukrainian, Belarusian and Baltic households. Locate the relevant district, estate or congregation at the event date.",
+      "project": "cuth",
+      "source": "https://github.com/ItIsCuthNotCup/genealogy-agent-skills/blob/6f82faed3a8ec7f943d31afb57d4fc01ab83a5c1/russian-ukrainian-belarusian-and-baltic-genealogy/SKILL.md",
+      "alternate": "genealogy-age-windows",
+      "path": "russian-ukrainian-belarusian-and-baltic-genealogy/SKILL.md",
+      "sha256": "0dcc6cfcec85133530610699b1ce563f6f56aaf80a18452a5856b4b8fb3ae347",
+      "reference": "references/cuth/russian-ukrainian-belarusian-and-baltic-genealogy.txt"
+    },
+    "genealogy-cuth-celtic": {
+      "title": "Highland, Welsh, Cornish and Manx names",
+      "description": "Highland, Welsh, Cornish and Manx names. Identify the parish, language and farm, township or house name.",
+      "project": "cuth",
+      "source": "https://github.com/ItIsCuthNotCup/genealogy-agent-skills/blob/6f82faed3a8ec7f943d31afb57d4fc01ab83a5c1/scottish-highland-gaelic-welsh-cornish-and-manx-celtic-genealogy/SKILL.md",
+      "alternate": "genealogy-patronymics",
+      "path": "scottish-highland-gaelic-welsh-cornish-and-manx-celtic-genealogy/SKILL.md",
+      "sha256": "cb75a8ef8d88f61166ebeda7d5a1d5ee5909a5d66a295c5019c00b8a567b9ed7",
+      "reference": "references/cuth/scottish-highland-gaelic-welsh-cornish-and-manx-celtic-genealogy.txt"
+    },
+    "genealogy-cuth-sephardic": {
+      "title": "Sephardic, Maghrebi and Mizrahi families",
+      "description": "Sephardic, Maghrebi and Mizrahi families. Keep Hebrew, Arabic, Ladino and civil forms where observed.",
+      "project": "cuth",
+      "source": "https://github.com/ItIsCuthNotCup/genealogy-agent-skills/blob/6f82faed3a8ec7f943d31afb57d4fc01ab83a5c1/sephardic-maghrebi-mizrahi-jewish-genealogy/SKILL.md",
+      "alternate": "genealogy-jewish",
+      "path": "sephardic-maghrebi-mizrahi-jewish-genealogy/SKILL.md",
+      "sha256": "bdfcd02bc038f6dffca6a67640a8f2e01fb3f14f3f0df0570c80040e52915f1b",
+      "reference": "references/cuth/sephardic-maghrebi-mizrahi-jewish-genealogy.txt"
+    },
+    "genealogy-cuth-forced-labor": {
+      "title": "Slavery, indenture and forced labor",
+      "description": "Slavery, indenture and forced labor. Identify the coercive system, time, authority and record purpose.",
+      "project": "cuth",
+      "source": "https://github.com/ItIsCuthNotCup/genealogy-agent-skills/blob/6f82faed3a8ec7f943d31afb57d4fc01ab83a5c1/slavery-indenture-convict-and-forced-labor-genealogy/SKILL.md",
+      "alternate": "genealogy-displacement",
+      "path": "slavery-indenture-convict-and-forced-labor-genealogy/SKILL.md",
+      "sha256": "67922f85a06c780946be2fa4b9a0a6ddec134a49e7fcb555bee9b4a3a5acb877",
+      "reference": "references/cuth/slavery-indenture-convict-and-forced-labor-genealogy.txt"
+    },
+    "genealogy-cuth-partition": {
+      "title": "South Asian communities and migration",
+      "description": "South Asian communities and migration. Reconstruct the pre-migration village and period district.",
+      "project": "cuth",
+      "source": "https://github.com/ItIsCuthNotCup/genealogy-agent-skills/blob/6f82faed3a8ec7f943d31afb57d4fc01ab83a5c1/south-asian-subgroups-sikh-pakistani-bangladeshi-nepali-srilankan-genealogy/SKILL.md",
+      "alternate": "genealogy-displacement",
+      "path": "south-asian-subgroups-sikh-pakistani-bangladeshi-nepali-srilankan-genealogy/SKILL.md",
+      "sha256": "c6fc1845cf3edd8a570cbe321f8553f95d0948ed271ad9d90cd0def0e170dbca",
+      "reference": "references/cuth/south-asian-subgroups-sikh-pakistani-bangladeshi-nepali-srilankan-genealogy.txt"
+    },
+    "genealogy-cuth-africa": {
+      "title": "Sub-Saharan Africa and Horn family histories",
+      "description": "Sub-Saharan Africa and Horn family histories. Identify the local language, naming system and governing authority at the event date.",
+      "project": "cuth",
+      "source": "https://github.com/ItIsCuthNotCup/genealogy-agent-skills/blob/6f82faed3a8ec7f943d31afb57d4fc01ab83a5c1/sub-saharan-african-and-horn-of-africa-genealogy/SKILL.md",
+      "alternate": "genealogy-interview",
+      "path": "sub-saharan-african-and-horn-of-africa-genealogy/SKILL.md",
+      "sha256": "2582352dc48ff3921a471da902269b1780866b76e6e4acb880cc83d9b37b37fc",
+      "reference": "references/cuth/sub-saharan-african-and-horn-of-africa-genealogy.txt"
+    },
+    "genealogy-cuth-surname": {
+      "title": "Test a surname’s origin",
+      "description": "Test a surname’s origin. Gather the earliest dated local spellings and distinguish handwriting from modern indexing.",
+      "project": "cuth",
+      "source": "https://github.com/ItIsCuthNotCup/genealogy-agent-skills/blob/6f82faed3a8ec7f943d31afb57d4fc01ab83a5c1/surname-reverse-engineering/SKILL.md",
+      "alternate": "genealogy-one-place",
+      "path": "surname-reverse-engineering/SKILL.md",
+      "sha256": "fcb58bc5cd4de2a8b082eee7588ca455fee9b96c0adcd5c958d0e8d79cdbdeec",
+      "reference": "references/cuth/surname-reverse-engineering.txt"
+    },
+    "genealogy-cuth-thailand": {
+      "title": "Thai family name transitions",
+      "description": "Thai family name transitions. Preserve the Thai script, titles and the date system written in the record.",
+      "project": "cuth",
+      "source": "https://github.com/ItIsCuthNotCup/genealogy-agent-skills/blob/6f82faed3a8ec7f943d31afb57d4fc01ab83a5c1/thai-lineage-genealogy/SKILL.md",
+      "alternate": "genealogy-name-orders",
+      "path": "thai-lineage-genealogy/SKILL.md",
+      "sha256": "04cae2cc38895581e2ee7ecd0c416a605de99280660daf1507b188be4b628579",
+      "reference": "references/cuth/thai-lineage-genealogy.txt"
+    },
+    "genealogy-cuth-central-asia": {
+      "title": "Anatolia, Iran, Afghanistan and Central Asia",
+      "description": "Anatolia, Iran, Afghanistan and Central Asia. Map the town to its administration and script at each recorded date.",
+      "project": "cuth",
+      "source": "https://github.com/ItIsCuthNotCup/genealogy-agent-skills/blob/6f82faed3a8ec7f943d31afb57d4fc01ab83a5c1/turkish-kurdish-persian-afghan-and-central-asian-genealogy/SKILL.md",
+      "alternate": "genealogy-locality",
+      "path": "turkish-kurdish-persian-afghan-and-central-asian-genealogy/SKILL.md",
+      "sha256": "5e0b46e800ab1323e91ffe5c6066059f260491454ae5d30ef13b55b73dcfcbab",
+      "reference": "references/cuth/turkish-kurdish-persian-afghan-and-central-asian-genealogy.txt"
+    },
+    "genealogy-cuth-britain": {
+      "title": "England, Wales and Scotland",
+      "description": "England, Wales and Scotland. Identify the registration district or Scottish parish.",
+      "project": "cuth",
+      "source": "https://github.com/ItIsCuthNotCup/genealogy-agent-skills/blob/6f82faed3a8ec7f943d31afb57d4fc01ab83a5c1/uk-england-wales-scotland-genealogy/SKILL.md",
+      "alternate": "genealogy-siblings",
+      "path": "uk-england-wales-scotland-genealogy/SKILL.md",
+      "sha256": "d68d3eae6042738d1d0a86a148af7d9860c6c9183c83dfc9bff533f8603be188",
+      "reference": "references/cuth/uk-england-wales-scotland-genealogy.txt"
+    },
+    "genealogy-cuth-ulster": {
+      "title": "Ulster Scots migration",
+      "description": "Ulster Scots migration. Map the townland, civil parish, estate and possible congregation independently.",
+      "project": "cuth",
+      "source": "https://github.com/ItIsCuthNotCup/genealogy-agent-skills/blob/6f82faed3a8ec7f943d31afb57d4fc01ab83a5c1/ulster-scots-genealogy/SKILL.md",
+      "alternate": "genealogy-migration",
+      "path": "ulster-scots-genealogy/SKILL.md",
+      "sha256": "c0067751627f3384b31ce20a35809313daf69cb26e5276aad3c0f87cdf0f0685",
+      "reference": "references/cuth/ulster-scots-genealogy.txt"
+    },
+    "genealogy-cuth-us-census": {
+      "title": "Bridge US censuses to vital records",
+      "description": "Bridge US censuses to vital records. List the household in two enumerations with names as written.",
+      "project": "cuth",
+      "source": "https://github.com/ItIsCuthNotCup/genealogy-agent-skills/blob/6f82faed3a8ec7f943d31afb57d4fc01ab83a5c1/us-vital-census-bridge/SKILL.md",
+      "alternate": "genealogy-households",
+      "path": "us-vital-census-bridge/SKILL.md",
+      "sha256": "4d2718aeabe3673fe9c63b8128d7123269bbe1278b230c99bb563768812b4195",
+      "reference": "references/cuth/us-vital-census-bridge.txt"
+    },
+    "genealogy-cuth-southeast-asia": {
+      "title": "Vietnamese, Filipino and Indonesian records",
+      "description": "Vietnamese, Filipino and Indonesian records. Record local name order and scripts before comparing a colonial transcription.",
+      "project": "cuth",
+      "source": "https://github.com/ItIsCuthNotCup/genealogy-agent-skills/blob/6f82faed3a8ec7f943d31afb57d4fc01ab83a5c1/vietnamese-filipino-indonesian-and-se-asian-genealogy/SKILL.md",
+      "alternate": "genealogy-locality",
+      "path": "vietnamese-filipino-indonesian-and-se-asian-genealogy/SKILL.md",
+      "sha256": "020e399dcaa66eda190d164b6ece1c3b2ca39641000640409185518584ed2abb",
+      "reference": "references/cuth/vietnamese-filipino-indonesian-and-se-asian-genealogy.txt"
+    },
+    "genealogy-tracery-extend": {
+      "title": "Extend one generation",
+      "description": "Extend one generation. Start from an identified child.",
+      "project": "tracery",
+      "source": "https://github.com/Tracery-Genealogy/genealogy-toolkit/blob/2bbf5be88181cdd7612b69c797059e662f0bed36/skills/1-extend/SKILL.md",
+      "alternate": "genealogy-siblings",
+      "path": "skills/1-extend/SKILL.md",
+      "sha256": "9f39d05b4cc5021df19c381f590033a1826533555c6720abd729e1c7449d2d98",
+      "reference": "references/tracery/1-extend.txt"
+    },
+    "genealogy-tracery-enrich": {
+      "title": "Fill gaps in one life",
+      "description": "Fill gaps in one life. Lay out the person’s confirmed events and mark intervals without a residence, household or occupation.",
+      "project": "tracery",
+      "source": "https://github.com/Tracery-Genealogy/genealogy-toolkit/blob/2bbf5be88181cdd7612b69c797059e662f0bed36/skills/2-enrich/SKILL.md",
+      "alternate": "genealogy-context",
+      "path": "skills/2-enrich/SKILL.md",
+      "sha256": "b9c06c6bdef7531ac6c1ad8a6a7cb86960c0a51a6fbdae4a52e57b751b824f74",
+      "reference": "references/tracery/2-enrich.txt"
+    },
+    "genealogy-tracery-exhaust": {
+      "title": "Search beyond the usual records",
+      "description": "Search beyond the usual records. Review the coverage log.",
+      "project": "tracery",
+      "source": "https://github.com/Tracery-Genealogy/genealogy-toolkit/blob/2bbf5be88181cdd7612b69c797059e662f0bed36/skills/3-exhaust/SKILL.md",
+      "alternate": "genealogy-succession",
+      "path": "skills/3-exhaust/SKILL.md",
+      "sha256": "db0723938c6f64b40593e8800d857c75adf1c77ef9b62d0f39ed24fbf03c9f2f",
+      "reference": "references/tracery/3-exhaust.txt"
+    },
+    "genealogy-tracery-audit": {
+      "title": "Audit one profile against original records",
+      "description": "Audit one profile against original records. Select one consequential statement and follow each citation backward.",
+      "project": "tracery",
+      "source": "https://github.com/Tracery-Genealogy/genealogy-toolkit/blob/2bbf5be88181cdd7612b69c797059e662f0bed36/skills/4-audit/SKILL.md",
+      "alternate": "genealogy-link-evidence",
+      "path": "skills/4-audit/SKILL.md",
+      "sha256": "41a2ecca46c8d866288e7cbaa90515c047a22c1fb6bddd7d8c2d14eb9f6fb2e8",
+      "reference": "references/tracery/4-audit.txt"
+    },
+    "genealogy-tracery-distill": {
+      "title": "Turn checked evidence into a profile",
+      "description": "Turn checked evidence into a profile. Begin with the clearest supported conclusion and place the largest gap beside it.",
+      "project": "tracery",
+      "source": "https://github.com/Tracery-Genealogy/genealogy-toolkit/blob/2bbf5be88181cdd7612b69c797059e662f0bed36/skills/5-distill/SKILL.md",
+      "alternate": "genealogy-family-archive",
+      "path": "skills/5-distill/SKILL.md",
+      "sha256": "2c74623231ac64fdc97acf3fe0868549b5b25814b912a350cde14bc9bcf897ef",
+      "reference": "references/tracery/5-distill.txt"
+    },
+    "genealogy-tracery-autopilot": {
+      "title": "Plan bounded research across branches",
+      "description": "Plan bounded research across branches. Use only an explicitly authorized research window.",
+      "project": "tracery",
+      "source": "https://github.com/Tracery-Genealogy/genealogy-toolkit/blob/2bbf5be88181cdd7612b69c797059e662f0bed36/skills/autopilot/SKILL.md",
+      "alternate": "genealogy-handoff",
+      "path": "skills/autopilot/SKILL.md",
+      "sha256": "cfcfbb517ab30f5ac7d5e391763ae0bab1dd969789cbe70cd858e63d046e2a19",
+      "reference": "references/tracery/autopilot.txt"
+    },
+    "genealogy-tracery-import": {
+      "title": "Check a tree before importing",
+      "description": "Check a tree before importing. Inspect a copy of the export.",
+      "project": "tracery",
+      "source": "https://github.com/Tracery-Genealogy/genealogy-toolkit/blob/2bbf5be88181cdd7612b69c797059e662f0bed36/skills/import-gedcom/SKILL.md",
+      "alternate": "genealogy-roundtrip",
+      "path": "skills/import-gedcom/SKILL.md",
+      "sha256": "3e2decbae2e9676a7264a7b2f276e50bcd52455cc57a7c930cb943c8d429fc6d",
+      "reference": "references/tracery/import-gedcom.txt"
+    },
+    "genealogy-tracery-research": {
+      "title": "Choose the next research stage",
+      "description": "Choose the next research stage. Select one person and the nearest unresolved question.",
+      "project": "tracery",
+      "source": "https://github.com/Tracery-Genealogy/genealogy-toolkit/blob/2bbf5be88181cdd7612b69c797059e662f0bed36/skills/research/SKILL.md",
+      "alternate": "genealogy-tracery-extend",
+      "path": "skills/research/SKILL.md",
+      "sha256": "5e79b2ae9a84d50db6d9565442a053f6741ac23efe9a818bbb03f474f62697d0",
+      "reference": "references/tracery/research.txt"
+    },
+    "genealogy-tracery-review": {
+      "title": "Review a recent batch independently",
+      "description": "Review a recent batch independently. Sample a new relationship, a rejected match and a claimed miss.",
+      "project": "tracery",
+      "source": "https://github.com/Tracery-Genealogy/genealogy-toolkit/blob/2bbf5be88181cdd7612b69c797059e662f0bed36/skills/review/SKILL.md",
+      "alternate": "genealogy-proposals",
+      "path": "skills/review/SKILL.md",
+      "sha256": "2114e576032641f6033ab25bafd66fa8655050919623481e7baed029664df83d",
+      "reference": "references/tracery/review.txt"
+    },
+    "genealogy-tracery-rewind": {
+      "title": "Reopen a branch without erasing work",
+      "description": "Reopen a branch without erasing work. Identify the earliest stage affected by new evidence.",
+      "project": "tracery",
+      "source": "https://github.com/Tracery-Genealogy/genealogy-toolkit/blob/2bbf5be88181cdd7612b69c797059e662f0bed36/skills/rewind/SKILL.md",
+      "alternate": "genealogy-handoff",
+      "path": "skills/rewind/SKILL.md",
+      "sha256": "2f24b38b6474d0e906f081c1cd181de3ab881ca9c68a4c9196142646a4c5f222",
+      "reference": "references/tracery/rewind.txt"
+    },
+    "genealogy-tracery-status": {
+      "title": "Report branch progress from evidence",
+      "description": "Report branch progress from evidence. Read the last handoff, unresolved questions and coverage notes without editing.",
+      "project": "tracery",
+      "source": "https://github.com/Tracery-Genealogy/genealogy-toolkit/blob/2bbf5be88181cdd7612b69c797059e662f0bed36/skills/status/SKILL.md",
+      "alternate": "genealogy-audit",
+      "path": "skills/status/SKILL.md",
+      "sha256": "0fbcefedf1d5e14d48a912e585a5d23a572b3ee9227db7060b9b7ffaa239cfaa",
+      "reference": "references/tracery/status.txt"
+    },
+    "genealogy-tracery-sweep": {
+      "title": "Group a backlog by record collection",
+      "description": "Group a backlog by record collection. Sort pending questions by repository, collection, year and page range.",
+      "project": "tracery",
+      "source": "https://github.com/Tracery-Genealogy/genealogy-toolkit/blob/2bbf5be88181cdd7612b69c797059e662f0bed36/skills/sweep/SKILL.md",
+      "alternate": "genealogy-inventories",
+      "path": "skills/sweep/SKILL.md",
+      "sha256": "eaecebd9a71b0fcb1a292565e6de03f06a457500b5c283096bd1725d2abc0b34",
+      "reference": "references/tracery/sweep.txt"
+    },
+    "genealogy-tracery-view": {
+      "title": "Inspect a private family tree locally",
+      "description": "Inspect a private family tree locally. Open only a reviewed local edition in an authorized environment.",
+      "project": "tracery",
+      "source": "https://github.com/Tracery-Genealogy/genealogy-toolkit/blob/2bbf5be88181cdd7612b69c797059e662f0bed36/skills/view-tree/SKILL.md",
+      "alternate": "genealogy-website",
+      "path": "skills/view-tree/SKILL.md",
+      "sha256": "16efaaaf2fdfd48ccd892f7a17c0a5471a0607319a35d5f5eaa244e5391e6b73",
+      "reference": "references/tracery/view-tree.txt"
+    },
+    "genealogy-brody": {
+      "title": "Run an evidence-first family investigation",
+      "description": "Run an evidence-first family investigation. Pick one mode before starting.",
+      "project": "brody",
+      "source": "https://github.com/anihakutin/genealogy-research-skill/blob/c6b1178dca741af234a9ac9e97ba25edb2519c56/genealogy-research/SKILL.md",
+      "alternate": "genealogy-inventories",
+      "path": "genealogy-research/SKILL.md",
+      "sha256": "076f93c7612c00d245be8228cf91076a4ada8805c8c238d4e7ad4b46e480af06"
+    },
+    "genealogy-family-tree-builder": {
+      "title": "Build from a verified starting family",
+      "description": "Build from a verified starting family. Establish a deceased anchor and one dated record.",
+      "project": "builder",
+      "source": "https://github.com/davila7/claude-code-templates/blob/50d0f4d4e49cb0fafac41a5246d27612c6403138/cli-tool/components/skills/productivity/family-tree-builder/SKILL.md",
+      "alternate": "genealogy-website",
+      "path": "cli-tool/components/skills/productivity/family-tree-builder/SKILL.md",
+      "sha256": "21ef0076446681698a62682d6b5dff66197dc8a2078b76332a63fba0c3bbf63f",
+      "reference": "references/builder/family-tree-builder.txt"
+    },
+    "genealogy-india": {
+      "title": "Follow an Indian family across districts",
+      "description": "Follow an Indian family across districts. Ask for the last documented ancestral village and the name as written in the local script.",
+      "project": "india",
+      "source": "https://github.com/krishnanunnir/india-family-tree/blob/7577e6d9a3a80b6088c2edb05e53f65b6d0ec761/SKILL.md",
+      "alternate": "genealogy-cuth-south-asia",
+      "path": "SKILL.md",
+      "sha256": "a49a563ab1b8288b5a5250d88f7d50a8e72b81de87fb83d3fc0fe7d14049101a",
+      "reference": "references/india/india.txt"
+    },
+    "genealogy-autoresearch": {
+      "title": "Turn a tree audit into a research question",
+      "description": "Turn a tree audit into a research question. Identify a consequential gap in a private tree export.",
+      "project": "autoresearch",
+      "source": "https://github.com/mattprusak/autoresearch-genealogy/blob/7c061e9653ec85a68ac71b0d918e90ccfafd393c/.claude/skills/family-history/SKILL.md",
+      "alternate": "genealogy-branch-interviews",
+      "path": ".claude/skills/family-history/SKILL.md",
+      "sha256": "9f23bdac967862d752a90b71730e7d6f01b9e32429cacd74795e029669141e7c",
+      "reference": "references/autoresearch/autoresearch.txt"
+    },
+    "genealogy-paper-trail": {
+      "title": "Start a paper trail from a memory",
+      "description": "Start a paper trail from a memory. Collect a short unprompted memory.",
+      "project": "paper-trail",
+      "source": "https://github.com/nachoiacovino/skills/blob/9a9be07684e10a620a16ce75a9b9b12787850ffe/skills/paper-trail/SKILL.md",
+      "alternate": "genealogy-page-joins",
+      "path": "skills/paper-trail/SKILL.md",
+      "sha256": "968d867aefe1b71e5d8bf854c6c15b898a11855dea24c41902b5a1c2c7cd1a9e",
+      "reference": "references/paper-trail/paper-trail.txt"
+    },
+    "genealogy-sliday": {
+      "title": "Read a document across scripts",
+      "description": "Read a document across scripts. Record the collection, page and exact region before reading.",
+      "project": "sliday",
+      "source": "https://github.com/sliday/genealogy-research/blob/502bb7e5fa88294091285b2124031dbe3cf4f6d6/SKILL.md",
+      "alternate": "genealogy-read-record",
+      "path": "SKILL.md",
+      "sha256": "c8bc4fbedf39b16b16472f70dd75992ea2628fcb41f49d693e903f0c63dbf526",
+      "reference": "references/sliday/sliday.txt"
+    },
+    "genealogy-found": {
+      "title": "Prepare a family review edition",
+      "description": "Prepare a family review edition. Prepare an owner-only profile and a separate approved copy.",
+      "project": "found",
+      "source": "https://github.com/0xBreadguy/found/blob/4c40606fce8237fc8cc8b4e854fb387a65ef9b33/docs/research-playbook.md",
+      "alternate": "genealogy-kinship",
+      "path": "docs/research-playbook.md"
+    },
+    "genealogy-starter": {
+      "title": "Set up a small family notebook",
+      "description": "Set up a small family notebook. Give people, relationships, events, sources and questions separate tables linked by stable IDs.",
+      "project": "starter",
+      "source": "https://github.com/IsaacGemal/family-history-starter/blob/1aa66d1d95c9da2ef86553b2af6daa10b6cda450/README.md",
+      "alternate": "genealogy-inbox",
+      "path": "README.md"
+    },
+    "genealogy-jokbo": {
+      "title": "Read a Korean clan genealogy",
+      "description": "Read a Korean clan genealogy. Identify the edition, clan origin, branch and volume.",
+      "project": "jokbo",
+      "source": "https://github.com/allenwlee/jokbo/blob/ac7971ca0e37adae2be1b5cca0ac0be0873e52ca/README.md",
+      "alternate": "genealogy-cuth-japan-korea",
+      "path": "README.md"
+    },
+    "genealogy-polish-registers": {
+      "title": "Verify a Polish register transcription",
+      "description": "Verify a Polish register transcription. Use a searchable transcription only to locate the book.",
+      "project": "polish",
+      "source": "https://github.com/freezer3/otwarte-metryki/blob/6655256cff29d69326dc1e21405fb91ebaabd871/README.md",
+      "alternate": "genealogy-page-joins",
+      "path": "README.md"
+    },
+    "genealogy-harness": {
+      "title": "Design a test between two namesakes",
+      "description": "Design a test between two namesakes. Give each candidate a distinct ID.",
+      "project": "harness",
+      "source": "https://github.com/grod220/genealogy-harness/blob/e9dc32416e1c6b0ca211dba0196ab08a0fcba026/docs/agent-playbook.md",
+      "alternate": "genealogy-identities",
+      "path": "docs/agent-playbook.md"
+    },
+    "genealogy-ancestry-export": {
+      "title": "Check an Ancestry export offline",
+      "description": "Check an Ancestry export offline. Start with an owner-provided copy.",
+      "project": "ancestry",
+      "source": "https://github.com/jsullivanfi-sv/ancestry-ai-toolkit/blob/dc762ddff7c782acd2ce98b61703ba65c1b78bbf/README.md",
+      "alternate": "genealogy-roundtrip",
+      "path": "README.md"
+    },
+    "genealogy-agentic": {
+      "title": "Trace former Soviet records offline",
+      "description": "Trace former Soviet records offline. Start with a localized event and a map of jurisdictions over time.",
+      "project": "agentic",
+      "source": "https://github.com/kravtsovd/agentic-genealogy/blob/646ec6fe2d8a2bd7c1df013db89f93291a2e5332/README.md",
+      "alternate": "genealogy-cuth-eastern-europe",
+      "path": "README.md"
+    },
+    "genealogy-kin": {
+      "title": "Review evidence attached to a relationship",
+      "description": "Review evidence attached to a relationship. Compare the relationship as displayed from each profile.",
+      "project": "kin",
+      "source": "https://github.com/thaske/kin/blob/1ba8d0fcf50652e723496362e6ed6e09c9ea98e0/src/domain/review.ts",
+      "alternate": "genealogy-proposals",
+      "path": "src/domain/review.ts"
+    },
+    "genealogy-ancestor-slots": {
+      "title": "Track a direct line by ancestor position",
+      "description": "Track a direct line by ancestor position. Number the anchor 1.",
+      "project": "ruiz",
+      "source": "https://gist.github.com/steveruizok/9741dbc3726334adbc037f7316aa1914/748db7297a86a7b02e2a8053bdac12928f7dfa5c#file-skill-md",
+      "alternate": "genealogy-kinship",
+      "path": "SKILL.md"
+    },
+    "genealogy-country-sources": {
+      "title": "Compare archive directories by country",
+      "description": "Compare archive directories by country. Start with a current country and an event date.",
+      "project": "munz",
+      "source": "https://gist.github.com/danmunz/85b7725536aed8730d5b7f25018d78c2/2584bf3d55c0911d838e4f96f2c7d1d441537538",
+      "alternate": "genealogy-world",
+      "path": "genealogy-sources-by-country.json"
+    },
+    "genealogy-page-joins": {
+      "title": "Recover a household across a page break",
+      "description": "Recover a household across a page break. Read the final three rows of the current sheet and first three of its continuation.",
+      "project": "kit",
+      "source": "README.md#genealogy-page-joins",
+      "alternate": "genealogy-households"
+    },
+    "genealogy-witness-chain": {
+      "title": "Follow a witness into their own records",
+      "description": "Follow a witness into their own records. Extract the dated roles and addresses of a signer and the person they supported.",
+      "project": "kit",
+      "source": "README.md#genealogy-witness-chain",
+      "alternate": "genealogy-migration"
+    },
+    "genealogy-index-recovery": {
+      "title": "Recover names missing from an index",
+      "description": "Recover names missing from an index. Start with a known page or household.",
+      "project": "kit",
+      "source": "README.md#genealogy-index-recovery",
+      "alternate": "genealogy-address-history"
+    },
+    "genealogy-child-counts": {
+      "title": "Reconcile children born and living",
+      "description": "Reconcile children born and living. Order each dated report of births, surviving children, household members and prior pregnancies.",
+      "project": "kit",
+      "source": "README.md#genealogy-child-counts",
+      "alternate": "genealogy-siblings"
+    },
+    "genealogy-genesearch": {
+      "title": "Check a story one claim at a time",
+      "description": "Use GeneSearch when a family story, snippet, printed quotation or index needs verification. Separate what you read from what it can prove.",
+      "source": "https://github.com/datamoc/genesearch/blob/e31b16feeb0933e47b590e0114f46b72310fe7d5/recherche-genealogique/SKILL.md",
+      "project": "genesearch",
+      "path": "recherche-genealogique/SKILL.md",
+      "alternate": "genealogy-read-record",
+      "reference": "references/genesearch/instructions.txt",
+      "sha256": "fac2157011e83e45ad774553b6dbf84b7003449bd56800e19ba5277350903ea5"
+    },
+    "genealogy-host-household": {
+      "title": "Find a missing person through a host",
+      "description": "When a person disappears from a census or directory, find a host household through a child, spouse, in-law or employer.",
+      "source": "https://github.com/datamoc/genesearch/blob/e31b16feeb0933e47b590e0114f46b72310fe7d5/recherche-genealogique/references/methode.md",
+      "project": "genesearch",
+      "path": "recherche-genealogique/references/methode.md",
+      "alternate": "genealogy-address-history"
+    },
+    "genealogy-estate-branches": {
+      "title": "Reconstruct branches at an estate date",
+      "description": "Use historical estate evidence to compare named beneficiaries, unrepresented branches, guardians and deceased relatives at a fixed date.",
+      "source": "https://github.com/datamoc/genesearch/blob/e31b16feeb0933e47b590e0114f46b72310fe7d5/recherche-genealogique/references/recherche-heritiers.md",
+      "project": "genesearch",
+      "path": "recherche-genealogique/references/recherche-heritiers.md",
+      "alternate": "genealogy-succession"
+    },
+    "genealogy-paper-film": {
+      "title": "Storyboard a cut-paper family story",
+      "description": "Plan a sourced paper cutout family film with separate visual treatments for original records, period context and imagined scenes.",
+      "source": "https://github.com/datamoc/genesearch/blob/e31b16feeb0933e47b590e0114f46b72310fe7d5/film-papier/README.md",
+      "project": "genesearch",
+      "path": "film-papier/README.md",
+      "alternate": "genealogy-story-film"
+    },
+    "genealogy-dna-projects": {
+      "title": "Could a DNA project help this family?",
+      "description": "Plan an optional genetic genealogy comparison using Y-DNA, mtDNA or autosomal DNA. Check inheritance, consent and relevance before considering Jewish Genetic Discovery, FamilyTreeDNA, Gesher Galicia or Avotaynu.",
+      "project": "kit",
+      "source": "README.md#genealogy-dna-projects",
+      "alternate": "genealogy-link-evidence"
+    }
+  },
+  "routes": {
+    "parents": {
+      "question": "Who were the parents?",
+      "steps": [
+        "genealogy-identities",
+        "genealogy-marriage-papers",
+        "genealogy-siblings",
+        "genealogy-witness-chain",
+        "genealogy-succession",
+        "genealogy-link-evidence",
+        "genealogy-proof"
+      ],
+      "label": "Find a parent",
+      "signals": [
+        "who were the parents",
+        "who were his parents",
+        "who were her parents",
+        "parents",
+        "grandparents",
+        "parentage",
+        "birth father",
+        "birth mother",
+        "who was his father",
+        "who was her father",
+        "who was her mother",
+        "who was his mother",
+        "father",
+        "mother",
+        "adoption",
+        "adopted",
+        "maiden name"
+      ],
+      "specialists": [
+        "genealogy-cuth-unknown-parents",
+        "genealogy-tracery-extend",
+        "genealogy-cuth-reunification",
+        "genealogy-cuth-surname"
+      ]
+    },
+    "missing": {
+      "question": "A record or person is missing from an index",
+      "steps": [
+        "genealogy-search",
+        "genealogy-index-recovery",
+        "genealogy-page-joins",
+        "genealogy-inventories",
+        "genealogy-one-place",
+        "genealogy-access",
+        "genealogy-archive-request"
+      ],
+      "label": "Find a missing record",
+      "signals": [
+        "missing record",
+        "cannot find",
+        "can t find",
+        "not in the index",
+        "no results",
+        "not indexed",
+        "cannot locate",
+        "misindexed",
+        "unindexed",
+        "missing birth",
+        "missing death",
+        "missing marriage",
+        "index missed",
+        "missing from an index",
+        "disappeared"
+      ],
+      "specialists": [
+        "genealogy-cuth-ocr",
+        "genealogy-cuth-name-change",
+        "genealogy-notices",
+        "genealogy-cuth-burials"
+      ]
+    },
+    "namesakes": {
+      "question": "Two people fit one record",
+      "steps": [
+        "genealogy-harness",
+        "genealogy-age-windows",
+        "genealogy-address-history",
+        "genealogy-households",
+        "genealogy-kinship",
+        "genealogy-proof"
+      ],
+      "label": "Separate namesakes",
+      "signals": [
+        "same name",
+        "namesake",
+        "namesakes",
+        "two candidates",
+        "two people",
+        "same person",
+        "conflicting ages",
+        "which person",
+        "wrong person"
+      ],
+      "specialists": [
+        "genealogy-cuth-surname",
+        "genealogy-cuth-name-change",
+        "genealogy-labor"
+      ]
+    },
+    "overseas": {
+      "question": "Which passenger became the later resident?",
+      "steps": [
+        "genealogy-migration",
+        "genealogy-cuth-manifests",
+        "genealogy-witness-chain",
+        "genealogy-name-orders",
+        "genealogy-societies",
+        "genealogy-siblings"
+      ],
+      "label": "Follow a migration",
+      "signals": [
+        "passenger",
+        "manifest",
+        "immigrant",
+        "immigration",
+        "emigration",
+        "emigrated",
+        "immigrated",
+        "ship",
+        "arrival",
+        "naturalization",
+        "migration"
+      ],
+      "specialists": [
+        "genealogy-cuth-commonwealth",
+        "genealogy-cuth-caribbean",
+        "genealogy-cuth-acadia",
+        "genealogy-cuth-forced-labor",
+        "genealogy-cuth-partition",
+        "genealogy-cuth-borderlands"
+      ]
+    },
+    "jewish": {
+      "question": "Find a Jewish family across borders",
+      "steps": [
+        "genealogy-jewish",
+        "genealogy-patronymics",
+        "genealogy-cuth-ashkenazi",
+        "genealogy-galicia",
+        "genealogy-annotations",
+        "genealogy-testimony",
+        "genealogy-displacement"
+      ],
+      "label": "Research Jewish roots",
+      "signals": [
+        "jewish",
+        "ashkenazi",
+        "sephardic",
+        "mizrahi",
+        "hebrew",
+        "yiddish",
+        "holocaust",
+        "synagogue",
+        "rabbi",
+        "jewishgen",
+        "galicia",
+        "galician"
+      ],
+      "specialists": [
+        "genealogy-cuth-sephardic",
+        "genealogy-cuth-persian-jewish",
+        "genealogy-cuth-holocaust",
+        "genealogy-cuth-carpathians",
+        "genealogy-cuth-eastern-europe",
+        "genealogy-cuth-burials"
+      ]
+    },
+    "poland": {
+      "question": "Find a Polish registration or substitute",
+      "steps": [
+        "genealogy-cuth-central-europe",
+        "genealogy-polish-registers",
+        "genealogy-read-record",
+        "genealogy-siblings",
+        "genealogy-succession",
+        "genealogy-property-claims"
+      ],
+      "label": "Research Polish records",
+      "signals": [
+        "poland",
+        "polish",
+        "warsaw",
+        "krakow",
+        "galicia",
+        "galician",
+        "tarnobrzeg"
+      ],
+      "specialists": [
+        "genealogy-galicia",
+        "genealogy-cuth-carpathians",
+        "genealogy-cuth-eastern-europe"
+      ]
+    },
+    "france": {
+      "question": "Follow a French household across records",
+      "steps": [
+        "genealogy-france",
+        "genealogy-index-recovery",
+        "genealogy-page-joins",
+        "genealogy-press-history",
+        "genealogy-service",
+        "genealogy-testimony"
+      ],
+      "label": "Research French records",
+      "signals": [
+        "france",
+        "french",
+        "paris",
+        "acte de naissance",
+        "francophone",
+        "quebec"
+      ],
+      "specialists": [
+        "genealogy-cuth-francophone",
+        "genealogy-cuth-acadia"
+      ]
+    },
+    "origin": {
+      "question": "Which village did the family leave?",
+      "steps": [
+        "genealogy-locality",
+        "genealogy-country-sources",
+        "genealogy-cuth-borders",
+        "genealogy-migration",
+        "genealogy-siblings",
+        "genealogy-societies"
+      ],
+      "label": "Locate a hometown",
+      "signals": [
+        "hometown",
+        "birthplace",
+        "town of origin",
+        "which village",
+        "village",
+        "which town",
+        "where did",
+        "where was",
+        "place of origin",
+        "old country",
+        "ireland",
+        "italy",
+        "italian",
+        "germany",
+        "german",
+        "china",
+        "india",
+        "africa",
+        "latin america",
+        "caribbean",
+        "scotland",
+        "england",
+        "russia",
+        "south asia"
+      ],
+      "specialists": [
+        "genealogy-world",
+        "genealogy-india",
+        "genealogy-jokbo",
+        "genealogy-cuth-african-diaspora",
+        "genealogy-cuth-appalachia",
+        "genealogy-cuth-arab",
+        "genealogy-cuth-caucasus",
+        "genealogy-cuth-mestizo",
+        "genealogy-cuth-commonwealth",
+        "genealogy-cuth-caribbean",
+        "genealogy-cuth-chinese",
+        "genealogy-cuth-colonial-us",
+        "genealogy-cuth-benelux",
+        "genealogy-cuth-east-asia",
+        "genealogy-cuth-finnic",
+        "genealogy-cuth-francophone",
+        "genealogy-cuth-dach",
+        "genealogy-cuth-balkans",
+        "genealogy-cuth-carpathians",
+        "genealogy-cuth-iberia",
+        "genealogy-cuth-south-asia",
+        "genealogy-cuth-indigenous",
+        "genealogy-cuth-ireland",
+        "genealogy-cuth-italy",
+        "genealogy-cuth-japan-korea",
+        "genealogy-cuth-latin-america",
+        "genealogy-cuth-borderlands",
+        "genealogy-cuth-nordic",
+        "genealogy-cuth-pacific",
+        "genealogy-cuth-acadia",
+        "genealogy-cuth-travellers",
+        "genealogy-cuth-eastern-europe",
+        "genealogy-cuth-celtic",
+        "genealogy-cuth-africa",
+        "genealogy-cuth-thailand",
+        "genealogy-cuth-central-asia",
+        "genealogy-cuth-britain",
+        "genealogy-cuth-ulster",
+        "genealogy-cuth-southeast-asia"
+      ]
+    },
+    "story": {
+      "question": "Build a story relatives can verify",
+      "steps": [
+        "genealogy-interview",
+        "genealogy-branch-interviews",
+        "genealogy-local-books",
+        "genealogy-press-history",
+        "genealogy-context",
+        "genealogy-tracery-distill",
+        "genealogy-story-film",
+        "genealogy-paper-film"
+      ],
+      "label": "Tell a family story",
+      "signals": [
+        "build a story",
+        "write a story",
+        "tell a story",
+        "family story",
+        "biography",
+        "film",
+        "video",
+        "storyboard",
+        "life story",
+        "oral history"
+      ],
+      "specialists": [
+        "genealogy-photo-dating",
+        "genealogy-labor",
+        "genealogy-yearbooks",
+        "genealogy-notices",
+        "genealogy-tracery-enrich",
+        "genealogy-cuth-books",
+        "genealogy-cuth-heirloom"
+      ]
+    },
+    "review": {
+      "question": "Is an inherited tree trustworthy?",
+      "steps": [
+        "genealogy-chart-origins",
+        "genealogy-audit",
+        "genealogy-genesearch",
+        "genealogy-ancestor-slots",
+        "genealogy-kinship",
+        "genealogy-tracery-audit",
+        "genealogy-proposals",
+        "genealogy-roundtrip"
+      ],
+      "label": "Check an existing tree",
+      "signals": [
+        "family tree",
+        "inherited tree",
+        "review my tree",
+        "verify my tree",
+        "gedcom",
+        "duplicates",
+        "duplicate",
+        "tree errors",
+        "tree trustworthy"
+      ],
+      "specialists": [
+        "genealogy-cuth-tree",
+        "genealogy-cuth-gps",
+        "genealogy-tracery-import",
+        "genealogy-ancestry-export",
+        "genealogy-kin"
+      ]
+    },
+    "new": {
+      "question": "Begin with a family memory",
+      "steps": [
+        "genealogy-paper-trail",
+        "genealogy-starter",
+        "genealogy-inbox",
+        "genealogy-interview",
+        "genealogy-locality",
+        "genealogy-search",
+        "genealogy-brody"
+      ],
+      "label": "Start with what I know",
+      "signals": [
+        "where to start",
+        "getting started",
+        "begin",
+        "first time",
+        "start my family tree",
+        "family memory",
+        "memory",
+        "old photos",
+        "just starting"
+      ],
+      "specialists": [
+        "genealogy-run",
+        "genealogy-cuth-heirloom",
+        "genealogy-photo-dating"
+      ]
+    },
+    "documents": {
+      "question": "What does this document say?",
+      "steps": [
+        "genealogy-sliday",
+        "genealogy-read-record",
+        "genealogy-cuth-dating",
+        "genealogy-annotations",
+        "genealogy-link-evidence",
+        "genealogy-proof"
+      ],
+      "label": "Read a document",
+      "signals": [
+        "translate",
+        "transcribe",
+        "handwriting",
+        "handwritten",
+        "read this",
+        "decipher",
+        "document say",
+        "inscription",
+        "old photo",
+        "photograph"
+      ],
+      "specialists": [
+        "genealogy-photo-dating",
+        "genealogy-cuth-ocr",
+        "genealogy-cuth-citation",
+        "genealogy-cuth-burials"
+      ]
+    },
+    "household": {
+      "question": "Who belonged to this household?",
+      "steps": [
+        "genealogy-households",
+        "genealogy-host-household",
+        "genealogy-page-joins",
+        "genealogy-child-counts",
+        "genealogy-siblings",
+        "genealogy-index-recovery",
+        "genealogy-address-history"
+      ],
+      "label": "Rebuild a household",
+      "signals": [
+        "household",
+        "census",
+        "who lived",
+        "neighbors",
+        "neighbours",
+        "street address",
+        "children living"
+      ],
+      "specialists": [
+        "genealogy-cuth-us-census",
+        "genealogy-labor",
+        "genealogy-yearbooks"
+      ]
+    },
+    "archive": {
+      "question": "The original record is unavailable",
+      "steps": [
+        "genealogy-access",
+        "genealogy-inventories",
+        "genealogy-siblings",
+        "genealogy-societies",
+        "genealogy-succession",
+        "genealogy-estate-branches",
+        "genealogy-archive-request"
+      ],
+      "label": "Work around blocked access",
+      "signals": [
+        "locked",
+        "blocked",
+        "archive closed",
+        "record unavailable",
+        "access denied",
+        "records destroyed",
+        "archives closed",
+        "unavailable",
+        "restricted",
+        "missing volume"
+      ],
+      "specialists": [
+        "genealogy-cuth-land",
+        "genealogy-cuth-pensions",
+        "genealogy-cuth-minority-congregations",
+        "genealogy-tracery-exhaust"
+      ]
+    },
+    "team": {
+      "question": "Resume a long or shared investigation",
+      "steps": [
+        "genealogy-tracery-status",
+        "genealogy-handoff",
+        "genealogy-tracery-research",
+        "genealogy-tracery-sweep",
+        "genealogy-tracery-review",
+        "genealogy-tracery-rewind"
+      ],
+      "label": "Resume a search",
+      "signals": [
+        "resume",
+        "continue my research",
+        "pick up where",
+        "handoff",
+        "coordinate",
+        "shared investigation",
+        "stalled",
+        "stuck"
+      ],
+      "specialists": [
+        "genealogy-run",
+        "genealogy-tracery-autopilot",
+        "genealogy-autoresearch",
+        "genealogy-agentic",
+        "genealogy-tracery-exhaust"
+      ]
+    },
+    "share": {
+      "question": "Prepare an offline family edition",
+      "steps": [
+        "genealogy-family-archive",
+        "genealogy-found",
+        "genealogy-website",
+        "genealogy-kinship",
+        "genealogy-tracery-view",
+        "genealogy-roundtrip"
+      ],
+      "label": "Prepare a private edition",
+      "signals": [
+        "family website",
+        "offline site",
+        "make a website",
+        "private edition",
+        "family edition",
+        "share my tree",
+        "build a website",
+        "offline archive"
+      ],
+      "specialists": [
+        "genealogy-family-tree-builder",
+        "genealogy-cuth-tree",
+        "genealogy-ancestry-export"
+      ]
+    },
+    "disputed": {
+      "question": "Which parts of a disputed story can we verify?",
+      "steps": [
+        "genealogy-genesearch",
+        "genealogy-read-record",
+        "genealogy-identities",
+        "genealogy-host-household",
+        "genealogy-estate-branches",
+        "genealogy-link-evidence",
+        "genealogy-proof"
+      ],
+      "label": "Test a family claim",
+      "signals": [
+        "conflicting",
+        "conflict",
+        "disputed",
+        "contradiction",
+        "legend",
+        "verify a story",
+        "is it true",
+        "prove",
+        "verify this claim",
+        "rumor",
+        "rumour",
+        "verify the story",
+        "conflicting accounts"
+      ],
+      "specialists": [
+        "genealogy-cuth-gps",
+        "genealogy-cuth-citation",
+        "genealogy-branch-interviews"
+      ]
+    },
+    "dna": {
+      "question": "Could DNA help with a specific relationship? Optional planning only.",
+      "steps": [
+        "genealogy-dna-projects",
+        "genealogy-link-evidence",
+        "genealogy-kinship",
+        "genealogy-cuth-dna",
+        "genealogy-proof"
+      ],
+      "label": "Consider a DNA comparison",
+      "signals": [
+        "dna",
+        "y dna",
+        "mtdna",
+        "autosomal",
+        "genetic genealogy",
+        "genetic discovery",
+        "genetic test",
+        "familytreedna",
+        "avotaynu"
+      ],
+      "specialists": []
+    }
+  }
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "South Asian ancestral localities"
+  short_description: "Family history · South Asian ancestral localities"
+  default_prompt: "Use $genealogy-cuth-south-asia for this case. Identify the most useful next check and explain what the evidence supports."

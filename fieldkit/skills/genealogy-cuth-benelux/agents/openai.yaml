@@ -1,0 +1,4 @@
+interface:
+  display_name: "Dutch, Flemish and Benelux households"
+  short_description: "Family history · Dutch, Flemish and Benelux households"
+  default_prompt: "Use $genealogy-cuth-benelux for this case. Identify the most useful next check and explain what the evidence supports."

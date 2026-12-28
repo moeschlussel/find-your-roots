@@ -1,0 +1,4 @@
+interface:
+  display_name: "Find relatives in local notices"
+  short_description: "Family history · Find relatives in local notices"
+  default_prompt: "Use $genealogy-notices to find overlooked family notices, social visits and association announcements when a newspaper surname search fails."

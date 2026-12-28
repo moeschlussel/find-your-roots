@@ -1,0 +1,4 @@
+interface:
+  display_name: "Sephardic, Maghrebi and Mizrahi families"
+  short_description: "Family history · Sephardic, Maghrebi and Mizrahi families"
+  default_prompt: "Use $genealogy-cuth-sephardic for this case. Identify the most useful next check and explain what the evidence supports."

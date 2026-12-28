@@ -1,0 +1,4 @@
+interface:
+  display_name: "Reconcile passenger lists and borders"
+  short_description: "Family history · Reconcile passenger lists and borders"
+  default_prompt: "Use $genealogy-cuth-manifests for this case. Identify the most useful next check and explain what the evidence supports."

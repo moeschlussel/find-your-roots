@@ -1,0 +1,4 @@
+interface:
+  display_name: "Work across Polish and Galician borders"
+  short_description: "Family history · Work across Polish and Galician borders"
+  default_prompt: "Use $genealogy-galicia to locate Polish, Galician, Ukrainian and neighboring records in regional catalogs, duplicate volumes, house registers and estate files."

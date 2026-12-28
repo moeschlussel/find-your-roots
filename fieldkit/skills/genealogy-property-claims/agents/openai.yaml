@@ -1,0 +1,4 @@
+interface:
+  display_name: "Trace a property compensation case"
+  short_description: "Family history · Trace a property compensation case"
+  default_prompt: "Use $genealogy-property-claims to connect a historical compensation index to the decision, property and supporting family documents."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Sub-Saharan Africa and Horn family histories"
+  short_description: "Family history · Sub-Saharan Africa and Horn family histories"
+  default_prompt: "Use $genealogy-cuth-africa for this case. Identify the most useful next check and explain what the evidence supports."

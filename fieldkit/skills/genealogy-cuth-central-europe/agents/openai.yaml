@@ -1,0 +1,4 @@
+interface:
+  display_name: "Polish, Ukrainian and Czech registers"
+  short_description: "Family history · Polish, Ukrainian and Czech registers"
+  default_prompt: "Use $genealogy-cuth-central-europe for this case. Identify the most useful next check and explain what the evidence supports."

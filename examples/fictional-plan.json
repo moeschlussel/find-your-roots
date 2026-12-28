@@ -1,0 +1,21 @@
+{
+  "approved": false,
+  "branches": ["ferry", "mill"],
+  "minutes": 10,
+  "workers": 2,
+  "max_calls": 4,
+  "jobs": [
+    {
+      "branch": "ferry", "topic": "migration", "country": "Cuba",
+      "place": "Fictional Port", "years": "1890-1894",
+      "collection": "Practice ferry book", "field": "Leaf 3, departure town",
+      "brief": "Fictional practice only. Do not search online. Report that no original was provided."
+    },
+    {
+      "branch": "mill", "topic": "grave", "country": "South Africa",
+      "place": "Fictional Milltown", "years": "1901",
+      "collection": "Practice cemetery register", "field": "Plot 2, burial date",
+      "brief": "Fictional practice only. Do not search online. Record missing access to the register."
+    }
+  ]
+}

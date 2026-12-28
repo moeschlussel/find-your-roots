@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Family album</title>
+<style>
+*{box-sizing:border-box}body{--ink:#163d37;--muted:#516963;--paper:#f8f6ef;--rule:#d7dcd0;--rust:#95471f;margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 system-ui,sans-serif;overflow-wrap:anywhere}header{background:var(--ink);color:#fffaf0}
+.wrap{max-width:1170px;margin:auto;padding:0 5%}header .wrap{display:flex;gap:22px;align-items:center;padding-block:34px}svg{width:74px;flex:none;color:#e4c393}
+h1,h2,h3,p{margin:0}h1,h2,h3,.serif{font:normal 1.18em/1.25 Georgia,serif;text-wrap:balance}h1{font-size:clamp(2rem,4vw,3.45rem);letter-spacing:-.035em}h2{font-size:clamp(2rem,4vw,3rem)}h3{font-size:1.5rem;margin:30px 0 10px}p{max-width:66ch}
+small,label,.tag{font:650 .72rem/1.5 system-ui;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}header small{color:#e5caa2}
+button,a,input,textarea{font:inherit;color:inherit}button,a{cursor:pointer;min-height:44px}button{background:none;border:0;text-align:start;padding:9px 12px;border-radius:8px;transition:background-color .14s,scale .14s}button:hover{background:#ecece2}button:active{scale:.96}a{display:inline-flex;align-items:center;text-underline-offset:4px}button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid #c07936;outline-offset:3px}
+input,textarea{background:#fffdf8;border:1px solid #a7b6ae;border-radius:8px;padding:11px;width:100%;margin:8px 0 12px}
+main.wrap{display:grid;grid-template-columns:25% minmax(0,1fr);gap:5%;align-items:start;margin:36px auto 60px}
+aside{position:sticky;top:12px;max-height:92vh;overflow:auto;padding:4px}#directory button{width:100%;padding:13px 12px}#directory button[aria-current]{background:#e3eadf}button span,button small{display:block}button small{font-weight:500;letter-spacing:.045em;margin-top:3px;font-size:.8rem}
+nav{display:flex;align-items:center;justify-content:space-between;gap:12px;border-bottom:1px solid var(--rule);margin-bottom:16px}nav a{font-size:.91rem}
+#view{min-width:0;outline:none}.tree{display:flex;align-items:center;flex-direction:column}.branch{text-align:center;width:100%;display:flex;flex-wrap:wrap;justify-content:center;gap:14px}.branch button{background:#fffefa;box-shadow:0 1px 3px #163d371c;min-width:min(215px,100%);max-width:100%;padding:12px 22px;text-align:center}
+.branch button:hover{background:#edf0e6}.tag{display:block;color:var(--rust);margin-bottom:3px}.stem{width:1px;height:23px;border-left:1px solid #91a397}.maybe{border-left:2px dashed var(--rust)}.branch button.unsure{outline:1px dashed var(--rust)}
+article{background:#fffefa;width:100%;border-radius:14px;padding:clamp(19px,4vw,38px);box-shadow:0 1px 3px #173b3215,0 8px 23px #173b3209}
+.feature{border-top:4px solid #ad7645;text-align:center;padding:24px 18px}.feature p{margin:10px auto;max-width:45ch}.feature .question{font:italic 1.12rem/1.4 Georgia,serif;color:var(--rust)}
+.cta{display:inline-flex;align-items:center;background:var(--ink);color:white;border-radius:8px;padding:10px 18px;margin-top:6px;text-decoration:none;font-size:.95rem;font-weight:550}
+.cta:hover{background:#29574b}.note{font-size:.86rem;color:var(--muted);margin-top:20px;text-align:center}.lead{font:1.25rem/1.58 Georgia,serif;margin:16px 0}
+.event{display:grid;grid-template-columns:27% 1fr;gap:12px;border-top:1px solid var(--rule);padding:14px 0 4px}.event a{font-size:.92rem}.event b{font-weight:600}.event span{display:block;color:var(--muted)}
+details{border-top:1px solid var(--rule);padding:6px 0}summary{cursor:pointer;padding:12px 0;font-weight:600;min-height:44px}details p{margin-bottom:12px}details:target{background:#faf3df}details button.photo{width:100%;padding:0}img{width:100%;display:block;outline:1px solid #0001;outline-offset:-1px}dialog{padding:16px;border:0;max-width:96vw;max-height:96vh;background:var(--paper);color:var(--ink);border-radius:14px}dialog img{width:auto;max-width:none}dialog button{position:sticky;top:0;left:0;background:var(--paper)}.query{border-left:3px solid #b27748;padding:0 16px;margin:22px 0}.query p{font:italic 1.2rem/1.45 Georgia,serif}textarea{min-height:200px}footer{padding:20px 0;color:var(--muted);font-size:.86rem}
+@media(max-width:720px){header .wrap{padding-block:20px;gap:13px}svg{width:42px}main.wrap{display:block;margin-top:14px}aside{position:static;max-height:none;overflow:visible;padding:0}#directory{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px;overflow:auto;max-height:154px;padding:5px}#directory button{padding:8px 9px;min-width:0}nav{margin-bottom:12px}.event{grid-template-columns:1fr;gap:3px}.event span{display:inline;margin-left:8px}.stem{height:16px}}
+@media(prefers-reduced-motion:reduce){button{transition:none}button:active{scale:1}}
+@media print{aside,nav,.cta,footer,#correction,dialog{display:none!important}main.wrap{display:block}article{box-shadow:none}}
+</style>
+<header><div class="wrap"><svg viewBox="0 0 80 88" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+<path d="M39 82Q50 56 37 25M43 65Q24 57 16 36M42 54Q59 48 66 27M40 41Q27 35 25 21M42 43Q43 33 53 21M30 82h22"/>
+<path fill="currentColor" stroke="none" d="M37 29Q21 15 38 4Q47 17 37 29M27 29Q11 27 16 11Q28 13 27 29M45 34Q41 18 58 12Q59 25 45 34M20 45Q4 43 5 28Q19 29 20 45M31 56Q19 39 30 35Q40 47 31 56M51 50Q47 35 61 33Q63 44 51 50M62 39Q59 24 74 22Q78 33 62 39M44 66Q54 49 72 51Q64 69 44 66M36 69Q18 72 13 55Q32 54 36 69"/></svg>
+<div><small id="edition"></small><h1 dir="auto"></h1></div></div></header>
+<main class="wrap"><aside><label for="find">Find a relative</label><input type="search" placeholder="Name or place" id="find"><div id="directory" aria-label="People"></div><small id="count" aria-live="polite"></small></aside>
+<div><nav><a id="home">Family home</a><small id="mode"></small></nav><section tabindex="-1" id="view"></section><footer>Private edition · Anyone with this file can read it.</footer></div></main>
+<dialog id="zoom"><button>Close image</button><img alt=""></dialog>
+<script id="data" type="application/json">{"title":"The Vale family","edition":"Milltown  /  A fictional family archive","start":"P1","people":[{"id":"P1","name":"Elin Vale","years":"1872\u20131941","deceased":true,"approved":true,"summary":"A miller\u2019s daughter who signed the books in her own name.","story":"In the autumn of 1898, Elin signed the mill ledger for the first time. A year later her name appeared again, this time beside the purchase of two new millstones. The household book places Elin and her mother in the rooms above the mill.","question":"Did Elin manage the mill or sign for deliveries?","events":[{"date":"1880","place":"Mill Lane","text":"Listed as Ada\u2019s daughter, aged eight.","source":"S1"},{"date":"1898","place":"North Mill","text":"Signed a receipt for rye.","source":"S2"},{"date":"1899","place":"North Mill","text":"Signed for two millstones.","source":"S2"},{"date":"1903","place":"River Street","text":"Named as Nell\u2019s mother.","source":"S3"}]},{"id":"P2","name":"Ada Vale","years":"1845\u20131916","deceased":true,"approved":true,"summary":"A miller on the north bank of the river.","story":"The household book calls Ada a miller and lists her young daughter Elin. A much later anniversary booklet calls Mira her mother. The booklet gives no source for that detail.","question":"Can we find Ada\u2019s birth entry in the parish books?","events":[{"date":"1880","place":"Mill Lane","text":"Recorded as a miller living with Elin.","source":"S1"},{"date":"1909","place":"Milltown","text":"A booklet links her to Mira Pine.","source":"S4"}]},{"id":"P3","name":"Mira Pine","years":"1819\u20131891","deceased":true,"approved":true,"summary":"A possible link to the Pine family upriver.","story":"A celebration booklet describes Mira as Ada\u2019s mother. No contemporary entry has been found to confirm this relationship.","question":"Who supplied the booklet\u2019s family history?","events":[{"date":"1909","place":"Milltown","text":"Remembered in the mill anniversary booklet.","source":"S4"}]},{"id":"P4","name":"Nell Vale","years":"1903\u20131983","deceased":true,"approved":true,"summary":"Born on River Street, a short walk from the mill.","story":"Nell\u2019s birth entry is the first dated document in this collection to place Elin on River Street.","question":"When did the household leave Mill Lane?","events":[{"date":"1903","place":"River Street","text":"Her birth entry names Elin as mother.","source":"S3"}]}],"links":[{"parent":"P2","child":"P1","source":"S1","status":"supported","approved":true},{"parent":"P3","child":"P2","source":"S4","status":"possible","approved":true},{"parent":"P1","child":"P4","source":"S3","status":"supported","approved":true}],"sources":[{"id":"S1","title":"Household book, 1880","locator":"Milltown \u00b7 Book 6, house 12, lines 8\u20139","reading":"Ada Vale, miller. Elin, daughter, eight. The address continues from the preceding page.","approved":true},{"id":"S2","title":"The mill ledger","locator":"North Mill \u00b7 Receipts, pp. 14 and 38","reading":"The first entry records rye delivered in 1898. The second records two stones in 1899. Both bear Elin\u2019s signature. Neither states her job.","approved":true},{"id":"S3","title":"Birth register, 1903","locator":"River Street district \u00b7 Entry 27","reading":"The child is Nell. The column for the mother reads Elin Vale.","approved":true},{"id":"S4","title":"The anniversary booklet","locator":"Milltown Mill Jubilee \u00b7 1909, p. 4","reading":"Mira is described as Ada\u2019s mother. Written years after Mira\u2019s death, this account offers a lead we still need to check.","approved":true}]}</script>
+<script>
+"use strict";
+const $=s=>document.querySelector(s),d=JSON.parse($("#data").textContent),people=new Map(d.people.map(p=>[p.id,p])),sources=new Map(d.sources.map(s=>[s.id,s])),v=$("#view");
+document.title=d.title;$("h1").textContent=d.title;$("#edition").textContent=d.edition;
+let current=d.start;
+function el(parent,tag,text,cls){
+ const a=document.createElement(tag);if(text!==undefined){a.textContent=text;a.dir="auto"}if(cls)a.className=cls;parent.append(a);return a
+}
+function link(parent,text,hash,cls){const a=el(parent,"a",text,cls);a.href="#"+hash;a.onclick=e=>{if(location.hash===a.hash){e.preventDefault();render(true)}};return a}
+function go(id){if(location.hash==="#"+id){render(true)}else location.hash=id}
+function person(parent,p,label,uncertain){
+ const b=el(parent,"button",undefined,uncertain?"unsure":"");if(label)el(b,"span",label,"tag");
+ el(b,"span",p.name,"serif");el(b,"small",p.years);b.onclick=()=>go(p.id);return b
+}
+function clean(s){return s.toLowerCase().normalize("NFD").replace(/\p{M}/gu,"")}
+function directory(){
+ const q=clean($("#find").value.trim()),list=$("#directory");list.replaceChildren();
+ for(const p of d.people)if(clean([p.name,...p.events.map(e=>e.place)].join(" ")).includes(q)){
+ const b=person(list,p);if(p.id===current){b.setAttribute("aria-current","true");b.onclick=()=>go(p.id+"/profile")}}
+ $("#count").textContent=list.childElementCount?list.childElementCount+" of "+people.size+" people":"No matches. Try a shorter name.";
+}
+$("#find").oninput=directory;
+const relative=r=>people.get(r.parent===current?r.child:r.parent);
+const role=r=>(r.parent===current?"Child":"Parent")+" · "+r.status;
+function branch(links,top){
+ if(!links.length)return;
+ const stem=()=>el(v,"div",undefined,"stem"+(links.some(r=>r.status!=="supported")?" maybe":""));
+ if(!top)stem();const row=el(v,"div",undefined,"branch");
+ for(const r of links)person(row,relative(r),role(r),r.status!=="supported");
+ if(top)stem()
+}
+function heading(a,p){el(a,"small",p.years);el(a,"h2",p.name)}
+function preview(p,rels){
+ v.className="tree";branch(rels.filter(r=>r.child===p.id),true);
+ const a=el(v,"article",undefined,"feature");heading(a,p);el(a,"p",p.summary);el(a,"p",p.question,"question");link(a,"Open full profile →",p.id+"/profile","cta");
+ branch(rels.filter(r=>r.parent===p.id),false);
+ el(v,"p",rels.length?"Select a relative to center the tree on them.":"No family links in this edition.","note")
+}
+function profile(p,rels,focus){
+ v.className="";const a=el(v,"article");heading(a,p);el(a,"p",p.story,"lead");
+ const box=el(a,"div",undefined,"query");el(box,"small","Still to discover");el(box,"p",p.question);
+ const ids=new Set(),cite=(par,id)=>{ids.add(id);link(par,"See "+id+" · "+sources.get(id).title,p.id+"/profile/"+id)};
+ if(rels.length){el(a,"h3","Family");for(const r of rels){const row=el(a,"div",undefined,"event");el(row,"b",role(r));const col=el(row,"div");person(col,relative(r));el(col,"br");cite(col,r.source)}}
+ if(p.events.length)el(a,"h3","Life & places");
+ for(const e of p.events){const row=el(a,"div",undefined,"event"),l=el(row,"div");el(l,"b",e.date);el(l,"span",e.place);const col=el(row,"div");el(col,"p",e.text);cite(col,e.source)}
+ if(ids.size)el(a,"h3","Records & photographs");
+ let selected;
+ for(const id of ids){const s=sources.get(id),t=el(a,"details"),sum=el(t,"summary",id+" · "+s.title);
+ el(t,"p",s.locator,"tag");el(t,"p",s.reading);if(s.translation)el(t,"p",s.translation);
+ if(s.image){const btn=el(t,"button",undefined,"photo"),im=el(btn,"img");im.src=s.image;im.alt=s.alt;el(btn,"span","Inspect full image");btn.onclick=()=>{const big=$("#zoom img");big.src=s.image;big.alt=s.alt;$("#zoom").showModal()}}
+ const edit=el(t,"button","Suggest a correction");edit.onclick=()=>draft(id);
+ if(focus===id){t.open=true;selected=sum}
+ }
+ const form=el(a,"details");form.id="correction";el(form,"summary","Draft a correction");el(form,"p","Nothing is sent or saved automatically. Copy your note before leaving this profile.");
+ const area=el(form,"textarea");area.setAttribute("aria-label","Correction draft");
+ const fill=id=>"Person: "+p.name+" ("+p.id+")\nSource: "+id+"\nCurrent wording: \nProposed correction: \nHow I know: \nPermission to share: ";
+ area.value=fill(focus&&ids.has(focus)?focus:"");
+ function draft(id){if(area.value===fill("")||[...ids].some(k=>area.value===fill(k)))area.value=fill(id);form.open=true;area.focus()}
+ const save=el(form,"button","Save draft on this device","cta");save.onclick=()=>{const u=URL.createObjectURL(new Blob([area.value],{type:"text/plain"}));const l=document.createElement("a");l.download=p.id+"-correction.txt";l.href=u;l.click();setTimeout(()=>URL.revokeObjectURL(u),1500)};
+ return selected
+}
+$("#zoom button").onclick=()=>$("#zoom").close();
+function render(move){
+ const [id,mode,src]=location.hash.slice(1).split("/");current=people.has(id)?id:d.start;const p=people.get(current),rels=d.links.filter(r=>r.child===current||r.parent===current),full=mode==="profile";
+ $("#home").href="#"+(full?current:d.start);$("#home").onclick=e=>{if(!full){$("#find").value="";directory()}if(location.hash===$("#home").hash){e.preventDefault();render(true)}};$("#home").textContent=full?"← Back to family group":"↖ Starting person";$("#mode").textContent=full?"Full profile":"Family group";
+ directory();v.replaceChildren();if($("#zoom").open)$("#zoom").close();
+ const sel=full?profile(p,rels,src):preview(p,rels);
+ if(sel){sel.focus({preventScroll:true});sel.scrollIntoView({block:"center"})}
+ else if(move){v.focus({preventScroll:true});window.scrollTo(0,matchMedia("(max-width:720px)").matches?Math.max(0,$("nav").getBoundingClientRect().top+scrollY-12):0)}
+}
+window.onhashchange=()=>render(true);render(false)
+</script></html>

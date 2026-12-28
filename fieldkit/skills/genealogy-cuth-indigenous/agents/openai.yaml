@@ -1,0 +1,4 @@
+interface:
+  display_name: "Indigenous and First Nations records"
+  short_description: "Family history · Indigenous and First Nations records"
+  default_prompt: "Use $genealogy-cuth-indigenous for this case. Identify the most useful next check and explain what the evidence supports."

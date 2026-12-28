@@ -1,0 +1,4 @@
+interface:
+  display_name: "Dissenting and minority congregations"
+  short_description: "Family history · Dissenting and minority congregations"
+  default_prompt: "Use $genealogy-cuth-minority-congregations for this case. Identify the most useful next check and explain what the evidence supports."

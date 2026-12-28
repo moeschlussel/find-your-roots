@@ -1,0 +1,4 @@
+interface:
+  display_name: "Search beyond the usual records"
+  short_description: "Family history · Search beyond the usual records"
+  default_prompt: "Use $genealogy-tracery-exhaust for this case. Identify the most useful next check and explain what the evidence supports."

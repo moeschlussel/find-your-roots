@@ -1,0 +1,4 @@
+interface:
+  display_name: "Date a photograph by its studio"
+  short_description: "Family history · Date a photograph by its studio"
+  default_prompt: "Use $genealogy-photo-dating to narrow a family photograph’s date using a studio imprint, address history and independent dated evidence."

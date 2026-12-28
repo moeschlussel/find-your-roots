@@ -1,0 +1,4 @@
+interface:
+  display_name: "Compare conflicting ages"
+  short_description: "Family history · Compare conflicting ages"
+  default_prompt: "Use $genealogy-age-windows to turn reported ages into possible birth dates and identify the record that best tests a mismatch."

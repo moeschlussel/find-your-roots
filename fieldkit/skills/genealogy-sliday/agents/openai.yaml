@@ -1,0 +1,4 @@
+interface:
+  display_name: "Read a document across scripts"
+  short_description: "Family history · Read a document across scripts"
+  default_prompt: "Use $genealogy-sliday for this case. Identify the most useful next check and explain what the evidence supports."

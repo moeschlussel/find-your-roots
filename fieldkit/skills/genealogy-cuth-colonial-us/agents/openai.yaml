@@ -1,0 +1,4 @@
+interface:
+  display_name: "Colonial and early US records"
+  short_description: "Family history · Colonial and early US records"
+  default_prompt: "Use $genealogy-cuth-colonial-us for this case. Identify the most useful next check and explain what the evidence supports."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Make a private family archive"
+  short_description: "Family history · Make a private family archive"
+  default_prompt: "Use $genealogy-family-archive to turn reviewed genealogy evidence into person profiles, a private tree, readable stories and a correction workflow."

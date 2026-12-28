@@ -1,0 +1,4 @@
+interface:
+  display_name: "Follow an Indian family across districts"
+  short_description: "Family history · Follow an Indian family across districts"
+  default_prompt: "Use $genealogy-india for this case. Identify the most useful next check and explain what the evidence supports."

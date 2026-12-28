@@ -1,0 +1,4 @@
+interface:
+  display_name: "Find a person in digitized books"
+  short_description: "Family history · Find a person in digitized books"
+  default_prompt: "Use $genealogy-cuth-books for this case. Identify the most useful next check and explain what the evidence supports."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Continue without repeating searches"
+  short_description: "Family history · Continue without repeating searches"
+  default_prompt: "Use $genealogy-handoff to manage long family research projects with an evidence log, work queue, checkpoints, review decisions and recoverable backups."

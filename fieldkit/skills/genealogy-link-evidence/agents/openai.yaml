@@ -1,0 +1,4 @@
+interface:
+  display_name: "Cite the exact relationship"
+  short_description: "Family history · Cite the exact relationship"
+  default_prompt: "Use $genealogy-link-evidence to record the exact relationship and identify what remains unknown."

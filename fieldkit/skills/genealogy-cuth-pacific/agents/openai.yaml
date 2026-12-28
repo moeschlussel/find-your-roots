@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pacific island families"
+  short_description: "Family history · Pacific island families"
+  default_prompt: "Use $genealogy-cuth-pacific for this case. Identify the most useful next check and explain what the evidence supports."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Greek, Balkan and Mediterranean families"
+  short_description: "Family history · Greek, Balkan and Mediterranean families"
+  default_prompt: "Use $genealogy-cuth-balkans for this case. Identify the most useful next check and explain what the evidence supports."

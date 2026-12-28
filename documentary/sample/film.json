@@ -1,0 +1,74 @@
+{
+  "title": "One Ferry North",
+  "voice": { "name": "af_heart", "speed": 0.95 },
+  "quiet": ["key"],
+  "images": {
+    "quay": { "file": "pictures/quay.jpg", "credit": "Original illustration, fictional" },
+    "arrivals": { "file": "pictures/arrivals-1921.jpg", "credit": "Invented record, Fictional Harbormaster" },
+    "household": { "file": "pictures/household-1880.jpg", "credit": "Invented record, Fictional Milltown Register Office" },
+    "ledger": { "file": "pictures/ledger-1898.jpg", "credit": "Invented record, Fictional North Mill Archive" }
+  },
+  "scenes": {
+    "quay": { "type": "picture", "image": "quay", "from": [0.5, 0.5, 0.98], "to": [0.52, 0.6, 0.72], "caption": "The boat landing, fictional illustration" },
+    "arrival": {
+      "type": "document", "image": "arrivals", "caption": "Northhaven ferry arrivals, 1921, leaf 6",
+      "camera": [["start", 1000, 620, 1950], ["1@0.5", 930, 640, 1500], ["end+1", 930, 640, 1420]],
+      "highlight": [{ "box": [250, 602, 1060, 72], "at": "1@0.1", "over": 0.9 }]
+    },
+    "title": {
+      "type": "picture", "image": "quay", "from": [0.4, 0.6, 0.7], "to": [0.45, 0.55, 0.85], "caption": "The boat landing, fictional illustration", "dim": 0.45,
+      "words": [
+        { "text": "One Ferry North", "at": "1@1+0.2", "size": 138, "place": [960, 530] },
+        { "text": "A fictional sample", "at": "1@1+0.7", "size": 40, "place": [960, 620], "italic": true, "colour": "amber" }
+      ]
+    },
+    "household": {
+      "type": "document", "image": "household", "caption": "Mill Lane household book, 1880, page 7",
+      "camera": [["start", 900, 500, 1780], ["2", 900, 510, 1680], ["end+1", 900, 510, 1640]],
+      "highlight": [{ "box": [126, 572, 1420, 86], "at": "1@0.5" }, { "box": [126, 372, 1420, 86], "at": "2@0.3" }]
+    },
+    "ledger": {
+      "type": "framed", "image": "ledger", "caption": "North Mill ledger, autumn 1898, folio 14",
+      "crop": [100, 250, 1600, 440], "place": [160, 250, 1600, 440],
+      "highlight": [{ "box": [466, 472, 710, 86], "at": "1@0.6" }, { "box": [1186, 472, 480, 86], "at": "2@0.15" }]
+    },
+    "crossing": {
+      "type": "map", "caption": "East Quay to Northhaven, invented places on a real map",
+      "camera": [["start", -36, 44, 88], ["end+1", -38, 45, 84]],
+      "places": [
+        { "name": "East Quay", "where": [-10, 39.2], "at": "start+0.4", "side": "right" },
+        { "name": "Northhaven", "under": "1921", "where": [-61.5, 47.3], "at": "1@0.3", "side": "left", "main": true }
+      ],
+      "routes": [{ "path": [[-10, 39.2], [-24, 43], [-43, 45.4], [-61.5, 47.3]], "at": "1@0.05", "over": 3 }]
+    },
+    "key": {
+      "type": "card", "caption": "What the family says", "note": "Family story", "title": "The brass key",
+      "rows": [
+        { "label": "Family memory", "words": "Nora carried a brass key north", "at": "start" },
+        { "label": "Arrival book, 1921", "words": "Name, last place, destination. No key", "at": "2", "highlight": "2@0.3" }
+      ],
+      "foot": "Use a card like this when you may quote a record but not show it."
+    },
+    "tree": {
+      "type": "tree", "caption": "The Vale family, fictional", "note": "Dotted lines are not proven",
+      "people": {
+        "mira": { "name": "Mira Pine", "above": "from a booklet", "place": [640, 240], "at": "2@0.7" },
+        "ada": { "name": "Ada", "above": "ran the mill", "place": [760, 390], "at": "start" },
+        "elin": { "name": "Elin", "above": "signed the ledger", "place": [960, 540], "at": "start+0.3" },
+        "nora": { "name": "Nora", "above": "took the ferry", "place": [1160, 690], "at": "start+0.6", "main": true },
+        "finn": { "name": "Finn", "place": [1400, 820], "at": "1@0.6" }
+      },
+      "links": [
+        { "from": "mira", "to": "ada", "at": "2@0.8", "unproven": true },
+        { "from": "ada", "to": "elin", "at": "start+0.2" },
+        { "from": "elin", "to": "nora", "at": "start+0.5" },
+        { "from": "nora", "to": "finn", "at": "1@0.5" }
+      ]
+    },
+    "end": { "type": "picture", "image": "quay", "from": [0.52, 0.6, 0.72], "to": [0.5, 0.5, 0.98], "caption": "The boat landing, fictional illustration", "dim": 0.35 }
+  },
+  "credits": [
+    { "heading": "Records and pictures", "lines": ["Every person, place and record here is invented.", "Records and illustration: drawn for the Genealogy Field Kit", "Map: Natural Earth, public domain"] },
+    { "heading": "", "lines": ["Narration is a computer voice, Kokoro.", "The music was written by computer for this film."] }
+  ]
+}

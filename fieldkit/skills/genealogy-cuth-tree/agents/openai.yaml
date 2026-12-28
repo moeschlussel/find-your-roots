@@ -1,0 +1,4 @@
+interface:
+  display_name: "Design a tree that exposes uncertainty"
+  short_description: "Family history · Design a tree that exposes uncertainty"
+  default_prompt: "Use $genealogy-cuth-tree for this case. Identify the most useful next check and explain what the evidence supports."

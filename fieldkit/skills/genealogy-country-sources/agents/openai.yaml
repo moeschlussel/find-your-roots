@@ -1,0 +1,4 @@
+interface:
+  display_name: "Compare archive directories by country"
+  short_description: "Family history · Compare archive directories by country"
+  default_prompt: "Use $genealogy-country-sources for this case. Identify the most useful next check and explain what the evidence supports."

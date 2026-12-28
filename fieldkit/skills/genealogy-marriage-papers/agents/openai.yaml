@@ -1,0 +1,4 @@
+interface:
+  display_name: "Recover papers filed for a marriage"
+  short_description: "Family history · Recover papers filed for a marriage"
+  default_prompt: "Use $genealogy-marriage-papers to follow a marriage register into the underlying application, supporting exhibits, banns and permissions."

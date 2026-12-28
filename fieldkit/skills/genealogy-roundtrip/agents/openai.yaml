@@ -1,0 +1,4 @@
+interface:
+  display_name: "Test a family tree transfer"
+  short_description: "Family history · Test a family tree transfer"
+  default_prompt: "Use $genealogy-roundtrip to check which relationships and sources survive a test transfer."

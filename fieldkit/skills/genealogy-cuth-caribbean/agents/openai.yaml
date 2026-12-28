@@ -1,0 +1,4 @@
+interface:
+  display_name: "Caribbean island and Creole records"
+  short_description: "Family history · Caribbean island and Creole records"
+  default_prompt: "Use $genealogy-cuth-caribbean for this case. Identify the most useful next check and explain what the evidence supports."

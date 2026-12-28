@@ -1,0 +1,4 @@
+interface:
+  display_name: "Romani, Sinti and Traveller family routes"
+  short_description: "Family history · Romani, Sinti and Traveller family routes"
+  default_prompt: "Use $genealogy-cuth-travellers for this case. Identify the most useful next check and explain what the evidence supports."

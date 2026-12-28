@@ -1,0 +1,4 @@
+interface:
+  display_name: "Review recurring research suggestions"
+  short_description: "Family history · Review recurring research suggestions"
+  default_prompt: "Use $genealogy-proposals to compare recurring suggestions and explain what changed."

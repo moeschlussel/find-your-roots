@@ -1,0 +1,4 @@
+interface:
+  display_name: "Appalachian and southern US households"
+  short_description: "Family history · Appalachian and southern US households"
+  default_prompt: "Use $genealogy-cuth-appalachia for this case. Identify the most useful next check and explain what the evidence supports."

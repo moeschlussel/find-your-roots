@@ -1,0 +1,4 @@
+interface:
+  display_name: "Review genetic genealogy evidence privately"
+  short_description: "Family history · Review genetic genealogy evidence privately"
+  default_prompt: "Use $genealogy-cuth-dna for this case. Identify the most useful next check and explain what the evidence supports."

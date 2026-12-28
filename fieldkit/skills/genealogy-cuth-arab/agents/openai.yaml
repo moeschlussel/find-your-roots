@@ -1,0 +1,4 @@
+interface:
+  display_name: "Arab families across North Africa and West Asia"
+  short_description: "Family history · Arab families across North Africa and West Asia"
+  default_prompt: "Use $genealogy-cuth-arab for this case. Identify the most useful next check and explain what the evidence supports."

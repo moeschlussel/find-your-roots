@@ -1,0 +1,4 @@
+interface:
+  display_name: "Spanish and Portuguese family names"
+  short_description: "Family history · Spanish and Portuguese family names"
+  default_prompt: "Use $genealogy-cuth-iberia for this case. Identify the most useful next check and explain what the evidence supports."

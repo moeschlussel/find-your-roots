@@ -1,0 +1,4 @@
+interface:
+  display_name: "Vietnamese, Filipino and Indonesian records"
+  short_description: "Family history · Vietnamese, Filipino and Indonesian records"
+  default_prompt: "Use $genealogy-cuth-southeast-asia for this case. Identify the most useful next check and explain what the evidence supports."

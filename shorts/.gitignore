@@ -1,0 +1,12 @@
+node_modules/
+build/
+*.wav
+*.webm
+*.mp4
+*.srt
+*.short.json
+!gallery/sea.mp4
+!gallery/ink.mp4
+!gallery/warm.mp4
+!gallery/green.mp4
+!gallery/timeline.mp4

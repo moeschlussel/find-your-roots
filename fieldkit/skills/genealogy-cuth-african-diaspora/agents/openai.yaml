@@ -1,0 +1,4 @@
+interface:
+  display_name: "African American and diaspora families"
+  short_description: "Family history · African American and diaspora families"
+  default_prompt: "Use $genealogy-cuth-african-diaspora for this case. Identify the most useful next check and explain what the evidence supports."

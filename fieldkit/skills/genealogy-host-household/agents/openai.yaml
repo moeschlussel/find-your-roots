@@ -1,0 +1,4 @@
+interface:
+  display_name: "Find a missing person through a host"
+  short_description: "Family history · Find a missing person through a host"
+  default_prompt: "Use $genealogy-host-household for this case. Find a missing person through a host. Cite the sources and label the uncertainties."

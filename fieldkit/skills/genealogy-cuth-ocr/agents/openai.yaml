@@ -1,0 +1,4 @@
+interface:
+  display_name: "Find a notice missed by text recognition"
+  short_description: "Family history · Find a notice missed by text recognition"
+  default_prompt: "Use $genealogy-cuth-ocr for this case. Identify the most useful next check and explain what the evidence supports."

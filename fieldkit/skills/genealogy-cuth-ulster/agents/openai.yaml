@@ -1,0 +1,4 @@
+interface:
+  display_name: "Ulster Scots migration"
+  short_description: "Family history · Ulster Scots migration"
+  default_prompt: "Use $genealogy-cuth-ulster for this case. Identify the most useful next check and explain what the evidence supports."

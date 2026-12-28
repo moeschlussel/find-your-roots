@@ -1,0 +1,4 @@
+interface:
+  display_name: "Plan an illustrated family timeline"
+  short_description: "Family history · Plan an illustrated family timeline"
+  default_prompt: "Use $genealogy-story-film to prepare a sourced family film storyboard with illustrated scenes and a transition into a private archive."

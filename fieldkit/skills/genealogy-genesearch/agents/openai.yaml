@@ -1,0 +1,4 @@
+interface:
+  display_name: "Check a story one claim at a time"
+  short_description: "Family history · Check a story one claim at a time"
+  default_prompt: "Use $genealogy-genesearch for this case. Check a story one claim at a time. Cite the sources and label the uncertainties."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Trace former Soviet records offline"
+  short_description: "Family history · Trace former Soviet records offline"
+  default_prompt: "Use $genealogy-agentic for this case. Identify the most useful next check and explain what the evidence supports."

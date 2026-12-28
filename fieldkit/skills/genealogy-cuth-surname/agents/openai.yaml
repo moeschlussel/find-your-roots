@@ -1,0 +1,4 @@
+interface:
+  display_name: "Test a surname’s origin"
+  short_description: "Family history · Test a surname’s origin"
+  default_prompt: "Use $genealogy-cuth-surname for this case. Identify the most useful next check and explain what the evidence supports."

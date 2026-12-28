@@ -1,0 +1,4 @@
+interface:
+  display_name: "Highland, Welsh, Cornish and Manx names"
+  short_description: "Family history · Highland, Welsh, Cornish and Manx names"
+  default_prompt: "Use $genealogy-cuth-celtic for this case. Identify the most useful next check and explain what the evidence supports."

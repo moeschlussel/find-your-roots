@@ -1,0 +1,4 @@
+interface:
+  display_name: "Québec, Acadian, Cajun and Métis sources"
+  short_description: "Family history · Québec, Acadian, Cajun and Métis sources"
+  default_prompt: "Use $genealogy-cuth-acadia for this case. Identify the most useful next check and explain what the evidence supports."

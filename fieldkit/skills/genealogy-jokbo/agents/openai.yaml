@@ -1,0 +1,4 @@
+interface:
+  display_name: "Read a Korean clan genealogy"
+  short_description: "Family history · Read a Korean clan genealogy"
+  default_prompt: "Use $genealogy-jokbo for this case. Identify the most useful next check and explain what the evidence supports."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Trace where a family tree came from"
+  short_description: "Family history · Trace where a family tree came from"
+  default_prompt: "Use $genealogy-chart-origins to compare family chart versions and trace the source of one link."

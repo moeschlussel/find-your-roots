@@ -1,0 +1,4 @@
+interface:
+  display_name: "Separate people with similar names"
+  short_description: "Family history · Separate people with similar names"
+  default_prompt: "Use $genealogy-identities to resolve competing identity hypotheses using name variants, household networks, occupations, addresses and contrary evidence."

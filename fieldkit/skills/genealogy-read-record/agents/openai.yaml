@@ -1,0 +1,4 @@
+interface:
+  display_name: "Read the whole document"
+  short_description: "Family history · Read the whole document"
+  default_prompt: "Use $genealogy-read-record to transcribe, translate and verify handwritten registers, certificates, clippings and photographs with reproducible image locators."

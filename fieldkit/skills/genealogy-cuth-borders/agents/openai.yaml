@@ -1,0 +1,4 @@
+interface:
+  display_name: "Resolve a place that changed jurisdiction"
+  short_description: "Family history · Resolve a place that changed jurisdiction"
+  default_prompt: "Use $genealogy-cuth-borders for this case. Identify the most useful next check and explain what the evidence supports."

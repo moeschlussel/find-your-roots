@@ -1,0 +1,4 @@
+interface:
+  display_name: "Group a backlog by record collection"
+  short_description: "Family history · Group a backlog by record collection"
+  default_prompt: "Use $genealogy-tracery-sweep for this case. Identify the most useful next check and explain what the evidence supports."

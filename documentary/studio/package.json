@@ -1,0 +1,10 @@
+{
+  "name": "family-documentary-studio",
+  "private": true,
+  "description": "Draws the frames of a family documentary",
+  "dependencies": {
+    "@napi-rs/canvas": "^1.2.1",
+    "topojson-client": "^3.1.0",
+    "world-atlas": "^2.0.2"
+  }
+}

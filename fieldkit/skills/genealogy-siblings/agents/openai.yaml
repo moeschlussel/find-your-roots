@@ -1,0 +1,4 @@
+interface:
+  display_name: "Find parents through a sibling"
+  short_description: "Family history · Find parents through a sibling"
+  default_prompt: "Use $genealogy-siblings to use a deceased sibling’s own records to test a missing parent or migration link."

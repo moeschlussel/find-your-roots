@@ -1,0 +1,4 @@
+interface:
+  display_name: "Find leads in unfiled evidence"
+  short_description: "Family history · Find leads in unfiled evidence"
+  default_prompt: "Use $genealogy-inbox to find leads in unassigned evidence without merging namesakes."

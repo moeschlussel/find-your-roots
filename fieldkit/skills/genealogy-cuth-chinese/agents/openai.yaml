@@ -1,0 +1,4 @@
+interface:
+  display_name: "Chinese and overseas family origins"
+  short_description: "Family history · Chinese and overseas family origins"
+  default_prompt: "Use $genealogy-cuth-chinese for this case. Identify the most useful next check and explain what the evidence supports."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Review a recent batch independently"
+  short_description: "Family history · Review a recent batch independently"
+  default_prompt: "Use $genealogy-tracery-review for this case. Identify the most useful next check and explain what the evidence supports."

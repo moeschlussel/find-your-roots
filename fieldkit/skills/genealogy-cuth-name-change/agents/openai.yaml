@@ -1,0 +1,4 @@
+interface:
+  display_name: "Reconstruct an immigrant’s name sequence"
+  short_description: "Family history · Reconstruct an immigrant’s name sequence"
+  default_prompt: "Use $genealogy-cuth-name-change for this case. Identify the most useful next check and explain what the evidence supports."

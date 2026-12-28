@@ -1,0 +1,4 @@
+interface:
+  display_name: "German, Austrian and Swiss origins"
+  short_description: "Family history · German, Austrian and Swiss origins"
+  default_prompt: "Use $genealogy-cuth-dach for this case. Identify the most useful next check and explain what the evidence supports."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "East and Southeast Asian diaspora routes"
+  short_description: "Family history · East and Southeast Asian diaspora routes"
+  default_prompt: "Use $genealogy-cuth-east-asia for this case. Identify the most useful next check and explain what the evidence supports."

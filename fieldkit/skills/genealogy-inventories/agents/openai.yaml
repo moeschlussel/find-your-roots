@@ -1,0 +1,4 @@
+interface:
+  display_name: "Search inside archive inventories"
+  short_description: "Family history · Search inside archive inventories"
+  default_prompt: "Use $genealogy-inventories to find a person or town inside a collection inventory and trace the entry to its archival file."

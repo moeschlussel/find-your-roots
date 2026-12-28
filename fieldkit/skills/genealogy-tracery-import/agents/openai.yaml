@@ -1,0 +1,4 @@
+interface:
+  display_name: "Check a tree before importing"
+  short_description: "Family history · Check a tree before importing"
+  default_prompt: "Use $genealogy-tracery-import for this case. Identify the most useful next check and explain what the evidence supports."

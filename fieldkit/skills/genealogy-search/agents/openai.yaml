@@ -1,0 +1,4 @@
+interface:
+  display_name: "Search and record coverage"
+  short_description: "Family history · Search and record coverage"
+  default_prompt: "Use $genealogy-search to search genealogy catalogs, handwritten books, full text and archive indexes while distinguishing usable misses from access failures."

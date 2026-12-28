@@ -1,0 +1,4 @@
+interface:
+  display_name: "Follow a family through French records"
+  short_description: "Family history · Follow a family through French records"
+  default_prompt: "Use $genealogy-france to trace a French household to an original record and assess each identity."

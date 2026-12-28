@@ -1,0 +1,4 @@
+interface:
+  display_name: "Persian and Caucasus Jewish records"
+  short_description: "Family history · Persian and Caucasus Jewish records"
+  default_prompt: "Use $genealogy-cuth-persian-jewish for this case. Identify the most useful next check and explain what the evidence supports."

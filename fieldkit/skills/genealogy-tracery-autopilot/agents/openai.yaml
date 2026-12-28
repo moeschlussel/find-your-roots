@@ -1,0 +1,4 @@
+interface:
+  display_name: "Plan bounded research across branches"
+  short_description: "Family history · Plan bounded research across branches"
+  default_prompt: "Use $genealogy-tracery-autopilot for this case. Identify the most useful next check and explain what the evidence supports."

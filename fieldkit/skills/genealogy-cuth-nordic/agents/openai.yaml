@@ -1,0 +1,4 @@
+interface:
+  display_name: "Nordic household moves"
+  short_description: "Family history · Nordic household moves"
+  default_prompt: "Use $genealogy-cuth-nordic for this case. Identify the most useful next check and explain what the evidence supports."

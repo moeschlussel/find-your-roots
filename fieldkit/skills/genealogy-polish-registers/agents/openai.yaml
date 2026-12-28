@@ -1,0 +1,4 @@
+interface:
+  display_name: "Verify a Polish register transcription"
+  short_description: "Family history · Verify a Polish register transcription"
+  default_prompt: "Use $genealogy-polish-registers for this case. Identify the most useful next check and explain what the evidence supports."

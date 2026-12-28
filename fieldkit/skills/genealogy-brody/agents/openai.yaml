@@ -1,0 +1,4 @@
+interface:
+  display_name: "Run an evidence-first family investigation"
+  short_description: "Family history · Run an evidence-first family investigation"
+  default_prompt: "Use $genealogy-brody for this case. Identify the most useful next check and explain what the evidence supports."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Turn a tree audit into a research question"
+  short_description: "Family history · Turn a tree audit into a research question"
+  default_prompt: "Use $genealogy-autoresearch for this case. Identify the most useful next check and explain what the evidence supports."

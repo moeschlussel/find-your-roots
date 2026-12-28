@@ -1,0 +1,4 @@
+interface:
+  display_name: "Reconstruct a crossing"
+  short_description: "Family history · Reconstruct a crossing"
+  default_prompt: "Use $genealogy-migration to reconcile passenger manifests, ports, border cards, citizenship papers and competing immigration dates."

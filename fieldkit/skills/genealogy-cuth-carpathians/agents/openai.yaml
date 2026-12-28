@@ -1,0 +1,4 @@
+interface:
+  display_name: "Hungarian, Romanian and Carpathian records"
+  short_description: "Family history · Hungarian, Romanian and Carpathian records"
+  default_prompt: "Use $genealogy-cuth-carpathians for this case. Identify the most useful next check and explain what the evidence supports."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Track a direct line by ancestor position"
+  short_description: "Family history · Track a direct line by ancestor position"
+  default_prompt: "Use $genealogy-ancestor-slots for this case. Identify the most useful next check and explain what the evidence supports."

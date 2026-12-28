@@ -1,0 +1,4 @@
+interface:
+  display_name: "Trace a parcel through associates"
+  short_description: "Family history · Trace a parcel through associates"
+  default_prompt: "Use $genealogy-cuth-land for this case. Identify the most useful next check and explain what the evidence supports."

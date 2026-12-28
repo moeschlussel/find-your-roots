@@ -1,0 +1,4 @@
+interface:
+  display_name: "Francophone civil records across borders"
+  short_description: "Family history · Francophone civil records across borders"
+  default_prompt: "Use $genealogy-cuth-francophone for this case. Identify the most useful next check and explain what the evidence supports."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Historical family separation and tracing"
+  short_description: "Family history · Historical family separation and tracing"
+  default_prompt: "Use $genealogy-cuth-reunification for this case. Identify the most useful next check and explain what the evidence supports."

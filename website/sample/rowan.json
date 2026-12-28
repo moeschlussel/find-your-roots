@@ -1,0 +1,73 @@
+{
+  "title": "The Rowan Family",
+  "edition": "High Fen · Fictional archive",
+  "fictional": true,
+  "root": "ena",
+  "people": [
+    {
+      "id": "ena",
+      "name": "Ena Rowan",
+      "birth": 1886,
+      "death": 1962,
+      "birthplace": "High Fen",
+      "summary": "Listed with her father in the ferry book.",
+      "place": "fen"
+    },
+    {
+      "id": "leo",
+      "name": "Leo Rowan",
+      "birth": 1859,
+      "death": 1911,
+      "birthplace": "High Fen",
+      "summary": "Ran the High Fen ferry.",
+      "place": "fen"
+    }
+  ],
+  "relations": [
+    {
+      "parent": "leo",
+      "child": "ena",
+      "source": "ferry",
+      "certainty": "documented",
+      "note": "The named role is explicit in the fictional evidence summary."
+    }
+  ],
+  "sources": [
+    {
+      "id": "ferry",
+      "kind": "Document",
+      "title": "High Fen ferry book",
+      "date": "1894",
+      "credit": "Fictional High Fen Archive · invented record",
+      "locator": "Leaf 3",
+      "excerpt": "Leo Rowan, operator, and Ena Rowan, daughter.",
+      "people": [
+        "leo",
+        "ena"
+      ]
+    }
+  ],
+  "stories": [],
+  "events": [
+    {
+      "title": "Ena appears in the ferry book",
+      "year": 1894,
+      "people": [
+        "ena"
+      ],
+      "place": "fen",
+      "source": "ferry"
+    }
+  ],
+  "places": [
+    {
+      "id": "fen",
+      "name": "High Fen",
+      "x": 42,
+      "y": 50,
+      "text": "The ferry landing."
+    }
+  ],
+  "routes": [],
+  "questions": []
+}

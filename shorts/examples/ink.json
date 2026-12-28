@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "style": "ink",
+  "fictional": true,
+  "score": true,
+  "voiceCredit": "",
+  "scenes": [
+    {
+      "art": "search",
+      "title": "Who was Ena?",
+      "label": "High Fen ferry book  ·  1894",
+      "seconds": 6,
+      "caption": "A name can tell us where to look. It takes another word to connect two people.",
+      "detail": "Rowan",
+      "stamp": "Check leaf 3",
+      "credit": "Fictional High Fen Archive, ferry book, leaf 3. See website/sample/rowan.json. The search is illustrative.",
+      "x": 0.5,
+      "y": 0.5,
+      "zoom": 1.65
+    },
+    {
+      "art": "book",
+      "title": "The ferry book",
+      "label": "High Fen ferry book  ·  1894",
+      "seconds": 4.5,
+      "caption": "In High Fen, the ferry operator kept a book.",
+      "detail": "High Fen",
+      "stamp": "",
+      "credit": "Fictional High Fen Archive, ferry book, leaf 3. See website/sample/rowan.json. The search is illustrative.",
+      "x": 0.5,
+      "y": 0.5,
+      "zoom": 1.65
+    },
+    {
+      "art": "record",
+      "title": "Two names",
+      "label": "High Fen ferry book  ·  1894",
+      "seconds": 5,
+      "caption": "One entry names the operator and a girl called Ena.",
+      "detail": "Leo Rowan, operator, and Ena Rowan, daughter.",
+      "stamp": "",
+      "credit": "Fictional High Fen Archive, ferry book, leaf 3. See website/sample/rowan.json. The search is illustrative.",
+      "x": 0.5,
+      "y": 0.5,
+      "zoom": 1.65
+    },
+    {
+      "art": "record",
+      "title": "One relationship",
+      "label": "High Fen ferry book  ·  1894",
+      "seconds": 4.5,
+      "caption": "The word “daughter” tells us how Ena and Leo were related.",
+      "detail": "Ena Rowan, daughter.",
+      "stamp": "",
+      "credit": "Fictional High Fen Archive, ferry book, leaf 3. See website/sample/rowan.json. The search is illustrative.",
+      "x": 0.5,
+      "y": 0.5,
+      "zoom": 1.65
+    }
+  ]
+}

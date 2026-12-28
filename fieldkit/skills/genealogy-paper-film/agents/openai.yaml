@@ -1,0 +1,4 @@
+interface:
+  display_name: "Storyboard a cut-paper family story"
+  short_description: "Family history · Storyboard a cut-paper family story"
+  default_prompt: "Use $genealogy-paper-film for this case. Storyboard a cut-paper family story. Cite the sources and label the uncertainties."

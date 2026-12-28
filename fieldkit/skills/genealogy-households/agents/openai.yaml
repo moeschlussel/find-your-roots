@@ -1,0 +1,4 @@
+interface:
+  display_name: "Rebuild a household"
+  short_description: "Family history · Rebuild a household"
+  default_prompt: "Use $genealogy-households to connect census, address, marriage, civil, parish and court evidence across time without conflating residents or record types."

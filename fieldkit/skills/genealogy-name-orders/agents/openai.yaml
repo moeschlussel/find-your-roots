@@ -1,0 +1,4 @@
+interface:
+  display_name: "Locate a documented name change"
+  short_description: "Family history · Locate a documented name change"
+  default_prompt: "Use $genealogy-name-orders to distinguish an informal spelling shift from a court order, naturalization change or administrative file."

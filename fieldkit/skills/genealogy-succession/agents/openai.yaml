@@ -1,0 +1,4 @@
+interface:
+  display_name: "Trace an estate through court files"
+  short_description: "Family history · Trace an estate through court files"
+  default_prompt: "Use $genealogy-succession to follow an estate, guardianship or partition reference to a named heir when vital records are missing."

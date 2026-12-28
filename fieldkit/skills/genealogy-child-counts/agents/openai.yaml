@@ -1,0 +1,4 @@
+interface:
+  display_name: "Reconcile children born and living"
+  short_description: "Family history · Reconcile children born and living"
+  default_prompt: "Use $genealogy-child-counts for this case. Identify the most useful next check and explain what the evidence supports."

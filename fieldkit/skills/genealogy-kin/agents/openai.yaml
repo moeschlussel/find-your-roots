@@ -1,0 +1,4 @@
+interface:
+  display_name: "Review evidence attached to a relationship"
+  short_description: "Family history · Review evidence attached to a relationship"
+  default_prompt: "Use $genealogy-kin for this case. Identify the most useful next check and explain what the evidence supports."

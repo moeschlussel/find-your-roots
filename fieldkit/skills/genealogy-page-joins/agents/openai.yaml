@@ -1,0 +1,4 @@
+interface:
+  display_name: "Recover a household across a page break"
+  short_description: "Family history · Recover a household across a page break"
+  default_prompt: "Use $genealogy-page-joins for this case. Identify the most useful next check and explain what the evidence supports."

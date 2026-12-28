@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "style": "warm",
+  "fictional": true,
+  "score": true,
+  "voiceCredit": "",
+  "scenes": [
+    {
+      "art": "window",
+      "title": "The Sunday jar",
+      "label": "A kitchen memory",
+      "seconds": 4.5,
+      "caption": "Nell remembered a jar on her grandmother’s windowsill.",
+      "detail": "",
+      "stamp": "",
+      "credit": "Fictional oral history exercise, Nell’s kitchen. Objects and scene are illustrated.",
+      "x": 0.5,
+      "y": 0.5,
+      "zoom": 1.65
+    },
+    {
+      "art": "honey",
+      "title": "An empty label",
+      "label": "A kitchen memory",
+      "seconds": 4.5,
+      "caption": "It used to hold honey. What rattled inside?",
+      "detail": "",
+      "stamp": "",
+      "credit": "Fictional oral history exercise, Nell’s kitchen. Objects and scene are illustrated.",
+      "x": 0.5,
+      "y": 0.5,
+      "zoom": 1.65
+    },
+    {
+      "art": "coins",
+      "title": "A penny a week",
+      "label": "A kitchen memory",
+      "seconds": 4.5,
+      "caption": "Every Sunday, the children dropped in a coin.",
+      "detail": "",
+      "stamp": "",
+      "credit": "Fictional oral history exercise, Nell’s kitchen. Objects and scene are illustrated.",
+      "x": 0.5,
+      "y": 0.5,
+      "zoom": 1.65
+    },
+    {
+      "art": "music",
+      "title": "The first lesson",
+      "label": "A kitchen memory",
+      "seconds": 4.5,
+      "caption": "By spring they had enough for one piano lesson.",
+      "detail": "",
+      "stamp": "",
+      "credit": "Fictional oral history exercise, Nell’s kitchen. Objects and scene are illustrated.",
+      "x": 0.5,
+      "y": 0.5,
+      "zoom": 1.65
+    }
+  ]
+}

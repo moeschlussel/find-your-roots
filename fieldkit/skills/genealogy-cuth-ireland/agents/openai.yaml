@@ -1,0 +1,4 @@
+interface:
+  display_name: "Irish townlands and parishes"
+  short_description: "Family history · Irish townlands and parishes"
+  default_prompt: "Use $genealogy-cuth-ireland for this case. Identify the most useful next check and explain what the evidence supports."

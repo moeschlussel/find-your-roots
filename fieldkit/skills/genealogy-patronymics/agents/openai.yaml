@@ -1,0 +1,4 @@
+interface:
+  display_name: "Trace families before fixed surnames"
+  short_description: "Family history · Trace families before fixed surnames"
+  default_prompt: "Use $genealogy-patronymics to link generations across patronymics and later hereditary surnames without inventing an earlier surname."

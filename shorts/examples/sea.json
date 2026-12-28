@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "style": "sea",
+  "fictional": true,
+  "score": true,
+  "voiceCredit": "",
+  "scenes": [
+    {
+      "art": "harbor",
+      "title": "One last crossing",
+      "label": "Letters from Haven Quay",
+      "seconds": 4.5,
+      "caption": "Mira mailed a letter from the harbor before she left.",
+      "detail": "",
+      "stamp": "",
+      "credit": "Invented correspondence, Haven Quay exercise, letters 1–3. The ship and route are illustrations.",
+      "x": 0.5,
+      "y": 0.5,
+      "zoom": 1.65
+    },
+    {
+      "art": "train",
+      "title": "The wrong station",
+      "label": "Letters from Haven Quay",
+      "seconds": 4.5,
+      "caption": "Her brother read it on the train to Eastport.",
+      "detail": "",
+      "stamp": "",
+      "credit": "Invented correspondence, Haven Quay exercise, letters 1–3. The ship and route are illustrations.",
+      "x": 0.5,
+      "y": 0.5,
+      "zoom": 1.65
+    },
+    {
+      "art": "letter",
+      "title": "Westport",
+      "label": "Letters from Haven Quay",
+      "seconds": 4.5,
+      "caption": "He checked the postmark. He was going the wrong way.",
+      "detail": "Westport",
+      "stamp": "",
+      "credit": "Invented correspondence, Haven Quay exercise, letters 1–3. The ship and route are illustrations.",
+      "x": 0.5,
+      "y": 0.5,
+      "zoom": 1.65
+    },
+    {
+      "art": "night",
+      "title": "A light on the pier",
+      "label": "Letters from Haven Quay",
+      "seconds": 4.5,
+      "caption": "He caught the last boat back. She was still waiting.",
+      "detail": "",
+      "stamp": "",
+      "credit": "Invented correspondence, Haven Quay exercise, letters 1–3. The ship and route are illustrations.",
+      "x": 0.5,
+      "y": 0.5,
+      "zoom": 1.65
+    }
+  ]
+}

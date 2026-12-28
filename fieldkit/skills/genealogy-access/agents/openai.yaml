@@ -1,0 +1,4 @@
+interface:
+  display_name: "Get past a blocked research step"
+  short_description: "Family history · Get past a blocked research step"
+  default_prompt: "Use $genealogy-access to plan free account setup, handle restricted genealogy viewers and prepare precise human lookups when an agent lacks access."

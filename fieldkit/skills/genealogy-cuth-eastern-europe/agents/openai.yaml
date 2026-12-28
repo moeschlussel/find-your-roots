@@ -1,0 +1,4 @@
+interface:
+  display_name: "Russian, Ukrainian, Belarusian and Baltic households"
+  short_description: "Russian, Ukrainian, Belarusian and Baltic households"
+  default_prompt: "Use $genealogy-cuth-eastern-europe for this case. Identify the most useful next check and explain what the evidence supports."

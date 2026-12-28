@@ -1,0 +1,4 @@
+interface:
+  display_name: "Design a test between two namesakes"
+  short_description: "Family history · Design a test between two namesakes"
+  default_prompt: "Use $genealogy-harness for this case. Identify the most useful next check and explain what the evidence supports."

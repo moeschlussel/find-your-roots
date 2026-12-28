@@ -1,0 +1,4 @@
+interface:
+  display_name: "Find the weakest link"
+  short_description: "Family history · Find the weakest link"
+  default_prompt: "Use $genealogy-audit to review a GEDCOM export, pedigree, research vault or family tree for weak relationships, disconnected people, duplicate identities and timeline conflicts."

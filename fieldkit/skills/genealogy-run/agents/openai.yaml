@@ -1,0 +1,4 @@
+interface:
+  display_name: "Lead a research session"
+  short_description: "Family history · Lead a research session"
+  default_prompt: "Use $genealogy-run to coordinate a family history investigation from a starting question through bounded work rounds, review and a resumable handoff."

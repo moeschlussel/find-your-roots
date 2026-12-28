@@ -1,0 +1,4 @@
+interface:
+  display_name: "Collect family knowledge"
+  short_description: "Family history · Collect family knowledge"
+  default_prompt: "Use $genealogy-interview to interview relatives or turn authorized notes, corrections, photographs and oral history into attributed genealogy leads."

@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "style": "timeline",
+  "fictional": true,
+  "score": true,
+  "voiceCredit": "",
+  "scenes": [
+    {
+      "art": "village",
+      "title": "1876",
+      "label": "The bell at North Pier",
+      "seconds": 4.5,
+      "caption": "The village raised money for a bell.",
+      "detail": "",
+      "stamp": "",
+      "credit": "Fictional timeline exercise, invented letters and news clipping. The constellation is decorative.",
+      "x": 0.5,
+      "y": 0.5,
+      "zoom": 1.65
+    },
+    {
+      "art": "press",
+      "title": "1881",
+      "label": "The bell at North Pier",
+      "seconds": 4.5,
+      "caption": "A newspaper announced its arrival five years later.",
+      "detail": "A bell for the pier",
+      "stamp": "",
+      "credit": "Fictional timeline exercise, invented letters and news clipping. The constellation is decorative.",
+      "x": 0.5,
+      "y": 0.5,
+      "zoom": 1.65
+    },
+    {
+      "art": "letter",
+      "title": "1913",
+      "label": "The bell at North Pier",
+      "seconds": 4.5,
+      "caption": "A sailor wrote that he heard the bell before he saw land.",
+      "detail": "North Pier",
+      "stamp": "",
+      "credit": "Fictional timeline exercise, invented letters and news clipping. The constellation is decorative.",
+      "x": 0.5,
+      "y": 0.5,
+      "zoom": 1.65
+    },
+    {
+      "art": "stars",
+      "title": "Today",
+      "label": "The bell at North Pier",
+      "seconds": 4.5,
+      "caption": "Three generations kept that letter. Who has it now?",
+      "detail": "",
+      "stamp": "",
+      "credit": "Fictional timeline exercise, invented letters and news clipping. The constellation is decorative.",
+      "x": 0.5,
+      "y": 0.5,
+      "zoom": 1.65
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Holocaust and diaspora evidence"
+  short_description: "Family history · Holocaust and diaspora evidence"
+  default_prompt: "Use $genealogy-cuth-holocaust for this case. Identify the most useful next check and explain what the evidence supports."

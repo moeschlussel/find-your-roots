@@ -1,0 +1,4 @@
+interface:
+  display_name: "Armenian, Assyrian and Caucasus families"
+  short_description: "Family history · Armenian, Assyrian and Caucasus families"
+  default_prompt: "Use $genealogy-cuth-caucasus for this case. Identify the most useful next check and explain what the evidence supports."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Prepare a family review edition"
+  short_description: "Family history · Prepare a family review edition"
+  default_prompt: "Use $genealogy-found for this case. Identify the most useful next check and explain what the evidence supports."

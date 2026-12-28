@@ -1,0 +1,4 @@
+interface:
+  display_name: "Inspect a private family tree locally"
+  short_description: "Family history · Inspect a private family tree locally"
+  default_prompt: "Use $genealogy-tracery-view for this case. Identify the most useful next check and explain what the evidence supports."

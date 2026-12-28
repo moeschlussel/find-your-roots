@@ -1,0 +1,158 @@
+{
+  "type": "object",
+  "properties": {
+    "summary": {
+      "type": "string"
+    },
+    "searches": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "origin": {
+            "type": "string"
+          },
+          "kind": {
+            "type": "string",
+            "enum": [
+              "image",
+              "index",
+              "transcript",
+              "catalog",
+              "family",
+              "published",
+              "tree",
+              "unavailable"
+            ]
+          },
+          "locator": {
+            "type": "string"
+          },
+          "query": {
+            "type": "string"
+          },
+          "coverage": {
+            "type": "string"
+          },
+          "result": {
+            "type": "string",
+            "enum": [
+              "hit",
+              "miss",
+              "blocked",
+              "inconclusive"
+            ]
+          },
+          "control": {
+            "type": "string",
+            "enum": [
+              "known-hit",
+              "pages-inspected",
+              "failed",
+              "untested"
+            ]
+          },
+          "test": {
+            "type": "string"
+          },
+          "reading": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "origin",
+          "kind",
+          "locator",
+          "query",
+          "coverage",
+          "result",
+          "control",
+          "test",
+          "reading"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "claims": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "subject": {
+            "type": "string"
+          },
+          "date": {
+            "type": "string"
+          },
+          "statement": {
+            "type": "string"
+          },
+          "grade": {
+            "type": "string",
+            "enum": [
+              "supported",
+              "probable",
+              "possible",
+              "unresolved",
+              "excluded"
+            ]
+          },
+          "sources": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "reason": {
+            "type": "string"
+          },
+          "challenge": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "subject",
+          "date",
+          "statement",
+          "grade",
+          "sources",
+          "reason",
+          "challenge"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "holds": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "next": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "action": {
+      "type": "string",
+      "enum": [
+        "continue",
+        "stop"
+      ]
+    }
+  },
+  "required": [
+    "summary",
+    "searches",
+    "claims",
+    "holds",
+    "next",
+    "action"
+  ],
+  "additionalProperties": false
+}

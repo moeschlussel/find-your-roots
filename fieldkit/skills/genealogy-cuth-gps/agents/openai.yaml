@@ -1,0 +1,4 @@
+interface:
+  display_name: "Plan a proof-standard investigation"
+  short_description: "Family history · Plan a proof-standard investigation"
+  default_prompt: "Use $genealogy-cuth-gps for this case. Identify the most useful next check and explain what the evidence supports."

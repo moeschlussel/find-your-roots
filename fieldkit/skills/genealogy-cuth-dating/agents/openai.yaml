@@ -1,0 +1,4 @@
+interface:
+  display_name: "Handwriting, calendars and historical sums"
+  short_description: "Family history · Handwriting, calendars and historical sums"
+  default_prompt: "Use $genealogy-cuth-dating for this case. Identify the most useful next check and explain what the evidence supports."

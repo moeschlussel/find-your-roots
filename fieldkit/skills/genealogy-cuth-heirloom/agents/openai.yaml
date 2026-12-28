@@ -1,0 +1,4 @@
+interface:
+  display_name: "Use an heirloom to test a story"
+  short_description: "Family history · Use an heirloom to test a story"
+  default_prompt: "Use $genealogy-cuth-heirloom for this case. Identify the most useful next check and explain what the evidence supports."

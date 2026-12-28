@@ -1,0 +1,4 @@
+interface:
+  display_name: "Prepare a precise archive request"
+  short_description: "Family history · Prepare a precise archive request"
+  default_prompt: "Use $genealogy-archive-request to turn an offline genealogy lead into a scoped retrieval plan, fee decision or unsent request for the record custodian."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "England, Wales and Scotland"
+  short_description: "Family history · England, Wales and Scotland"
+  default_prompt: "Use $genealogy-cuth-britain for this case. Identify the most useful next check and explain what the evidence supports."

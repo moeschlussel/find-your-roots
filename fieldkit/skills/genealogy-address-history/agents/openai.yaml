@@ -1,0 +1,4 @@
+interface:
+  display_name: "Match old house and parcel numbers"
+  short_description: "Family history · Match old house and parcel numbers"
+  default_prompt: "Use $genealogy-address-history to test whether two historical addresses refer to the same plot, building or household."

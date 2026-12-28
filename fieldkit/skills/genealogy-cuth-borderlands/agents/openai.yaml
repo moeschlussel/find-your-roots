@@ -1,0 +1,4 @@
+interface:
+  display_name: "Families displaced across empires"
+  short_description: "Family history · Families displaced across empires"
+  default_prompt: "Use $genealogy-cuth-borderlands for this case. Identify the most useful next check and explain what the evidence supports."

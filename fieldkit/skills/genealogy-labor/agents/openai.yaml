@@ -1,0 +1,4 @@
+interface:
+  display_name: "Find a worker in trade and union records"
+  short_description: "Family history · Find a worker in trade and union records"
+  default_prompt: "Use $genealogy-labor to use a historical occupation to find an employer, trade association, union local or benefit record."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Anatolia, Iran, Afghanistan and Central Asia"
+  short_description: "Family history · Anatolia, Iran, Afghanistan and Central Asia"
+  default_prompt: "Use $genealogy-cuth-central-asia for this case. Identify the most useful next check and explain what the evidence supports."

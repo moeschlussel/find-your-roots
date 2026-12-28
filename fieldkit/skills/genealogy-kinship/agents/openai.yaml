@@ -1,0 +1,4 @@
+interface:
+  display_name: "Show how two people connect"
+  short_description: "Family history · Show how two people connect"
+  default_prompt: "Use $genealogy-kinship to trace the evidence for each generation between two named people."

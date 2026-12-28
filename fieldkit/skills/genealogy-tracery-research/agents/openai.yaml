@@ -1,0 +1,4 @@
+interface:
+  display_name: "Choose the next research stage"
+  short_description: "Family history · Choose the next research stage"
+  default_prompt: "Use $genealogy-tracery-research for this case. Identify the most useful next check and explain what the evidence supports."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Unknown parentage and placements"
+  short_description: "Family history · Unknown parentage and placements"
+  default_prompt: "Use $genealogy-cuth-unknown-parents for this case. Identify the most useful next check and explain what the evidence supports."

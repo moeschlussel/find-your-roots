@@ -1,0 +1,4 @@
+interface:
+  display_name: "Follow corrections across siblings"
+  short_description: "Family history · Follow corrections across siblings"
+  default_prompt: "Use $genealogy-annotations to trace delayed registrations and repeated marginal notes back to a shared marriage or recognition record."

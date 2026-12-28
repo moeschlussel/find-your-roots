@@ -1,0 +1,17 @@
+{
+  "name": "illustrated-family-shorts",
+  "private": true,
+  "description": "Local, illustrated family films with captions and optional narration",
+  "scripts": {
+    "build": "node build.cjs",
+    "test": "node --test test.cjs",
+    "render": "node render.cjs",
+    "gallery": "node gallery.cjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@napi-rs/canvas": "1.2.1"
+  }
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Read Jewish family evidence"
+  short_description: "Family history · Read Jewish family evidence"
+  default_prompt: "Use $genealogy-jewish to research Jewish families across languages through inscriptions, community records, books, burial societies and original vital records."

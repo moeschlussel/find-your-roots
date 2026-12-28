@@ -1,0 +1,4 @@
+interface:
+  display_name: "Slavery, indenture and forced labor"
+  short_description: "Family history · Slavery, indenture and forced labor"
+  default_prompt: "Use $genealogy-cuth-forced-labor for this case. Identify the most useful next check and explain what the evidence supports."

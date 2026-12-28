@@ -1,0 +1,4 @@
+interface:
+  display_name: "Reconstruct one small locality"
+  short_description: "Family history · Reconstruct one small locality"
+  default_prompt: "Use $genealogy-one-place to test competing families with a bounded reconstruction of a building, block, village or register section."

@@ -1,0 +1,156 @@
+{
+  "title": "The Vale family",
+  "edition": "Milltown  /  A fictional family archive",
+  "start": "P1",
+  "people": [
+    {
+      "id": "P1",
+      "name": "Elin Vale",
+      "years": "1872–1941",
+      "deceased": true,
+      "approved": true,
+      "summary": "A miller’s daughter who signed the books in her own name.",
+      "story": "In the autumn of 1898, Elin signed the mill ledger for the first time. A year later her name appeared again, this time beside the purchase of two new millstones. The household book places Elin and her mother in the rooms above the mill.",
+      "question": "Did Elin manage the mill or sign for deliveries?",
+      "events": [
+        {
+          "date": "1880",
+          "place": "Mill Lane",
+          "text": "Listed as Ada’s daughter, aged eight.",
+          "source": "S1"
+        },
+        {
+          "date": "1898",
+          "place": "North Mill",
+          "text": "Signed a receipt for rye.",
+          "source": "S2"
+        },
+        {
+          "date": "1899",
+          "place": "North Mill",
+          "text": "Signed for two millstones.",
+          "source": "S2"
+        },
+        {
+          "date": "1903",
+          "place": "River Street",
+          "text": "Named as Nell’s mother.",
+          "source": "S3"
+        }
+      ]
+    },
+    {
+      "id": "P2",
+      "name": "Ada Vale",
+      "years": "1845–1916",
+      "deceased": true,
+      "approved": true,
+      "summary": "A miller on the north bank of the river.",
+      "story": "The household book calls Ada a miller and lists her young daughter Elin. A much later anniversary booklet calls Mira her mother. The booklet gives no source for that detail.",
+      "question": "Can we find Ada’s birth entry in the parish books?",
+      "events": [
+        {
+          "date": "1880",
+          "place": "Mill Lane",
+          "text": "Recorded as a miller living with Elin.",
+          "source": "S1"
+        },
+        {
+          "date": "1909",
+          "place": "Milltown",
+          "text": "A booklet links her to Mira Pine.",
+          "source": "S4"
+        }
+      ]
+    },
+    {
+      "id": "P3",
+      "name": "Mira Pine",
+      "years": "1819–1891",
+      "deceased": true,
+      "approved": true,
+      "summary": "A possible link to the Pine family upriver.",
+      "story": "A celebration booklet describes Mira as Ada’s mother. No contemporary entry has been found to confirm this relationship.",
+      "question": "Who supplied the booklet’s family history?",
+      "events": [
+        {
+          "date": "1909",
+          "place": "Milltown",
+          "text": "Remembered in the mill anniversary booklet.",
+          "source": "S4"
+        }
+      ]
+    },
+    {
+      "id": "P4",
+      "name": "Nell Vale",
+      "years": "1903–1983",
+      "deceased": true,
+      "approved": true,
+      "summary": "Born on River Street, a short walk from the mill.",
+      "story": "Nell’s birth entry is the first dated document in this collection to place Elin on River Street.",
+      "question": "When did the household leave Mill Lane?",
+      "events": [
+        {
+          "date": "1903",
+          "place": "River Street",
+          "text": "Her birth entry names Elin as mother.",
+          "source": "S3"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "parent": "P2",
+      "child": "P1",
+      "source": "S1",
+      "status": "supported",
+      "approved": true
+    },
+    {
+      "parent": "P3",
+      "child": "P2",
+      "source": "S4",
+      "status": "possible",
+      "approved": true
+    },
+    {
+      "parent": "P1",
+      "child": "P4",
+      "source": "S3",
+      "status": "supported",
+      "approved": true
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Household book, 1880",
+      "locator": "Milltown · Book 6, house 12, lines 8–9",
+      "reading": "Ada Vale, miller. Elin, daughter, eight. The address continues from the preceding page.",
+      "approved": true
+    },
+    {
+      "id": "S2",
+      "title": "The mill ledger",
+      "locator": "North Mill · Receipts, pp. 14 and 38",
+      "reading": "The first entry records rye delivered in 1898. The second records two stones in 1899. Both bear Elin’s signature. Neither states her job.",
+      "approved": true
+    },
+    {
+      "id": "S3",
+      "title": "Birth register, 1903",
+      "locator": "River Street district · Entry 27",
+      "reading": "The child is Nell. The column for the mother reads Elin Vale.",
+      "approved": true
+    },
+    {
+      "id": "S4",
+      "title": "The anniversary booklet",
+      "locator": "Milltown Mill Jubilee · 1909, p. 4",
+      "reading": "Mira is described as Ada’s mother. Written years after Mira’s death, this account offers a lead we still need to check.",
+      "approved": true
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Trace a service or pension file"
+  short_description: "Family history · Trace a service or pension file"
+  default_prompt: "Use $genealogy-service to look for a parent, spouse or sibling in conscription records, service papers and dependent claims."
