@@ -26,6 +26,10 @@ After confirmation, pick one lookup that could sharply change the answer. Use th
 
 Use the [coordinator guide](GUIDE.md) and [research library](fieldkit/README.md#strategies) when available. Have the user recognize or rule out a candidate early if it could prevent wasted work. Record family confirmation separately from documentary evidence. At the close of a person, branch or question, offer one timely next step or simply stop. If there is enough reviewed material, offer to preview a first private website or summarize meaningful changes since the last edition. Let the family keep researching instead. Never publish automatically.
 
+## Interview a relative
+
+Ask your assistant to prepare questions for someone who remembers the family. With everyone’s permission, make one recording and enjoy the conversation. Keep the original private. An assistant with audio access can [separate the stories](ORAL-HISTORY.md) afterward. Who was whose cousin goes into your research notes. The afternoon they got stranded on the ferry becomes a short clip in your relative’s own voice. You choose what anyone else hears.
+
 ## If your assistant cannot open the link
 
 1. Open [INTERVIEW.md](INTERVIEW.md). Copy its text into your conversation or download and attach the file. It contains the full interview and research workflow by itself.

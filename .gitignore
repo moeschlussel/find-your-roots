@@ -32,3 +32,17 @@ node_modules/
 **/private/
 **/exports/
 *.short.json
+**/interviews/
+**/clips.json
+*.wav
+*.m4a
+*.aac
+*.mp3
+*.flac
+*.ogg
+*.opus
+*.webm
+*.mov
+*.mp4
+*.vtt
+*.srt

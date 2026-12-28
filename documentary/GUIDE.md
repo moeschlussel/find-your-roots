@@ -42,6 +42,7 @@ Show the person the script and the fact list. **Wait for a yes.**
 
 ## 4. Settle the voice
 
+- For [a recorded family story](../ORAL-HISTORY.md), keep the actual approved excerpt. Transcribe it for captions and reserve generated speech for separately approved narration. The voice generator reads a script, so keep the original clip separate and use an editor that accepts recorded audio for that passage. Never substitute an imitation of the speaker.
 - List every name, town, ship and foreign word. Ask the family about family names. Look up towns in a dictionary or a recording by a native speaker.
 - Make short samples with two or three choices for each doubtful name, and let the person pick by ear.
 - Put the answers in `names.json`. Numbers are handled for you: 1923 becomes “nineteen twenty-three”. Write out large amounts in words.

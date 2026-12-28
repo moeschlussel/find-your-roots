@@ -35,6 +35,7 @@ For the assistant, start from a copy of the closest example outside this reposit
 
 - **Write to the evidence.** Use “The register lists…” for a document, “She remembered…” for testimony and “We still need…” for a missing link. A shared surname alone cannot establish a relationship. Label an illustrated journey, reconstruction or symbolic tree where a viewer could mistake it for a source.
 - **Plan the motion.** For a 30-second paper trail, allow 5 seconds for the question, 5 for the search, 7 for the page, 7 for the relationship word and 6 for the conclusion. Use a diagram or a transcription when you lack a usable scan. Never invent a document or a likeness.
+- **Use a relative’s original voice.** Follow [the interview guide](../ORAL-HISTORY.md). Import only the approved excerpt under Voiceover. Fit the scenes to the speaker’s pace and review the final captions and credits. Keep the master out of the project.
 - **Match each cut to a sentence.** The caption is also the recording script. Listen for pronunciation, especially surnames, and check the caption with the sound off. The editor accepts a recording you supply. It does not synthesize a voice or contact a speech service.
 
 ## Exact MP4 export

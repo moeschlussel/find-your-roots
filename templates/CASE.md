@@ -33,3 +33,15 @@ Record unknown places explicitly. Keep competing readings. Leave excluded branch
 - Story ideas tied to source IDs, gaps, proposed audience and permission for media
 - Last approved site edition, proposed changes, corrections affecting earlier stories or films
 - Finished milestone, one offer made, response and ideas to skip, optional star invitation already made
+
+## Recorded interviews and story excerpts
+
+Keep this register private. Record speaker aliases, interviewer, interview ID, date, language, storage location, recording and transcription permissions, excluded topics, retention limits and credit preference.
+
+| Time range | Speaker | People discussed | Exact words or uncertainty | Family clue / story / hold | Next check or correction |
+| --- | --- | --- | --- | --- | --- |
+
+| Story ID and title | Source interview and times | Subject IDs | Verified by listening | Speaker credit | Approved audience and use | Version and decision date |
+| --- | --- | --- | --- | --- | --- | --- |
+
+Default to private. Review each version separately. Keep the full recording and all unselected intervals outside the family edition.

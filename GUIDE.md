@@ -18,6 +18,7 @@ Use [the local routes](ROUTES.md) first, then match the question to [the method 
 | Only a country | Seek a town in a destination marriage, passenger record, obituary or family paper before running broad surname searches. |
 | A cemetery or date of death | Try the [burial route](ROUTES.md#from-a-death-notice-to-a-gravestone). Use a plot or register to check what the stone says. |
 | A photo with writing | Preserve the inscription and uncertainty. Check dates, studio address and likely location using [photo dating](fieldkit/skills/genealogy-photo-dating/SKILL.md). |
+| Someone available for an interview, or a long voice note | Use [the oral history guide](ORAL-HISTORY.md). Offer a tailored list, preserve the original privately and extract story clips separately from family-tree evidence. |
 | Two relatives who remember different versions | Ask them separately, with permission. Compare [how each learned it](fieldkit/skills/genealogy-branch-interviews/SKILL.md). |
 | A person and a street or occupation | Try [address history](fieldkit/skills/genealogy-address-history/SKILL.md) and [local papers](fieldkit/skills/genealogy-press-history/SKILL.md) for a dated event. |
 | A page that needs sign-in | Give the official page and the smallest next step in the user’s own browser. See [account and viewer guidance](fieldkit/skills/genealogy-access/SKILL.md). Ask them to sign in themselves. Check whether the approved session can actually see the record. Never copy credentials or sessions. Try another source while waiting. |
@@ -49,6 +50,8 @@ A decline means move on. “Later” waits for another completed milestone with 
 Use [the full archive guide](website/README.md) and [data model](website/DATA.md). Maintain a reviewed private case separately from raw research. Include only approved, deceased profiles and permitted items. Link sources to people, relationships, events and stories. Preserve uncertainty in the same place as the claim. Credit every site and known contributor, photographer or transcriber in the record and image caption. Review thumbnails and metadata for living names or private details.
 
 For a correction, find all affected relationships, text, maps, stories, scripts and prior exports. Mark stale drafts for review. Preview the revised edition alongside the previous edition. Keep the previous version usable. Test navigation and citations on phone and desktop. Sharing an offline file exposes everything inside it. Hosting, inviting relatives and replacing a live site each require explicit permission. Never count a preview as published.
+
+When a relative tells the story, preserve their approved original excerpt as the primary audio. Keep the full interview separate. Use the existing archive starter and [feature checklist](website/FEATURES.md) by default. Populate the existing layouts from reviewed data, then compare the preview with the gallery. Do not rebuild the screens or require the family to choose a technology.
 
 For a [short film](shorts/README.md), propose one scene per supported moment with an image, narration, uncertainty and credit. For a [documentary](documentary/GUIDE.md), prepare the script and claim list, get approval, then get approval of a pronunciation and voice sample. If rendering is unavailable give a storyboard. No real family files in sample folders.
 
