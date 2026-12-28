@@ -46,3 +46,7 @@ node_modules/
 *.mp4
 *.vtt
 *.srt
+**/research.sqlite3*
+**/private-research/
+*.eml
+*.mbox

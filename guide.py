@@ -5,8 +5,11 @@ import hashlib
 import json
 from pathlib import Path
 import re
+import sqlite3
 import sys
 
+import research
+import research_flow as flow
 from website import build
 ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT / "fieldkit"))
@@ -22,18 +25,15 @@ PLACES = {
 }
 TOPICS = {"grave": "cuth-burials", "photo": "photo-dating", "migration": "migration",
           "notice": "notices", "story": "press-history", "identity": "identities",
-          "witness": "witness-chain", "place": "locality", "household": "households"}
+          "witness": "witness-chain", "place": "locality", "household": "households",
+          "history": "press-history", "collateral": "siblings", "independent": "tracery-review"}
 
 
 def digest(value):
     return hashlib.sha256(json.dumps(value, sort_keys=True).encode()).hexdigest()
 
 
-def region(name):
-    country = kit.key(name)
-    if country in ("us", "u.s.", "usa", "united states of america"):
-        country = "united states"
-    return country
+region = research.region
 
 
 def route(job):
@@ -50,6 +50,9 @@ def route(job):
     skills = ["genealogy-" + TOPICS[job["topic"]], "genealogy-" + regional]
     if job.get("method"):
         skills.append(job["method"])
+    extra, instructions = flow.instructions(job)
+    skills.extend(extra)
+    lines.append(instructions)
     return list(dict.fromkeys(skills)), "\n".join(lines)
 
 
@@ -67,7 +70,7 @@ def reserve(plan, state):
     need(0 < len(plan["jobs"]) <= min(plan["workers"], plan["max_calls"]-len(history)),
          "Batch exceeds concurrency or remaining call budget")
     known = strategy.library()["skills"]
-    covered = {r["key"]: r for r in history}
+    covered = {flow.job_key(r["job"]): r for r in history}
     need(not any(r["status"] == "reserved" for r in history), "Resolve interrupted reservations first")
     need(not any(r["status"] == "review" for r in history), "Lead must review the last batch first")
     batch = set()
@@ -77,16 +80,23 @@ def reserve(plan, state):
         need(job["topic"] in TOPICS, "Unknown topic")
         need(all(isinstance(job[k], str) and 0 < len(job[k].strip()) <= 1600
                  for k in ("country", "place", "years", "collection", "field", "brief")), "Incomplete lookup")
+        flow.blind_target(job, history)
         skills, location = route(job)
         need(all(x in known and x != "genealogy-dna-projects" for x in skills), "Use a permitted paper-record method")
-        key = digest([region(job["country"])] + [kit.key(job[k]) for k in ("place", "years", "collection", "field")])
+        key = flow.job_key(job)
+        if job.get("route"):
+            research.alias(job["route"])
+        if job.get("provider"):
+            provider = research.alias(job["provider"])
+            need("provider:"+provider not in batch, "Run checks at the same provider in sequence")
+            batch.add("provider:"+provider)
         need(key not in batch, "Overlapping assignments in this batch")
         batch.add(key)
         previous = covered.get(key)
         if previous:
             need(previous["status"] != "reserved" and job.get("changed", "").strip(),
                  "Already reserved or checked. Resolve the prior attempt or document a material change.")
-        record = dict(id=len(history)+len(reservations)+1, key=key, branch=job["branch"],
+        record = dict(id=len(history)+len(reservations)+1, key=digest(key), branch=job["branch"],
                       job=job, methods=skills, status="reserved", time=kit.iso(kit.now()))
         if previous:
             record["follows"] = previous["id"]
@@ -94,35 +104,50 @@ def reserve(plan, state):
     return reservations
 
 
-def run_batch(case, state, plan, command):
+def run_batch(case, state, plan, command, review_command=None):
     tasks = reserve(plan, state)
     need(not (case / "STOP").exists(), "Research paused")
     until = kit.now() + plan["minutes"] * 60
     packets = []
-    for record, location in tasks:
-        job = record["job"]
-        # Do not pass the full case, branch map, other jobs or previous rounds to a collector.
-        scope = {k: job[k] for k in ("brief", "country", "place", "years", "collection", "field")}
-        prompt = kit.packet(case, [], json.dumps(scope, ensure_ascii=False),
-                            " ".join(record["methods"]), {"until": until})
-        packets.append((record, "Only the assigned collection and field are in scope. Return leads for the coordinator.\n"
-                        + location + "\n" + prompt))
-        state["attempts"].append(record)
-    save_state(case, state)
+    schema = flow.schema()
+    with research.notebook(case) as conn:
+        for record, location in tasks:
+            job = record["job"]
+            scope = flow.check_job(conn, job)
+            prompt = kit.packet(case, [], json.dumps(scope, ensure_ascii=False),
+                                " ".join(record["methods"]), {"until": until}, schema=schema)
+            worker = (review_command or command) if job["topic"]=="independent" else command
+            prompt = "Only the assigned collection and field are in scope. Return leads for the coordinator.\n" + location + "\n" + prompt
+            flow.track(conn, record, plan["minutes"])
+            packets.append((record, prompt, worker))
+        state["attempts"].extend(record for record, _ in tasks)
+        save_state(case, state)
+
+    def collect(prompt, worker):
+        if worker[0] == "codex":
+            result = kit.invoke(case, prompt, worker, until, schema=schema)
+            kit.validate(result, schema)
+        else:
+            result = kit.invoke(case, prompt, worker, until)
+            kit.validate(result, schema if "leads" in result or "households" in result else None)
+        flow.verify_output(result)
+        return result
+
     with concurrent.futures.ThreadPoolExecutor(max_workers=plan["workers"]) as pool:
-        futures = {pool.submit(kit.invoke, case, prompt, command, until): rec for rec, prompt in packets}
+        futures = {pool.submit(collect, prompt, worker): rec for rec, prompt, worker in packets}
         for f in concurrent.futures.as_completed(futures):
             rec = futures[f]
             try:
                 result = f.result()
-                kit.validate(result)
                 rec["result"] = result
                 rec["status"] = "review" if result["searches"] else "no coverage"
             except (OSError, ValueError, TypeError, KeyError, TimeoutError) as exc:
                 rec.update(status="failed", error=type(exc).__name__)
+            with research.notebook(case) as conn:
+                rec["entries"] = flow.record(conn, rec)
             save_state(case, state)
     return [dict(id=r["id"], branch=r["branch"], status=r["status"],
-                 findings=r.get("result")) for r, _ in tasks]
+                 entries=r["entries"], findings=r.get("result")) for r, _ in tasks]
 
 
 def load_state(case):
@@ -228,17 +253,52 @@ def act(case, state, action, item):
         if item["response"] == "skip":
             state["skipped"].append(offer["idea"])
         return offer
+    if action == "compare":
+        first = next((r for r in state["attempts"] if r["id"] == item["id"]), None)
+        second = next((r for r in state["attempts"] if r["id"] == item["reader"]), None)
+        need(first and second and first["status"] == second["status"] == "reviewed"
+             and second["job"].get("check_of") == first["id"], "Review both independent readings first.")
+        need(item["decision"] in ("open","disputed","propose"), "Keep findings provisional.")
+        comparison = {k:research.text(item[k]) for k in ("support","conflict","alternative","next","decision")}
+        if item["decision"] == "propose":
+            need(first["job"]["topic"] != "independent" and second["job"]["topic"]=="independent",
+                 "Independent checks require a fresh reading.")
+            comparison["link"] = research.text(item["link"])
+            origins = set()
+            for field, record in (("original_source", first), ("reader_source", second)):
+                source = next((s for s in record["result"]["searches"] if s["id"] == item[field]), None)
+                need(source and source["result"]=="hit" and source["kind"]=="image",
+                     "Cite an inspected original from each reading or keep the question open.")
+                comparison[field] = source["id"]
+                origins.add(kit.key(source["origin"]))
+            comparison["same_origin"] = len(origins) == 1
+        comparison["reader"] = second["id"]
+        first.setdefault("comparisons",[]).append(comparison)
+        with research.notebook(case) as conn:
+            research.add(conn,dict(agent="lead",branch=first["branch"],kind="assessment",
+                         origin="Independent comparison",locator=f'Attempts {first["id"]} and {second["id"]}',
+                         note=comparison["decision"],next=comparison["next"]), details=comparison)
+        return comparison
     if action == "review":
         rec = next((r for r in state["attempts"] if r["id"] == item["id"]), None)
         need(rec and rec["status"] == "review", "No pending result for this ID")
         need(item["assessment"].strip() and item["next"].strip(), "Record an assessment and a next step")
-        rec.update(status="reviewed", assessment=item["assessment"], next_step=item["next"])
+        assessment = research.text(item["assessment"])
+        next_step = research.text(item["next"])
+        with research.notebook(case) as conn:
+            research.add(conn, dict(agent="lead",branch=rec["branch"],kind="assessment",
+                         origin=rec["job"]["collection"],locator=f'Attempt {rec["id"]}',
+                         note=assessment,next=next_step if next_step.casefold() not in ("stop", "none", "done") else ""),ref=f'review:{rec["id"]}')
+        rec.update(status="reviewed", assessment=assessment, next_step=next_step)
         return {"reviewed": rec["id"]}
     if action == "recover":
         rec = next((r for r in state["attempts"] if r["id"] == item["id"]), None)
         need(rec and rec["status"] == "reserved" and item.get("stopped") is True,
              "First confirm the interrupted worker has stopped")
         rec["status"] = "interrupted"
+        if rec.get("notebook_id"):
+            with research.notebook(case) as conn:
+                flow.record(conn,rec)
         return dict(id=rec["id"], status=rec["status"])
     data = reviewed(case)
     version = digest(data)
@@ -261,10 +321,11 @@ def act(case, state, action, item):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("action", choices=["init","plan","run","recognize","review","recover","finish","respond","preview","baseline"])
+    parser.add_argument("action", choices=["init","plan","run","recognize","review","compare","recover","finish","respond","preview","baseline"])
     parser.add_argument("case", type=Path)
     parser.add_argument("--approved-run", action="store_true")
     parser.add_argument("--model", help="Available collection model approved by the owner")
+    parser.add_argument("--review-model", help="Optional approved model for independent checks")
     args = parser.parse_args()
     case = args.case.resolve()
     need(not case.is_relative_to(ROOT) and not any((p/".git").exists() for p in (case, *case.parents)),
@@ -280,10 +341,18 @@ def main():
         if args.action in ("plan", "run"):
             plan = kit.read(case/"session-plan.json")
             if args.action == "plan":
-                result = [dict(branch=r["branch"], methods=r["methods"], guidance=g) for r,g in reserve(plan,state)]
+                tasks = reserve(plan,state)
+                with research.notebook(case) as conn:
+                    for r,_ in tasks:
+                        flow.check_job(conn,r["job"])
+                    result = [dict(branch=r["branch"], methods=r["methods"], guidance=g,
+                              nearby=[] if r["job"]["topic"]=="independent" else
+                              [e["id"] for e in research.find(conn,{"branch":r["branch"],"query":r["job"]["collection"]})])
+                              for r,g in tasks]
             else:
                 need(args.approved_run and args.model, "Confirm worker use and choose a supported model")
-                result = run_batch(case, state, plan, ["codex","--model",args.model])
+                review = ["codex","--model",args.review_model] if args.review_model else None
+                result = run_batch(case, state, plan, ["codex","--model",args.model], review)
         else:
             result = act(case, state, args.action, json.load(sys.stdin))
         save_state(case, state)
@@ -293,5 +362,5 @@ def main():
 if __name__ == "__main__":
     try:
         main()
-    except (OSError, ValueError, TypeError, KeyError) as exc:
+    except (OSError, ValueError, TypeError, KeyError, sqlite3.Error) as exc:
         raise SystemExit(f"Paused: {exc}")

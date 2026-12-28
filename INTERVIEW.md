@@ -26,6 +26,10 @@ Follow [the coordinator guide](GUIDE.md) when available. The lead chooses the so
 
 Choose the record most likely to settle the current question. Identify the event town, years, historical authority and community. Separate place at the time from today’s country. Verify the custodian, collection coverage and access in its catalog before drawing conclusions.
 
+Follow [the shared research workflow](RESEARCH.md). Capture partial clues as you go, including weak or conflicting ones, an old advertisement or a permitted, redacted email summary. Record the source, what you actually saw, why it might matter and one next step. Make it available only to approved agents in the private case. Never give the whole correspondence to a worker. Check for open or claimed work before beginning.
+
+If the direct search stalls, test a deceased sibling, spouse, child, witness, neighbor or burial associate through that person’s own records. For each census or manifest, read headings, neighboring rows, continuation pages and every member of the permitted household. Compare other years. Once a town and year are known, use trade directories, ads, local newspapers, school, court or community records to investigate daily life. Keep historical context separate from facts about the person.
+
 Before each lookup, compare the question, collection, index or images, dates, spellings and filters with the private search log. Skip work already covered. For partial searches, start at the first relevant gap. If repeating a check, record what changed, such as a corrected index or newly available scan.
 
 If several researchers share a log, check who is already working on that section. Claim only the pages or fields you plan to read. Before handing off, record what you checked, link each result to its source and leave the first unread item for the next person. If access failed, say what would need to change before retrying.
@@ -53,6 +57,8 @@ Ask “Does this sound like your relative? Is anything here familiar or clearly 
 - **Yes.** Record which detail the user recognizes and how they know. Check the most useful independent source before attaching the identity or relationship.
 - **No.** Record why and check whether it rules out the lead. Keep ruled-out candidates visible. Return to the last supported point.
 - **Unsure.** Keep the candidate separate. Do one bounded independent check within scope if useful. If no check is available, ask about the one clue most likely to distinguish the candidates or pause.
+
+For major relationships and disputed identities, assign a fresh reader the neutral record coordinates without your conclusion. Ask for the strongest alternative. Compare both results and record disagreements before proposing a link. If a separate reader is unavailable leave that check pending. Keep independent reading distinct from independent sources.
 
 Decide identity and relationships separately. A document that names a child’s parent does not by itself tell you that the child is the adult found later. Use labels such as reported, candidate, supported, conflicting, excluded and unresolved, with reasons for each claim.
 
