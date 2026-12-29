@@ -81,6 +81,8 @@ The [visual gallery](website/GALLERY.md) shows desktop and phone layouts. Downlo
 
 ## Make a family documentary
 
+Want a 20-second, evidence-led film? Try the [One Branch preset](documentary/branch-film/README.md).
+
 Turn the same checked evidence into a narrated film that shows the real records and highlights the line being read. The voice, music, maps and tools are free and run on your computer. [Watch the fictional sample](documentary/gallery/sample-film.mp4), then follow the [documentary guide](documentary/README.md).
 
 After the interview, try **“Make a documentary about my family using Find Your Roots. Use only what the records say, and show me the script and a voice sample first.”**

@@ -1,0 +1,13 @@
+{
+  "title": "One Branch of the Vale Family",
+  "root": "Alex Vale",
+  "fictional": true,
+  "duration": 20,
+  "opening": "I followed one branch of my family tree.",
+  "closing": "Three stops. One branch.",
+  "beats": [
+    {"at":3,"highlightAt":5.6,"year":"1968","name":"Mara Vale","detail":"Mara opened a small repair shop.","voice":"In 1968, Mara opened a repair shop.","credit":"Fictional example · no archival record"},
+    {"at":7.3,"highlightAt":10.1,"year":"1932","name":"Eli Vale","detail":"Eli moved to a new town for work.","voice":"In 1932, Eli moved for work.","credit":"Fictional example · no archival record"},
+    {"at":11.6,"highlightAt":14.3,"year":"1904","name":"June Vale","detail":"June appears in a town directory.","voice":"In 1904, June appears in a town directory.","credit":"Fictional example · no archival record"}
+  ]
+}

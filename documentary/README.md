@@ -8,6 +8,8 @@ Turn checked family research into a narrated film. It shows the real records, hi
 
 Everything runs on your own computer. The voice, music, maps and drawing tools are free. The sample family, places and records are invented.
 
+For a 20-second square film that follows one branch and reveals three records, use the [One Branch preset](branch-film/README.md).
+
 ## Ask your assistant to make one
 
 You need an assistant that can read files and run commands on your computer. Give it this repository and say:
