@@ -26,6 +26,8 @@ Start with the best-supported deceased relative or associate who left a differen
 
 Choose the strongest one or two tests within scope. Establish the association independently before borrowing information from another household. Keep possible half-siblings, unrelated boarders and family friends separate. Never copy both parents across a proposed sibling link. See [siblings](fieldkit/skills/genealogy-siblings/SKILL.md) and [witnesses](fieldkit/skills/genealogy-witness-chain/SKILL.md).
 
+For a question that keeps returning the same clues, use the [stalled-search skill](fieldkit/skills/genealogy-breakthroughs/SKILL.md) to compare possible pivots before choosing a test. Save the old dead end, the locator or clue that opened a new route, and exactly what the new record adds.
+
 ### 3. Reconstruct the group behind every census or passenger entry
 
 Read the column headings and the original before relying on an index. Check both halves of a manifest, reverse pages, repeated marks and continuation rows. Match the last three rows to the first three on the next page using page numbers, dwelling, family or ticket numbers. If out of scope or inaccessible, record exactly which part remains unread.

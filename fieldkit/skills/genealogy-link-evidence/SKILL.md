@@ -13,4 +13,6 @@ Write a separate line for each connection. Include both person IDs, the role as 
 
 **Date each change.** Co-parenthood alone gives no wedding date. Separate a partnership, marriage, separation, divorce and later marriage into events with their own evidence. Report “widowed” as of the source date until the death is located. Preserve conflicting accounts side by side.
 
+**Locate the disagreement.** Compare the same row or column across both halves of a spread. A line break can split a double given name or carry a surname down to the wrong person. Trace a birth or death annotation to its referenced act, and verify who supplied each claim when possible. A fresh reading can resolve a transcription conflict. If two acts still name different parents, retain both readings and look for the person's own birth or another independent record. Exclude only the candidate or inference the conflict actually defeats.
+
 Return the supported wording, the tempting inference you withheld and the next record that would settle it. Identify which distant branches depend on each disputed connection.

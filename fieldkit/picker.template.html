@@ -30,7 +30,7 @@ nav{padding:12px 10px 10px 0;min-width:0}nav button{display:block;width:100%;pad
 const data=/*CATALOG*/null;
 const {skills,routes,projects}=data, $=id=>document.getElementById(id);
 let route='parents',selected=routes.parents.steps[0],tried=new Set();
-const groups=[['People & relationships','parents','namesakes','household','disputed','dna'],['Records & places','missing','documents','archive','origin','overseas','jewish','poland','france'],['Your project','new','team','review','story','share']];
+const groups=[['People & relationships','parents','namesakes','household','disputed','dna'],['Records & places','stalled','missing','documents','archive','origin','overseas','jewish','poland','france'],['Your project','new','team','review','story','share']];
 const el=(tag,text='',cls='')=>{let a=document.createElement(tag);a.textContent=text;if(cls)a.className=cls;return a};
 const clean=s=>s.replace(/\[([^\]]+)\]\((https?:\/\/[^)]+|[^)]+)\)/g,'$1').replace(/\*\*|^#{1,4} /gm,'').replace(/\x60/g,'');
 const norm=s=>s.normalize('NFKD').toLowerCase().replace(/\p{M}/gu,'').replace(/[^\p{L}\p{N}]+/gu,' ').trim();

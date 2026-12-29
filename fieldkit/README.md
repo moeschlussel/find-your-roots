@@ -2,7 +2,7 @@
 
 **Give an agent one deceased relative, one place and one question. Get back a family story you can check, a record of where it looked and a clear account of what remains uncertain.**
 
-[Open the offline chooser](Start%20Here.html) · [Start with a question](#start) · [Choose a strategy](#strategies) · [Could DNA help?](#genealogy-dna-projects) · [Source map](SOURCES.md) · [Worked case](#case) · [Free accounts and blocked scans](#genealogy-access) · [Make the website](#genealogy-website) · [149 skills](#skills) · [Family film](#genealogy-story-film) · [Templates](#templates) · [24-hour runner](#runner) · [Brody’s guides](#brody) · [Project credits](#projects) · [62 specialist guides](#directory) · [Reading list](#reading)
+[Open the offline chooser](Start%20Here.html) · [Start with a question](#start) · [Choose a strategy](#strategies) · [Could DNA help?](#genealogy-dna-projects) · [Source map](SOURCES.md) · [Worked case](#case) · [Free accounts and blocked scans](#genealogy-access) · [Make the website](#genealogy-website) · [150 skills](#skills) · [Family film](#genealogy-story-film) · [Templates](#templates) · [24-hour runner](#runner) · [Brody’s guides](#brody) · [Project credits](#projects) · [62 specialist guides](#directory) · [Reading list](#reading)
 
 This file works on its own. Attach it to a research agent and use the prompt below. The optional Python tools in the full bundle can run repeated searches, build a private report and inspect a family-tree export. An agent without file access can return the same notes directly in chat.
 
@@ -80,7 +80,7 @@ produce the requested family summary, research notes and unfinished tasks.
 
 **Choose the question, then try one check.** If an index misses a parent, first check whether the right years survive. Try a sibling’s marriage for the parents’ names, a witness’s own records for the family’s town, or an estate for named heirs. A different website serving the same scan is still one source.
 
-The first 49 chapters cover the core kit. Chapters 50–111 cover Cuth’s specialists, 112–124 cover Tracery, 125–140 cover other projects and directories, and 141–144 cover four practical checks from field research. Chapters 145–148 cover GeneSearch and its companion guides. Chapter 149 checks whether an optional DNA comparison fits the family question. Each new chapter points to a different method. [Source map and redistribution notes](SOURCES.md) lists the exact editions and offline originals.
+The first 49 chapters cover the core kit. Chapters 50–111 cover Cuth’s specialists, 112–124 cover Tracery, 125–140 cover other projects and directories, and 141–144 cover four practical checks from field research. Chapters 145–148 cover GeneSearch and its companion guides. Chapter 149 checks whether an optional DNA comparison fits the family question. Chapter 150 helps choose a new test when a search stalls. [Source map and redistribution notes](SOURCES.md) lists the exact editions and offline originals.
 
 **Try the offline selector.** These commands read the kit only. No account, private case or agent is needed. Run them from the kit folder with Python 3.10 or newer.
 
@@ -88,6 +88,7 @@ The first 49 chapters cover the core kit. Chapters 50–111 cover Cuth’s speci
 python3 strategy.py routes
 python3 strategy.py suggest "Who were her parents in Galicia?"
 python3 strategy.py plan parents --more --tried genealogy-identities
+python3 strategy.py plan stalled
 python3 strategy.py plan dna
 python3 strategy.py plan disputed
 python3 strategy.py plan parents
@@ -119,6 +120,7 @@ For a text-only agent, choose a row below and read the matching chapters. Ask fo
 | `dna` | Could DNA help with a specific relationship? Optional planning only. | [Could a DNA project help this family?](#genealogy-dna-projects) → [Cite the exact relationship](#genealogy-link-evidence) → [Show how two people connect](#genealogy-kinship) → [Review genetic genealogy evidence privately](#genealogy-cuth-dna) → [Challenge a proposed connection](#genealogy-proof) |
 | `disputed` | Which parts of a disputed story can we verify? | [Check a story one claim at a time](#genealogy-genesearch) → [Read the whole document](#genealogy-read-record) → [Separate people with similar names](#genealogy-identities) → [Find a missing person through a host](#genealogy-host-household) → [Reconstruct branches at an estate date](#genealogy-estate-branches) → [Cite the exact relationship](#genealogy-link-evidence) → [Challenge a proposed connection](#genealogy-proof) |
 | `parents` | Who were the parents? | [Separate people with similar names](#genealogy-identities) → [Recover papers filed for a marriage](#genealogy-marriage-papers) → [Find parents through a sibling](#genealogy-siblings) → [Follow a witness into their own records](#genealogy-witness-chain) → [Trace an estate through court files](#genealogy-succession) → [Cite the exact relationship](#genealogy-link-evidence) → [Challenge a proposed connection](#genealogy-proof) |
+| `stalled` | The same searches keep returning the same clues | [Choose a breakthrough test](#genealogy-breakthroughs) and follow the best lead to its original record |
 | `missing` | A record or person is missing from an index | [Search and record coverage](#genealogy-search) → [Recover names missing from an index](#genealogy-index-recovery) → [Recover a household across a page break](#genealogy-page-joins) → [Search inside archive inventories](#genealogy-inventories) → [Reconstruct one small locality](#genealogy-one-place) → [Get past a blocked research step](#genealogy-access) → [Prepare a precise archive request](#genealogy-archive-request) |
 | `namesakes` | Two people fit one record | [Design a test between two namesakes](#genealogy-harness) → [Compare conflicting ages](#genealogy-age-windows) → [Match old house and parcel numbers](#genealogy-address-history) → [Rebuild a household](#genealogy-households) → [Show how two people connect](#genealogy-kinship) → [Challenge a proposed connection](#genealogy-proof) |
 | `overseas` | Which passenger became the later resident? | [Reconstruct a crossing](#genealogy-migration) → [Reconcile passenger lists and borders](#genealogy-cuth-manifests) → [Follow a witness into their own records](#genealogy-witness-chain) → [Locate a documented name change](#genealogy-name-orders) → [Follow a burial society](#genealogy-societies) → [Find parents through a sibling](#genealogy-siblings) |
@@ -213,7 +215,7 @@ This is a fictional exercise. We have descriptions of the items below. We have s
 
 <a id="skills"></a>
 
-## The 149 research skills
+## The 150 research skills
 
 A skill is a set of instructions for one part of the investigation. Each can be used separately. The same privacy and review boundaries in the opening prompt apply to every section. The folder names are also the exact names to include in an automated brief.
 
@@ -368,6 +370,7 @@ A skill is a set of instructions for one part of the investigation. Each can be 
 | 147 | [Reconstruct branches at an estate date](#genealogy-estate-branches) | `genealogy-estate-branches` |
 | 148 | [Storyboard a cut-paper family story](#genealogy-paper-film) | `genealogy-paper-film` |
 | 149 | [Could a DNA project help this family?](#genealogy-dna-projects) | `genealogy-dna-projects` |
+| 150 | [Break through a stalled genealogy search](#genealogy-breakthroughs) | `genealogy-breakthroughs` |
 
 <a id="genealogy-run"></a>
 
@@ -535,6 +538,10 @@ Make an itinerary for each candidate. Distinguish last home, embarkation, interm
 2. Check departure and arrival independently. Read headers, amendments, the next sheet, detention pages and crossed-out entries. A family may travel under a different surname. Follow neighboring ticket numbers and passengers. A whole group may fit while one child’s identity remains open.
 3. Test Canadian ports and inland border cards when the expected US port fails. Try [Library and Archives Canada](https://library-archives.canada.ca/eng/), [US National Archives](https://www.archives.gov/research/immigration), [Ellis Island](https://www.statueofliberty.org/discover/passenger-ship-search/) and the [Internet Archive](https://archive.org/). Compare shipping reports with the paperwork. Treat a sailing date recalled decades later as a clue.
 4. For two similar arrivals, keep both. Seek a ticket, named relative, signature, arrival certificate or an incompatible later household. Do not choose the closer date by default. Compare surname changes before and after migration using dated records. [NARA explains how lists were prepared](https://narations.blogs.archives.gov/2009/12/18/family-history-friday-the-real-scoop-about-name-changes-in-immigration-records/).
+
+**Follow the document numbers.** For lookalike naturalization entries, compare court, address, admission date and volume/page or petition number. Match the court book in the catalog itself. A similarly named collection for another county cannot establish a coverage gap. Check whether the declaration states a name used at arrival and whether the arrival certificate identifies a different port or date. Use those fields to recover the original voyage.
+
+On supplemental ship sheets, match manifest group, list and line (or ticket number) before comparing names. A destination contact and the person who claimed a detained passenger may be different. Compare both addresses with dated local records and preserve the relationship words from each sheet.
 
 Deliver a timeline and the missing link between passenger and resident. Leave legal status and eligibility questions to the responsible authority.
 
@@ -839,6 +846,8 @@ Return a timeline, exact wording and source for each proposed change, and the al
 2. For the US, check [NARA’s electronic records guide](https://www.archives.gov/research/genealogy/electronic-records) for the available NUMIDENT series. Distinguish application, claim and death entries. A database extract is different from the signed Social Security application (SS-5). Log missing fields and coverage. Never copy a Social Security number, order files or search living relatives.
 3. Take the best-supported date and place back to the local birth register or conscription book. Verify the candidate’s parents there. Independently test which parent, if either, the target shared.
 
+When the target's own birth gives one parent's given name only, look for a sibling's birth or a child's birth naming its grandparents. Search both parental surnames, including married names, and read the kinship words and any marginal cross-reference. A household surname can describe the head while a different surname appears in the individual entry. Test the parent pair as well as the address because unrelated families can share a building. Resolve the target's later identity separately from the child’s parentage.
+
 Return one row per sibling and source with name used, event, parent wording, birthplace, informant, citation and conflict. Do not transfer both parents from one child to another on a shared surname alone.
 
 <a id="genealogy-service"></a>
@@ -1052,6 +1061,8 @@ Write a separate line for each connection. Include both person IDs, the role as 
 **Keep the smallest supported link.** If a will calls P02 “my sister,” record the sibling statement between the testator and P02. Leave the parents unknown. One documented shared parent still leaves open whether the other was shared. Search for the siblings’ own marriages or estate distributions to test that question. Preserve the difference between a parent of unspecified type, a biological parent, an adoptive parent, a stepparent and a guardian.
 
 **Date each change.** Co-parenthood alone gives no wedding date. Separate a partnership, marriage, separation, divorce and later marriage into events with their own evidence. Report “widowed” as of the source date until the death is located. Preserve conflicting accounts side by side.
+
+**Locate the disagreement.** Compare the same row or column across both halves of a spread. A line break can split a double given name or carry a surname down to the wrong person. Trace a birth or death annotation to its referenced act, and verify who supplied each claim when possible. A fresh reading can resolve a transcription conflict. If two acts still name different parents, retain both readings and look for the person's own birth or another independent record. Exclude only the candidate or inference the conflict actually defeats.
 
 Return the supported wording, the tempting inference you withheld and the next record that would settle it. Identify which distant branches depend on each disputed connection.
 
@@ -2082,6 +2093,8 @@ Field Kit practice.
 
 Start with a known page or household. Compare its image with every indexed row, including blanks. Search a legible neighbor, house number or street fragment to reach the relevant page, then browse to the next building. Verify headings, short years and ditto marks. Record exactly what the index missed and how to reproduce the image lookup.
 
+When a hit points to the wrong viewer image, verify the book's town, event type and year range. Keep index scan number, printed or stamped folio, viewer image and act number in separate fields. Check dated blocks on both halves of a spread. A new year can begin partway down one page, and the viewer can reorder images or skip folios. Identify the target by the dated block and another field such as house and parents. Save a small locator crosswalk with any skipped or unread pages.
+
 **Report the test.** Give the exact locator or access limit, what you observed, what remains uncertain and a next check. If this route stalls, consider `genealogy-address-history`. Stop if it would repeat earlier coverage or exceed the authorized scope.
 
 Field Kit practice.
@@ -2174,6 +2187,28 @@ Check whether the right **kind** of test already exists privately and whether th
 **Before any decision**, have each participant independently check [FamilyTreeDNA Project Preferences](https://help.familytreedna.com/hc/en-us/articles/4401855065743-Setting-Project-Preferences), administrator access, public sharing, research use, secondary projects and how to leave each one. Avoid assuming that leaving reverses prior use. Do not request, enter, store or upload raw DNA, kit IDs, match lists, living names or account details. Never enroll anyone, alter settings, submit a form, buy a test or contact a match. Keep genetic material out of prompts, exports, shared case logs and websites.
 
 **Return** the relationship being tested, whether the paths fit, the first break or unknown, the strongest competing explanation, a relevant resource only when appropriate, and one record to seek next. If the path fails, switch to a sibling’s marriage, an estate naming heirs or another dated source. Use `genealogy-link-evidence` to review the missing link.
+
+<a id="genealogy-breakthroughs"></a>
+
+### 150. Break through a stalled genealogy search
+
+**Define the gap.** State one claim and its strongest alternative. Pull out the last verified record and the strongest anchors it provides, such as a parent pair, a dated address, an occupation, a ticket number or an act number. Check the log for the actual years, pages and fields inspected. Mark coverage gaps, blocked access and genuine misses separately.
+
+**Choose a route that can produce a new fact.**
+
+| Where the search stopped | Best next test |
+|---|---|
+| The index hit has no matching image | Resolve the original archive unit, volume and act. Map printed page numbers to viewer images with a known dated entry. Use `genealogy-index-recovery`. |
+| The target's records omit a parent or surname | Try a deceased sibling, married daughter or grandchild whose own record could name the missing person. Establish the association independently. Use `genealogy-siblings`. |
+| The arrival name or date shifts between records | Start from a known residence. Follow a court locator to the signed papers and a manifest reference to the corresponding detention or continuation sheet. Use `genealogy-migration`. |
+| Sources fit more than one family | Compare the same field and role across complete records. Name the strongest conflicting detail and seek a source that could distinguish the candidates. Use `genealogy-link-evidence`. |
+| The collection has a confirmed gap or the image is restricted | Try an independent record type, a different registrar or a documented duplicate. Record the limit and a precise request if no permitted route remains. Use `genealogy-access`. |
+
+**Practice on invented examples.** Two families share house 14. A second child's birth names the same parent pair and adds the mother's prior surname. The address narrows the search, the matching parents support the household, and the target's adult identity still needs a bridge. On a different case, a detention sheet names a spouse at 27 Mill Road. The same address in the spouse's court papers connects the traveling party to a local family. A manifest contact at a second address is a witness to check separately.
+
+**Save the turning point.** Record the prior dead end, what changed in the lookup, source credit, exact locator and field read, what it supports, the strongest conflict and one next test. Count alternate copies of an act once. Distinguish the identity of a person from any relationship asserted about that person. A documented exclusion is progress. Stop when the question is answered or no productive check remains within the approved scope.
+
+Use the [full skill](skills/genealogy-breakthroughs/SKILL.md) or run `python3 strategy.py plan stalled`.
 
 <a id="templates"></a>
 
@@ -2355,7 +2390,7 @@ Leave one precise next action and update the handoff before stopping.
 
 **If you have only this document**, the opening prompt and templates are enough to run a session. To use a repeatable loop, give the full kit to an agent with a terminal, or use the commands below. A chat window by itself cannot keep a job alive.
 
-The bundle includes 149 individual skill folders, seven blank templates, a runner, an offline GEDCOM viewer, a family website builder and fictional examples. No global installation is needed. An agent that understands SKILL.md can also read just the chosen folders. A simple text agent can read the corresponding chapters above.
+The bundle includes 150 individual skill folders, seven blank templates, a runner, an offline GEDCOM viewer, a family website builder and fictional examples. No global installation is needed. An agent that understands SKILL.md can also read just the chosen folders. A simple text agent can read the corresponding chapters above.
 
 ### 1. Check the setup without sending anything
 

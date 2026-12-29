@@ -1353,9 +1353,42 @@
       "project": "kit",
       "source": "README.md#genealogy-dna-projects",
       "alternate": "genealogy-link-evidence"
+    },
+    "genealogy-breakthroughs": {
+      "title": "Break through a stalled genealogy search",
+      "description": "Choose an independent test when a family search stalls. Use an original record locator, a relative's records, dated addresses or a contradiction to distinguish candidates.",
+      "project": "kit",
+      "source": "README.md#genealogy-breakthroughs",
+      "alternate": "genealogy-search"
     }
   },
   "routes": {
+    "stalled": {
+      "question": "Which new record can move this stalled search forward?",
+      "steps": [
+        "genealogy-breakthroughs",
+        "genealogy-index-recovery",
+        "genealogy-siblings",
+        "genealogy-migration",
+        "genealogy-link-evidence"
+      ],
+      "label": "Unstick a stalled search",
+      "signals": [
+        "stalled search",
+        "search stalled",
+        "research stalled",
+        "hit a wall",
+        "brick wall",
+        "research breakthrough",
+        "stuck on one ancestor",
+        "same clues"
+      ],
+      "specialists": [
+        "genealogy-access",
+        "genealogy-witness-chain",
+        "genealogy-succession"
+      ]
+    },
     "parents": {
       "question": "Who were the parents?",
       "steps": [

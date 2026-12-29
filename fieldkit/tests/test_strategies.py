@@ -25,7 +25,7 @@ class StrategyTests(unittest.TestCase):
         return p.stdout + p.stderr
 
     def test_inventory(self):
-        self.assertEqual(len(self.skills), 149)
+        self.assertEqual(len(self.skills), 150)
         self.assertEqual(set(self.skills), {p.parent.name for p in (ROOT/"skills").glob("*/SKILL.md")})
         guide = (ROOT/"README.md").read_text(encoding="utf-8")
         for name, s in self.skills.items():
@@ -57,7 +57,7 @@ class StrategyTests(unittest.TestCase):
             self.assertEqual(hashlib.sha256(p.read_bytes()).hexdigest(), digest, rel)
 
     def test_plans(self):
-        self.assertEqual(len(self.data["routes"]), 18)
+        self.assertEqual(len(self.data["routes"]), 19)
         for key, row in self.data["routes"].items():
             steps = row["steps"]
             self.assertGreater(len(steps), 1)
@@ -94,6 +94,8 @@ class StrategyTests(unittest.TestCase):
     def test_selection(self):
         select = lambda q: strategy.selection(self.data, q, q, set())[0]
         self.assertEqual(select("route=parents"), ["genealogy-identities"])
+        self.assertEqual(select("My family search stalled"), ["genealogy-breakthroughs"])
+        self.assertEqual(select("route=stalled"), ["genealogy-breakthroughs"])
         self.assertEqual(select("https://example.org/?route=example"), [])
         self.assertEqual(select("route=parents genealogy-siblings"), ["genealogy-siblings"])
         with self.assertRaises(ValueError):

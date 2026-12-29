@@ -30,6 +30,8 @@ Use the [coordinator guide](GUIDE.md) and [research library](fieldkit/README.md#
 
 The assistant can [follow a sibling or witness, reconstruct a household across pages, and check competing identities](RESEARCH.md). A shop address or an advertisement can lead to a story about a relative’s working life. With permission, assistants working in the same private case can share leads as they find them, including a short summary of a family email. Your original correspondence stays outside the project.
 
+If you keep getting the same results, try **“My family search has stalled. Review what I already checked and pick one new record that could confirm or rule out my best lead.”** The [stalled-search skill](fieldkit/skills/genealogy-breakthroughs/SKILL.md) helps your assistant choose that check and explain what it could prove.
+
 ## Interview a relative
 
 Ask your assistant to prepare questions for someone who remembers the family. With everyone’s permission, make one recording and enjoy the conversation. Keep the original private. An assistant with audio access can [separate the stories](ORAL-HISTORY.md) afterward. Who was whose cousin goes into your research notes. The afternoon they got stranded on the ferry becomes a short clip in your relative’s own voice. You choose what anyone else hears.

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Break through a stalled genealogy search"
+  short_description: "Find a new record test for a stalled family search"
+  default_prompt: "Use $genealogy-breakthroughs for this case. Review what I tried, identify the best new test and explain what result would distinguish the candidates."
