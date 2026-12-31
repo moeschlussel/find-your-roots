@@ -66,3 +66,5 @@ For a desk review of supplied descriptions, answer directly from those descripti
 **Before joining two records**, look for two details beyond the name that actually distinguish the candidates. Ask whether both came from the same source and which competing person also fits. Record a proposed match separately from a proposed relationship. A tally cannot settle a material conflict.
 
 **Handoff.** Give the strongest finding first, the nearest weak link, what would disprove it, the next record with its locator and any one question that only a relative can answer. Distinguish records viewed, index leads and blocked sources.
+
+When a parent search stalls, use genealogy-siblings across the whole eligible sibling group. Recheck each parent for each child and return to the original target. Record successes, misses, method surprises, guidance gaps, next test and reusable changes in the private handoff. See Branch review tools in the kit README.

@@ -850,6 +850,21 @@ When the target's own birth gives one parent's given name only, look for a sibli
 
 Return one row per sibling and source with name used, event, parent wording, birthplace, informant, citation and conflict. Do not transfer both parents from one child to another on a shared surname alone.
 
+## When the ancestor's own records run out
+
+1. List every plausible deceased sibling, including married names, aliases, children who died young and children of other marriages. Find candidates in nearby birth years, notices, probate, household pages, migration contacts and burial records. A shared address or a father's given name is a clue. Record competing households.
+2. Rank by independent surviving records that actually name parents. Check coverage first. Try the easiest sibling's birth, marriage application, signed registration, death record or child's record naming grandparents. Record the informant, exact words, image, creator, page, conflicting details and any cross-reference. If one sibling stalls, switch siblings or collections. Do not retry a mirror as independent evidence.
+3. Once a record names a parent, make its child the reference person. Compare every other child directly with that child. For proven full siblings propose both named parents. For maternal or paternal half-siblings propose only the shared parent. A step-link, adoption or uncertain sibling claim cannot establish biological parentage. Never chain a half-sibling inference through another sibling. Preserve conflicting names and missing maiden names.
+4. Return to the target's own record with the new spelling, place and parent pair. Test the child-to-adult identity separately. Search the next generation only within scope. Cite each proposed link separately and keep the original tree untouched pending review.
+
+Use `python3 branch_review.py siblings /absolute/private/case.json` from the kit for a parent-by-child review table. Use fictional IDs like this in examples.
+
+```json
+{"holder":"C","citation":"Register 2, page 14","parents":{"mother":"M","father":"F"},"siblings":[{"id":"A","shared":"both","basis":"Will 7 expressly identifies full siblings"},{"id":"B","shared":"mother","basis":"Application 8 names the same mother"},{"id":"D","shared":"unknown","next":"Check the second household in register 3"}]}
+```
+
+Use one of `both`, `mother`, `father`, `unknown`, `step` or `excluded`. Include each child's known parent IDs under `known` and any `conflict`. Use stable IDs across spelling variants. A proposal is a review item. No record is edited.
+
 <a id="genealogy-service"></a>
 
 ### 26. Trace a service or pension file
@@ -2740,3 +2755,17 @@ The original 25 bookmarks contained one duplicate. The articles and 24 distinct 
 ## Updating the offline chooser
 
 Edit the relevant local skill, its mirrored chapter and the catalog in `strategies.json`. Each path has ordered steps, optional specialists and topic words. Keep examples fictional. Run `python3 build_picker.py` in the kit directory, then `python3 -B -m unittest discover -s tests`. The standalone HTML embeds only the kit catalog and local instructions. Keep personal notes out of the kit.
+
+## Branch review tools
+
+When parent research stalls, work through the sibling group using [the sibling guide](skills/genealogy-siblings/SKILL.md). After each assignment record what worked, failures and coverage, unexpected methods, missing guidance, a precise next test and a reusable improvement. Keep those notes in the private case. Review lessons before repeating a search.
+
+From the kit directory run these read-only commands outside automated rounds. Store private inputs and results outside the kit.
+
+- `python3 branch_review.py variants "Müller"` suggests search spellings. Check original scripts and local language inflections separately. Never merge by spelling.
+- `python3 branch_review.py nyc marriage "Example" 1910` builds an index URL without sending the query. Use only for authorized historical research. Search both partners under the same certificate, county and year. Inspect the original. Credit NYC Municipal Archives and NYC Open Data [births](https://data.cityofnewyork.us/d/5gq7-rgmv), [deaths](https://data.cityofnewyork.us/d/797j-9xvg), [marriages](https://data.cityofnewyork.us/d/j62e-7maa). Research inspiration from [Stas Kulesh and Sliday contributors](https://github.com/sliday/genealogy-research).
+- `python3 branch_review.py audit /private/export.json` checks a people array in an object with a people key. Each person has id, name, optional also, parents, sure (confirmed IDs), recorded (parent ID to source IDs), b and d (year ranges), birth_iso (YYYY-MM-DD) and events (kind and integer year). Optional sources and origins maps support citation checks and grouping copies by original. Flags are questions for review.
+- At each method review or kit release run `python3 branch_review.py updates`. This contacts GitHub for public repository versions only. Read comparison links, identify new capabilities and gaps, test on fictional cases, and review license and attribution before changing pins. Never auto-install upstream code.
+
+- `python3 branch_review.py queue /private/export.json` ranks deceased siblings for unresolved parent questions. Only explicit living=false entries without an unsure flag are eligible. Use the same people format as audit, with optional maybe entries containing person and type such as "sister of". Exclude out-of-scope people from inputs. Verify original coverage before following any lead.
+- `python3 branch_review.py partner Bronx 1912 007` builds the second NYC marriage query. Copy the county and certificate number literally from the first row.

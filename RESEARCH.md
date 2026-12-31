@@ -100,3 +100,5 @@ After reviewing the two returns, use `python3 guide.py compare CASE` with the tw
 ```json
 {"id":1,"reader":2,"decision":"disputed","support":"Both readers found household 21.","conflict":"The relationship word is unclear.","alternative":"The second surname may belong to the next family.","next":"Read the next sheet and check the household number."}
 ```
+
+For an unresolved parent, follow [the sibling method](fieldkit/skills/genealogy-siblings/SKILL.md). Test each child and parent separately. Capture method feedback on every handoff. At kit review use [Branch review tools](fieldkit/README.md#branch-review-tools) to check upstream changes before adopting tested improvements.

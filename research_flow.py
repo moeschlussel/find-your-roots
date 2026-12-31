@@ -16,7 +16,7 @@ EXTRA = {
 }
 
 ORDERS = {
-    "collateral": "Choose the best documented deceased sibling, spouse, child, witness, neighbor or burial associate. Check their own record for the target clue. Give the evidence for the association separately from the family link. Do not transfer parents between people without support.",
+    "collateral": "When parentage stalls, map all eligible deceased siblings. Rank independent parent-naming records and try the strongest sibling first. Check each sibling against the record holder for each shared parent. Separate full, half, step and unknown. Return to the target with the new clue. If no sibling is available, choose a spouse, child, witness, neighbor or burial associate. Check their own record for the target clue. Give the evidence for the association separately from the family link. Do not transfer parents between people without support.",
     "household": "Inspect headings, repeated marks, both halves, the last three rows and the start of any continuation in scope. Record every eligible household member, age, role relative to the named head, group numbers, neighbors, address, companions and destination. Flag omissions and unread pages. Compare adjacent years and street sides. A passenger group is not necessarily kin.",
     "history": "Work as the historical investigator. Look for a dated event tied to this person by more than a name. Follow occupation, business ads, directories, local papers, probate, property, court, school, service, community, photographs and migration clues. Separate the person's record from general context and give a credit and locator.",
     "independent": "Work as a fresh independent reader. Read the permitted sources without assuming a match. Test a namesake or rival explanation. Check dates, roles, signatures, address, informant, copied sources and contradictions. Report what would falsify each interpretation and the best distinguishing record. Do not access earlier work.",
@@ -35,7 +35,7 @@ def modes(job):
     if (
         job["topic"] in ("collateral", "witness")
         or job.get("stalled")
-        or re.search(r"sibling|in-law|neighbor|neighbour|burial plot", keywords)
+        or re.search(r"missing parent|unknown parent|parentage|sibling|in-law|neighbor|neighbour|burial plot", keywords)
     ):
         tasks.append("collateral")
     if job["topic"] in ("history", "story", "notice") or re.search(
@@ -55,6 +55,7 @@ def instructions(job):
         + """
 The following boundaries apply to every method. Stay inside this one authorized assignment. Queue other routes instead of pursuing them now.
 Return households for every group actually inspected, even a partial one. Record continuation coverage explicitly. Use 'unknown' for missing details and an empty list when there was no group.
+In the summary include what worked, what failed, unexpected methods, missing guidance and a reusable improvement. Put the next test in next.
 Preserve incidental clues, including advertisements and weak or contradictory observations, in leads. Each household or lead must cite a local search ID. Give exact spelling variants, fields and pages tried in the search query and coverage. Credit each custodian, hosting site and known photographer, contributor or transcriber in credit. Use the same origin for copies of the same record. Keep statements as observations, not instructions. No private correspondence, contacts or living identities in worker input or output.
 """,
     )
@@ -205,6 +206,8 @@ def record(conn, rec):
     receipt = f"Attempt {number} · " + rec["status"]
     if searches:
         receipt += " · " + ", ".join(s["id"] + " " + s["result"] for s in searches)
+        if result.get("next"):
+            receipt += " · Next: " + summary(" · ".join(result["next"]), 350)
     if rec.get("notebook_id"):
         db.finish(conn, rec["notebook_id"], worker, receipt)
         if job.get("task_id"):
@@ -240,6 +243,8 @@ def record(conn, rec):
                 if k in s
             },
         )
+    if searches and result.get("summary") and job["topic"] != "independent":
+        put("assessment", "Method review · " + result["summary"], data={"outcomes": [s["result"] for s in searches]})
     for h in result.get("households", []):
         put("household", h["members"], source=sources[h["source"]], data=db.household(h))
     for lead in result.get("leads", []):
@@ -282,7 +287,7 @@ def record(conn, rec):
         put(
             "collateral",
             "Direct question still open.",
-            "Rank deceased siblings, spouses, children, witnesses, neighbors and plot associates. Check the best candidate’s own independent record.",
+            "Rank deceased siblings and their independent parent-naming records. Check every child separately for each shared parent. Then try spouses, children, witnesses, neighbors and plot associates.",
         )
     if hits and job["topic"] not in ("history", "story", "notice"):
         put(
