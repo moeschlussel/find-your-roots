@@ -1,4 +1,5 @@
 """Build a single offline HTML file from an approved archive JSON document."""
+from urllib.parse import urlsplit, parse_qsl
 import argparse
 import json
 from pathlib import Path
@@ -7,6 +8,16 @@ import re
 ROOT = Path(__file__).resolve().parent
 ID = re.compile(r"[a-z0-9][a-z0-9-]{0,63}\Z")
 IMAGE = re.compile(r"data:image/(?:jpeg|png|webp);base64,[A-Za-z0-9+/]+={0,2}\Z")
+
+
+def validate_link(value):
+    if not isinstance(value, str) or re.search(r"[\\\s\x00-\x1f]", value):
+        raise ValueError("Use a stable HTTP or HTTPS source link")
+    parts = urlsplit(value)
+    if (parts.scheme not in ("http", "https") or not parts.hostname or parts.username is not None
+            or any(re.search(r"token|signature|session|password|^sig$|^auth$|api[_-]?key", key, re.I)
+                   for key, _ in parse_qsl(parts.query, keep_blank_values=True))):
+        raise ValueError("Use a source link without credentials or temporary access parameters")
 
 
 def validate(case):
@@ -72,6 +83,9 @@ def validate(case):
         for source in stop.get("sources", []):
             reference("sources", source)
     for source in case["sources"]:
+        for field in ("url", "collectionUrl"):
+            if source.get(field) not in (None, ""):
+                validate_link(source[field])
         if source.get("asset") and (not ID.fullmatch(source["asset"])
                                     or source.get("assetType") not in ("image", "document")):
             raise ValueError("Protected media needs a valid ID and image or document asset type")

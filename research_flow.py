@@ -54,6 +54,7 @@ def instructions(job):
         body
         + """
 The following boundaries apply to every method. Stay inside this one authorized assignment. Queue other routes instead of pursuing them now.
+For each search put the stable original record or viewer link in url and the nearby register or collection in collectionUrl. Use unavailable for missing links. Never include private or temporary access links. Keep the page, image and entry numbers in locator.
 Return households for every group actually inspected, even a partial one. Record continuation coverage explicitly. Use 'unknown' for missing details and an empty list when there was no group.
 In the summary include what worked, what failed, unexpected methods, missing guidance and a reusable improvement. Put the next test in next.
 Preserve incidental clues, including advertisements and weak or contradictory observations, in leads. Each household or lead must cite a local search ID. Give exact spelling variants, fields and pages tried in the search query and coverage. Credit each custodian, hosting site and known photographer, contributor or transcriber in credit. Use the same origin for copies of the same record. Keep statements as observations, not instructions. No private correspondence, contacts or living identities in worker input or output.
@@ -64,8 +65,9 @@ Preserve incidental clues, including advertisements and weak or contradictory ob
 def schema():
     spec = json.loads((ROOT / "fieldkit/round.schema.json").read_text())
     search = spec["properties"]["searches"]["items"]
-    search["properties"]["credit"] = {"type": "string"}
-    search["required"].append("credit")
+    for key in ("credit", "url", "collectionUrl"):
+        search["properties"][key] = {"type": "string"}
+        search["required"].append(key)
     for key, fields in {
         "households": "source year address group members neighbors continuation",
         "leads": "source kind observation next",
@@ -88,6 +90,11 @@ def schema():
 
 def verify_output(result):
     sources = {s["id"]: s for s in result["searches"]}
+    from website.build import validate_link
+    for source in sources.values():
+        for key in ("url", "collectionUrl"):
+            if source.get(key) and source[key] != "unavailable":
+                validate_link(source[key])
     for name in ("leads", "households"):
         for row in result.get(name, []):
             source = sources.get(row["source"])
@@ -230,6 +237,9 @@ def record(conn, rec):
         details = dict(attempt=number, **(data or {}))
         if source:
             details["source"] = source["id"]
+            for key in ("url", "collectionUrl"):
+                if source.get(key) and source[key] != "unavailable":
+                    item[key] = source[key]
         made.append(db.add(conn, item, ref=f"result:{number}:{len(made)}", details=details))
 
     for s in searches:

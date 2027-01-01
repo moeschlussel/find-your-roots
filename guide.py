@@ -129,6 +129,11 @@ def run_batch(case, state, plan, command, review_command=None):
             kit.validate(result, schema)
         else:
             result = kit.invoke(case, prompt, worker, until)
+            # Older external collectors may lack the two link fields.
+            if "leads" in result or "households" in result:
+                for source in result.get("searches", []):
+                    source.setdefault("url", "unavailable")
+                    source.setdefault("collectionUrl", "unavailable")
             kit.validate(result, schema if "leads" in result or "households" in result else None)
         flow.verify_output(result)
         return result

@@ -82,6 +82,9 @@ function profile(p,rels,focus){
  if(ids.size)el(a,"h3","Records & photographs");
  let selected;
  for(const id of ids){const s=sources.get(id),t=el(a,"details"),sum=el(t,"summary",id+" · "+s.title);
+ for(const [key,label] of [["url","Open source"],["collectionUrl","Browse collection"]]){
+  if(s[key]){const a=el(t,"a",label+" ↗ ");a.href=s[key];a.target="_blank";a.rel="noopener noreferrer"}
+ }
  el(t,"p",s.locator,"tag");el(t,"p",s.reading);if(s.translation)el(t,"p",s.translation);
  if(s.image){const btn=el(t,"button",undefined,"photo"),im=el(btn,"img");im.src=s.image;im.alt=s.alt;el(btn,"span","Inspect full image");btn.onclick=()=>{const big=$("#zoom img");big.src=s.image;big.alt=s.alt;$("#zoom").showModal()}}
  const edit=el(t,"button","Suggest a correction");edit.onclick=()=>draft(id);

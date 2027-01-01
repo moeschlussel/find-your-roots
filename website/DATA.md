@@ -20,3 +20,7 @@ Start from a new JSON object. The fictional [Vale case](sample/vale.json) is the
 IDs use lowercase ASCII letters, digits and hyphens. Supply empty arrays for sections without content. The builder checks IDs, linked references, years, approved deceased-person flags, relationship cycles and the accepted embedded image formats. These checks do not establish that material is accurate, that a flag reflects real permission, or that a media file is safe to distribute. Review the sources and each exported item with the family owner.
 
 Save rendered artifacts to the private case folder. Include only the synthetic previews and samples if you are contributing to this public repository.
+
+### Source links
+
+For each source, include `url` for the stable original and `collectionUrl` for browsing nearby pages whenever available. Use reviewed HTTP or HTTPS links only. Keep the provider, contributor and exact page or image locator even with a link. Leave missing links blank or null. Check both the record card and the full item, and cite the source ID for every related claim. The website opens external archives only when the reader follows a link.

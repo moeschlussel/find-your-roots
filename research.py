@@ -146,6 +146,12 @@ def add(db, item, *, ref=None, details=None):
         if row:
             return row[0]
     status = "open" if item.get("next") or kind in TASKS else "logged"
+    details = dict(details or {})
+    for field in ("url", "collectionUrl"):
+        if item.get(field):
+            from website.build import validate_link
+            validate_link(item[field])
+            details[field] = item[field]
     args = (
         alias(item["branch"]),
         alias(item["agent"]),

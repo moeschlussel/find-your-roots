@@ -86,7 +86,12 @@ const personCards = (ids,detail='') => ids.map(id => {
   const p = people.get(id);
   return button(`${face(p)}<span><b>${esc(p.name)}</b><small>${dates(p)}${detail?` · ${esc(detail)}`:''}</small></span>`,'person',id,'class="personcard"');
 }).join('');
-const sourceButtons = ids => `<div class="row">${[...new Set(ids)].map(id=>button(esc(sources.get(id).title),'source',id)).join('')}</div>`;
+function originalLinks(source){
+  return [['url','Open source'],['collectionUrl','Browse collection']]
+    .filter(([key])=>/^https?:\/\//i.test(source[key]||''))
+    .map(([key,label])=>`<a class="jump" href="${esc(source[key])}" target="_blank" rel="noopener noreferrer" aria-label="${label} · ${esc(source.title)}">${label} ↗</a>`).join(' ');
+}
+const sourceButtons = ids => `<div class="row">${[...new Set(ids)].map(id=>button(esc(sources.get(id).title),'source',id)+originalLinks(sources.get(id))).join('')}</div>`;
 const bloodLink = link => !link.role||link.role==='parent'||link.role==='biological';
 const parentsOf = (id,allow=false) => data.relations.filter(r=>r.child===id&&(allow||r.certainty==='documented'));
 const childLinks = (id,allow=false) => data.relations.filter(r=>r.parent===id&&(allow||r.certainty==='documented'));
@@ -342,7 +347,7 @@ function artwork(source){
   return `<div class="artifact ${source.kind==='Gravestone'?'stone':''}"><small>FICTIONAL TRANSCRIPTION</small><b>${esc(source.title)}</b><span>${esc(source.date)}</span></div>`;
 }
 function recordCard(source){
-  return `<article class="paper">${artwork(source)}<p class="eyebrow">${esc(source.kind)} · ${esc(source.date)}</p><h3>${esc(source.title)}</h3><p>${esc(source.locator)}</p>${button('Open item →','source',source.id,'class="jump"')}</article>`;
+  return `<article class="paper">${artwork(source)}<p class="eyebrow">${esc(source.kind)} · ${esc(source.date)}</p><h3>${esc(source.title)}</h3><p>${esc(source.credit)} · ${esc(source.locator)}</p>${originalLinks(source)} ${button('Open item →','source',source.id,'class="jump"')}</article>`;
 }
 function storyCard(story){
   return `<article class="paper"><p class="eyebrow">${esc(story.year)}</p><h2>${esc(story.title)}</h2><p>${esc(story.text)}</p><div class="hint">${sourceButtons(story.sources)}</div>${saveItem('story',story.id)}<div class="cardlist">${personCards(story.people)}</div></article>`;
@@ -513,7 +518,7 @@ function sourceMarks(id){
 }
 function sourceView(id){
   const s=sources.get(id);
-  show(`${heading(s.title)}${artwork(s)}${sourceMarks(id)}<p><b>${esc(s.kind)} · ${esc(s.date)}</b></p><p>${esc(s.excerpt)}</p><p class="credits">${esc(s.credit)} · ${esc(s.locator)}</p>
+  show(`${heading(s.title)}${artwork(s)}${sourceMarks(id)}<p><b>${esc(s.kind)} · ${esc(s.date)}</b></p><p>${esc(s.excerpt)}</p><p class="credits">${esc(s.credit)} · ${esc(s.locator)}</p>${originalLinks(s)}
     <div class="cardlist">${personCards(s.people)}</div><div class="hint">${button('Draft a correction','note',`source:${id}`)}${saveItem('source',id)}${hosted&&s.asset?` <a href="/api/media/${esc(s.asset)}">Open private file</a>`:''}</div>`);
 }
 function questionCards(){

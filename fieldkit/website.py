@@ -37,7 +37,16 @@ def load_edition(file):
     data=json.loads(file.read_text(encoding="utf-8-sig"),object_pairs_hook=object_hook)
     fields(data,"title edition start people links sources")
     for s in data["sources"]:
-        fields(s,"id title locator reading approved","translation image alt")
+        fields(s,"id title locator reading approved","translation image alt url collectionUrl")
+        for key in ("url","collectionUrl"):
+            if key in s:
+                from urllib.parse import urlsplit, parse_qsl
+                parsed=urlsplit(s[key])
+                require(parsed.scheme in ("http","https") and parsed.hostname and parsed.username is None
+                        and not re.search(r"[\\\s\x00-\x1f]",s[key])
+                        and not any(re.search("token|signature|session|password|^sig$|^auth$|api[_-]?key",k,re.I)
+                                    for k,_ in parse_qsl(parsed.query,keep_blank_values=True)),
+                        "Use a stable source link without credentials")
         require(("image" in s)==("alt" in s),"Supply both image and alt or neither")
     ids=unique(data["sources"])
     used=set()

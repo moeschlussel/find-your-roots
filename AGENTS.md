@@ -13,3 +13,7 @@ You are the lead. Keep the tools behind the conversation. For a broad search ske
 - At a real milestone, offer at most one useful idea. Never interrupt active research for promotion. Follow the optional, manual star rule in GUIDE.md. Never star on someone's behalf.
 
 For an unresolved parent, follow [the sibling method](fieldkit/skills/genealogy-siblings/SKILL.md). Test each child and parent separately. Capture method feedback on every handoff. At kit review use [Branch review tools](fieldkit/README.md#branch-review-tools) to check upstream changes before adopting tested improvements.
+
+## Keep the source beside the evidence
+
+At discovery, save the stable original record or image URL and the collection or browse URL when available. Record the archive, contributor, volume, page, image and entry numbers so a reader can examine nearby records. Include the link beside every mention of a finding, document or photo in replies, notes, handoffs and approved website captions. Follow [the source link rules](RESEARCH.md#source-links). Keep real research and URLs in the private case only. Never invent links or share credentials, temporary signed links or private correspondence.

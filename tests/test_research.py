@@ -60,6 +60,8 @@ class PrivateResearch(unittest.TestCase):
         data["searches"][0].update(
             origin="Practice census",
             credit="Fictional archive",
+            url="https://example.org/book?volume=1#page21",
+            collectionUrl="https://example.org/books",
             locator="Family 21",
             query="Variant Vale and Vael",
             coverage="49–52",
@@ -193,6 +195,20 @@ class PrivateResearch(unittest.TestCase):
         self.assertFalse(self.op("check", **self.job)["blocked_by"])
         rows, _ = self.run_fake(self.example())
         self.assertEqual(rows[0]["status"], "review")
+
+    def test_source_links(self):
+        from website import build
+        sample = self.example()
+        self.run_fake(sample)
+        for kind in ("record", "ad", "household"):
+            details = self.op("find", kind=kind)[0]["details"]
+            for key in ("url", "collectionUrl"):
+                self.assertEqual(details[key], sample["searches"][0][key])
+        case = json.loads((build.ROOT / "sample/vale.json").read_text())
+        for url in ("javascript:void(0)", "//evil.example", "https://a:b@example.org", "https://example.org/?token=test"):
+            case["sources"][0]["url"] = url
+            with self.assertRaises(ValueError):
+                build.validate(case)
 
     def test_households_ads_and_history(self):
         rows, mock = self.run_fake(self.example())

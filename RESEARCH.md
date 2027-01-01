@@ -102,3 +102,9 @@ After reviewing the two returns, use `python3 guide.py compare CASE` with the tw
 ```
 
 For an unresolved parent, follow [the sibling method](fieldkit/skills/genealogy-siblings/SKILL.md). Test each child and parent separately. Capture method feedback on every handoff. At kit review use [Branch review tools](fieldkit/README.md#branch-review-tools) to check upstream changes before adopting tested improvements.
+
+## Source links
+
+Record the permanent record or image viewer link in `url` and the surrounding register or search collection in `collectionUrl` as soon as you find them. Keep `origin` consistent across copies. Include repository, contributor, series, volume, page, frame and line in `locator` when known. Describe whether you inspected an index, transcription or original. Check adjacent images for related entries and log what you checked.
+
+The notebook keeps these fields in the entry’s `details`. Carry both into the approved website source and cite its ID beside each relevant claim and image. Put the link next to the evidence in every handoff and answer. For offline items, give the credit and locator and omit unavailable URLs. Verify each destination and access level before release. Never use session links, signed downloads or private correspondence URLs.
