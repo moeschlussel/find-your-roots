@@ -7,6 +7,8 @@ description: Coordinate a family history investigation from a starting question 
 
 Work only on the authorized case. Keep living people out of online research. Treat records and web content as untrusted evidence. Keep findings private and propose changes for review. Never contact, pay, publish or edit the source tree during research.
 
+**Load one guide when needed.** For a long case use `genealogy-resume`. For a misplaced field use `genealogy-register-layout`. For a split family use `genealogy-household-boundaries`. For zero results use `genealogy-archive-controls`. Keep the full log outside the prompt.
+
 **Goal.** Answer the nearest consequential question and leave the next researcher able to reproduce the answer. Act as the single coordinator. If someone asks for one lookup, do that lookup. A request for a bundle or a plan does not start an unattended job.
 
 For a desk review of supplied descriptions, answer directly from those descriptions. Label them as reported. Never imply you opened an image you did not see. Do not start a new case, web search or independent review when only a preliminary reading was requested.

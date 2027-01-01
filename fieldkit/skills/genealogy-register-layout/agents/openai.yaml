@@ -1,0 +1,4 @@
+interface:
+  display_name: "Read across a register page"
+  short_description: "Read across a register page"
+  default_prompt: "Use $genealogy-register-layout to choose one test, explain its limits and leave a brief source-linked handoff."

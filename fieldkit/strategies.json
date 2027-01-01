@@ -1360,6 +1360,34 @@
       "project": "kit",
       "source": "README.md#genealogy-breakthroughs",
       "alternate": "genealogy-search"
+    },
+    "genealogy-resume": {
+      "title": "Resume one family question cheaply",
+      "description": "Retrieve one prior search by ID, preserve conflicting evidence and choose one independent test without replaying a case.",
+      "project": "kit",
+      "source": "README.md#genealogy-resume",
+      "alternate": "genealogy-breakthroughs"
+    },
+    "genealogy-register-layout": {
+      "title": "Read across a register page",
+      "description": "Resolve an uncertain name or village by checking image order, headings, margins and another entry by the same clerk.",
+      "project": "kit",
+      "source": "README.md#genealogy-register-layout",
+      "alternate": "genealogy-index-recovery"
+    },
+    "genealogy-household-boundaries": {
+      "title": "Follow a household across pages",
+      "description": "Recover relatives beyond a census page, chart boundary or address change and test each parent independently.",
+      "project": "kit",
+      "source": "README.md#genealogy-household-boundaries",
+      "alternate": "genealogy-siblings"
+    },
+    "genealogy-archive-controls": {
+      "title": "Check what an archive search can find",
+      "description": "Test a known entry, compare spellings and distinguish a missing index from an inaccessible or unsearched volume.",
+      "project": "kit",
+      "source": "README.md#genealogy-archive-controls",
+      "alternate": "genealogy-access"
     }
   },
   "routes": {
@@ -1386,7 +1414,11 @@
       "specialists": [
         "genealogy-access",
         "genealogy-witness-chain",
-        "genealogy-succession"
+        "genealogy-succession",
+        "genealogy-resume",
+        "genealogy-register-layout",
+        "genealogy-household-boundaries",
+        "genealogy-archive-controls"
       ]
     },
     "parents": {
@@ -1460,7 +1492,8 @@
         "genealogy-cuth-ocr",
         "genealogy-cuth-name-change",
         "genealogy-notices",
-        "genealogy-cuth-burials"
+        "genealogy-cuth-burials",
+        "genealogy-archive-controls"
       ]
     },
     "namesakes": {
@@ -1752,7 +1785,8 @@
         "genealogy-cuth-gps",
         "genealogy-tracery-import",
         "genealogy-ancestry-export",
-        "genealogy-kin"
+        "genealogy-kin",
+        "genealogy-resume"
       ]
     },
     "new": {
@@ -1811,7 +1845,8 @@
         "genealogy-photo-dating",
         "genealogy-cuth-ocr",
         "genealogy-cuth-citation",
-        "genealogy-cuth-burials"
+        "genealogy-cuth-burials",
+        "genealogy-register-layout"
       ]
     },
     "household": {
@@ -1838,7 +1873,8 @@
       "specialists": [
         "genealogy-cuth-us-census",
         "genealogy-labor",
-        "genealogy-yearbooks"
+        "genealogy-yearbooks",
+        "genealogy-household-boundaries"
       ]
     },
     "archive": {

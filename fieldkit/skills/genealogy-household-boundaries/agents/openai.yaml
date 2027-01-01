@@ -1,0 +1,4 @@
+interface:
+  display_name: "Follow a household across pages"
+  short_description: "Follow a household across pages"
+  default_prompt: "Use $genealogy-household-boundaries to choose one test, explain its limits and leave a brief source-linked handoff."

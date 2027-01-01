@@ -25,7 +25,7 @@ class StrategyTests(unittest.TestCase):
         return p.stdout + p.stderr
 
     def test_inventory(self):
-        self.assertEqual(len(self.skills), 150)
+        self.assertEqual(len(self.skills), 154)
         self.assertEqual(set(self.skills), {p.parent.name for p in (ROOT/"skills").glob("*/SKILL.md")})
         guide = (ROOT/"README.md").read_text(encoding="utf-8")
         for name, s in self.skills.items():

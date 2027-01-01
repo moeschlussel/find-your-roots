@@ -1,0 +1,4 @@
+interface:
+  display_name: "Resume one family question cheaply"
+  short_description: "Resume one family question cheaply"
+  default_prompt: "Use $genealogy-resume to choose one test, explain its limits and leave a brief source-linked handoff."

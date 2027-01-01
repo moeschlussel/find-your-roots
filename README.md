@@ -32,6 +32,8 @@ The assistant can [follow a sibling or witness, reconstruct a household across p
 
 If you keep getting the same results, try **“My family search has stalled. Review what I already checked and pick one new record that could confirm or rule out my best lead.”** The [stalled-search skill](fieldkit/skills/genealogy-breakthroughs/SKILL.md) helps your assistant choose that check and explain what it could prove.
 
+[Resume with a short research note](fieldkit/QUICK-CHECKS.md) to pick one skill, recover only the evidence you need and save the next researcher a repeat search.
+
 ## Interview a relative
 
 Ask your assistant to prepare questions for someone who remembers the family. With everyone’s permission, make one recording and enjoy the conversation. Keep the original private. An assistant with audio access can [separate the stories](ORAL-HISTORY.md) afterward. Who was whose cousin goes into your research notes. The afternoon they got stranded on the ferry becomes a short clip in your relative’s own voice. You choose what anyone else hears.

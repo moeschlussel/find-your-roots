@@ -7,6 +7,8 @@ description: Choose a new genealogy test when a search has stalled, records disa
 
 Work within the approved private case and search scope. Keep real case material out of the kit. A method request or a request to review prior work does not authorize new searches.
 
+**Load one guide when needed.** For a long case use `genealogy-resume`. For a misplaced field use `genealogy-register-layout`. For a split family use `genealogy-household-boundaries`. For zero results use `genealogy-archive-controls`. Keep the full log outside the prompt.
+
 **Define the gap.** State one claim and its strongest alternative. Pull out the last verified record and the strongest anchors it provides, such as a parent pair, a dated address, an occupation, a ticket number or an act number. Check the log for the actual years, pages and fields inspected. Mark coverage gaps, blocked access and genuine misses separately.
 
 **Choose a route that can produce a new fact.**

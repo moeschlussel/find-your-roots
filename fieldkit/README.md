@@ -2,7 +2,7 @@
 
 **Give an agent one deceased relative, one place and one question. Get back a family story you can check, a record of where it looked and a clear account of what remains uncertain.**
 
-[Open the offline chooser](Start%20Here.html) · [Start with a question](#start) · [Choose a strategy](#strategies) · [Could DNA help?](#genealogy-dna-projects) · [Source map](SOURCES.md) · [Worked case](#case) · [Free accounts and blocked scans](#genealogy-access) · [Make the website](#genealogy-website) · [150 skills](#skills) · [Family film](#genealogy-story-film) · [Templates](#templates) · [24-hour runner](#runner) · [Brody’s guides](#brody) · [Project credits](#projects) · [62 specialist guides](#directory) · [Reading list](#reading)
+[Open the offline chooser](Start%20Here.html) · [Start with a question](#start) · [Choose a strategy](#strategies) · [Could DNA help?](#genealogy-dna-projects) · [Source map](SOURCES.md) · [Worked case](#case) · [Free accounts and blocked scans](#genealogy-access) · [Make the website](#genealogy-website) · [154 skills](#skills) · [Family film](#genealogy-story-film) · [Templates](#templates) · [24-hour runner](#runner) · [Brody’s guides](#brody) · [Project credits](#projects) · [62 specialist guides](#directory) · [Reading list](#reading)
 
 This file works on its own. Attach it to a research agent and use the prompt below. The optional Python tools in the full bundle can run repeated searches, build a private report and inspect a family-tree export. An agent without file access can return the same notes directly in chat.
 
@@ -80,7 +80,7 @@ produce the requested family summary, research notes and unfinished tasks.
 
 **Choose the question, then try one check.** If an index misses a parent, first check whether the right years survive. Try a sibling’s marriage for the parents’ names, a witness’s own records for the family’s town, or an estate for named heirs. A different website serving the same scan is still one source.
 
-The first 49 chapters cover the core kit. Chapters 50–111 cover Cuth’s specialists, 112–124 cover Tracery, 125–140 cover other projects and directories, and 141–144 cover four practical checks from field research. Chapters 145–148 cover GeneSearch and its companion guides. Chapter 149 checks whether an optional DNA comparison fits the family question. Chapter 150 helps choose a new test when a search stalls. [Source map and redistribution notes](SOURCES.md) lists the exact editions and offline originals.
+The first 49 chapters cover the core kit. Chapters 50–111 cover Cuth’s specialists, 112–124 cover Tracery, 125–140 cover other projects and directories, and 141–144 cover four practical checks from field research. Chapters 145–148 cover GeneSearch and its companion guides. Chapter 149 checks whether an optional DNA comparison fits the family question. Chapter 150 helps choose a new test when a search stalls. Chapters 151–154 cover short handoffs, register layouts, households and search controls. [Source map and redistribution notes](SOURCES.md) lists the exact editions and offline originals.
 
 **Try the offline selector.** These commands read the kit only. No account, private case or agent is needed. Run them from the kit folder with Python 3.10 or newer.
 
@@ -215,7 +215,7 @@ This is a fictional exercise. We have descriptions of the items below. We have s
 
 <a id="skills"></a>
 
-## The 150 research skills
+## The 154 research skills
 
 A skill is a set of instructions for one part of the investigation. Each can be used separately. The same privacy and review boundaries in the opening prompt apply to every section. The folder names are also the exact names to include in an automated brief.
 
@@ -371,6 +371,10 @@ A skill is a set of instructions for one part of the investigation. Each can be 
 | 148 | [Storyboard a cut-paper family story](#genealogy-paper-film) | `genealogy-paper-film` |
 | 149 | [Could a DNA project help this family?](#genealogy-dna-projects) | `genealogy-dna-projects` |
 | 150 | [Break through a stalled genealogy search](#genealogy-breakthroughs) | `genealogy-breakthroughs` |
+| 151 | [Resume one family question cheaply](#genealogy-resume) | `genealogy-resume` |
+| 152 | [Read across a register page](#genealogy-register-layout) | `genealogy-register-layout` |
+| 153 | [Follow a household across pages](#genealogy-household-boundaries) | `genealogy-household-boundaries` |
+| 154 | [Check what an archive search can find](#genealogy-archive-controls) | `genealogy-archive-controls` |
 
 <a id="genealogy-run"></a>
 
@@ -2225,6 +2229,46 @@ Check whether the right **kind** of test already exists privately and whether th
 
 Use the [full skill](skills/genealogy-breakthroughs/SKILL.md) or run `python3 strategy.py plan stalled`.
 
+<a id="genealogy-resume"></a>
+
+### 151. Resume one family question cheaply
+
+Retrieve one prior search by ID, preserve conflicting evidence and choose one independent test without replaying a case.
+
+**Start small.** Read the case rules and active reservations. Ask the local log for the target ID, disputed relationship and most recent decision. Retrieve the cited result and the strongest conflicting result. For a Field Kit round use `python3 recall.py ROUND.json SEARCH_ID` in the kit. Keep its output private. Expand only if a field, scope or conflict is missing.
+
+[Full skill and fictional example](skills/genealogy-resume/SKILL.md)
+
+<a id="genealogy-register-layout"></a>
+
+### 152. Read across a register page
+
+Resolve an uncertain name or village by checking image order, headings, margins and another entry by the same clerk.
+
+**Map before reading.** Save the collection, volume, printed page, entry, viewer position, stable image ID and link. Verify order against dates or entry numbers on both sides. Numeric file IDs and thumbnails can run out of order. When two offices renumber an event, match the parties, dates, witnesses and marginal cross-reference.
+
+[Full skill and fictional example](skills/genealogy-register-layout/SKILL.md)
+
+<a id="genealogy-household-boundaries"></a>
+
+### 153. Follow a household across pages
+
+Recover relatives beyond a census page, chart boundary or address change and test each parent independently.
+
+**Begin at an anchor.** Keep street, number, household or family number, enumeration district, sheet, line, date and relation to head. At a sheet edge, check the last lines before and first lines after. Verify continuity using numbering and ditto marks. A new family number can mean separate households behind one door.
+
+[Full skill and fictional example](skills/genealogy-household-boundaries/SKILL.md)
+
+<a id="genealogy-archive-controls"></a>
+
+### 154. Check what an archive search can find
+
+Test a known entry, compare spellings and distinguish a missing index from an inaccessible or unsearched volume.
+
+**Test the search.** Use a known, permitted entry from the same collection and years. Compare the site's own town list, caption search and surname search. Try one spelling change at a time, including accent removal, married names, older scripts or a trade. If the control fails, report a search limitation. A failed control cannot exclude a family.
+
+[Full skill and fictional example](skills/genealogy-archive-controls/SKILL.md)
+
 <a id="templates"></a>
 
 ## Blank forms to copy into a case
@@ -2405,7 +2449,7 @@ Leave one precise next action and update the handoff before stopping.
 
 **If you have only this document**, the opening prompt and templates are enough to run a session. To use a repeatable loop, give the full kit to an agent with a terminal, or use the commands below. A chat window by itself cannot keep a job alive.
 
-The bundle includes 150 individual skill folders, seven blank templates, a runner, an offline GEDCOM viewer, a family website builder and fictional examples. No global installation is needed. An agent that understands SKILL.md can also read just the chosen folders. A simple text agent can read the corresponding chapters above.
+The bundle includes 154 individual skill folders, seven blank templates, a runner, an offline GEDCOM viewer, a family website builder and fictional examples. No global installation is needed. An agent that understands SKILL.md can also read just the chosen folders. A simple text agent can read the corresponding chapters above.
 
 ### 1. Check the setup without sending anything
 

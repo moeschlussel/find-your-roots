@@ -1,0 +1,4 @@
+interface:
+  display_name: "Check what an archive search can find"
+  short_description: "Check what an archive search can find"
+  default_prompt: "Use $genealogy-archive-controls to choose one test, explain its limits and leave a brief source-linked handoff."
